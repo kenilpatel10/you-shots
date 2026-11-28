@@ -5824,6 +5824,7 @@
       "reviewerIssues": [
         "[validator 1] estimated length 59.4s (target 44–58s)"
       ],
+      "reminderSentAt": "2026-11-28T16:50:07.231Z",
       "telegramMessageId": 496,
       "includes": []
     },
@@ -5959,10 +5960,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Why does dew appear on grass in the morning",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-11-28T08:32:36.731Z",
-      "updatedAt": "2026-11-28T08:32:36.731Z",
+      "updatedAt": "2026-11-28T16:50:09.734Z",
       "durationSeconds": 40.3,
       "releaseTag": "draft-2026-11-28-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-11-28-en",
@@ -5986,6 +5987,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-11-28T08:32:36.731Z",
       "telegramMessageId": 510,
+      "youtubeVideoId": "beAEVOlvj9I",
+      "scheduledFor": "2026-12-01T11:30:00.000Z",
+      "uploadedAt": "2026-11-28T16:50:09.734Z",
       "includes": []
     },
     {
@@ -5996,10 +6000,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "हमें धन्यवाद महसूस क्यों होता है",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-11-28T08:42:49.458Z",
-      "updatedAt": "2026-11-28T08:42:49.458Z",
+      "updatedAt": "2026-11-28T16:50:12.249Z",
       "durationSeconds": 41.766666666666666,
       "releaseTag": "draft-2026-11-28-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-11-28-hi",
@@ -6022,6 +6026,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-11-28T08:42:49.458Z",
       "telegramMessageId": 512,
+      "youtubeVideoId": "NJ83nOXVGug",
+      "scheduledFor": "2026-11-30T11:30:00.000Z",
+      "uploadedAt": "2026-11-28T16:50:12.249Z",
       "includes": []
     },
     {
@@ -6065,7 +6072,7 @@
   "lastTelegramUpdateId": 171672820,
   "lastRuns": {
     "generate": "2026-11-28T08:50:24.922Z",
-    "publish": "2026-11-28T07:39:58.060Z",
+    "publish": "2026-11-28T16:50:12.584Z",
     "weekly": "2026-11-22T11:32:09.127Z"
   }
 }
