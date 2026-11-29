@@ -167,7 +167,8 @@
         "tech-016",
         "gh-alesha-pro-llm-asm",
         "tech-001",
-        "tech-004"
+        "tech-004",
+        "tech-005"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6147,11 +6148,46 @@
       "approvedAt": "2026-11-29T08:23:22.504Z",
       "telegramMessageId": 521,
       "includes": []
+    },
+    {
+      "id": "short-2026-11-29-ai-digest-en-tech-005",
+      "kind": "short",
+      "topicId": "tech-005",
+      "date": "2026-11-29",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "AI Agent vs Chatbot: What is the Difference",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-11-29T08:32:09.236Z",
+      "updatedAt": "2026-11-29T08:32:09.236Z",
+      "durationSeconds": 43.3,
+      "releaseTag": "draft-2026-11-29-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-11-29-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/807680619",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-11-29-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/807680657",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/807680694",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/807680706"
+      },
+      "description": "Learn the core differences between an AI agent and a standard chatbot in plain words. Designed for developers and students exploring autonomous tools.\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "ai agents",
+        "chatbots",
+        "python",
+        "artificial intelligence",
+        "developer tools",
+        "tech explained"
+      ],
+      "reviewerIssues": [],
+      "telegramMessageId": 523,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672820,
   "lastRuns": {
-    "generate": "2026-11-29T08:23:22.504Z",
+    "generate": "2026-11-29T08:32:09.236Z",
     "publish": "2026-11-29T03:42:58.695Z",
     "weekly": "2026-11-22T11:32:09.127Z"
   }
