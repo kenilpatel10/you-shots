@@ -5954,6 +5954,7 @@
         "predictive text"
       ],
       "reviewerIssues": [],
+      "reminderSentAt": "2026-11-29T13:17:26.487Z",
       "telegramMessageId": 505,
       "includes": []
     },
@@ -6081,10 +6082,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "What did the world look like when dinosaurs lived",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-11-29T08:11:15.833Z",
-      "updatedAt": "2026-11-29T08:11:15.833Z",
+      "updatedAt": "2026-11-29T13:17:28.261Z",
       "durationSeconds": 39.46666666666667,
       "releaseTag": "draft-2026-11-29-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-11-29-en",
@@ -6110,6 +6111,9 @@
       ],
       "approvedAt": "2026-11-29T08:11:15.833Z",
       "telegramMessageId": 519,
+      "youtubeVideoId": "3OQuV1YkkkM",
+      "scheduledFor": "2026-12-02T11:30:00.000Z",
+      "uploadedAt": "2026-11-29T13:17:28.261Z",
       "includes": []
     },
     {
@@ -6120,10 +6124,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "दूध का रंग सफेद क्यों होता है",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-11-29T08:23:22.504Z",
-      "updatedAt": "2026-11-29T08:23:22.504Z",
+      "updatedAt": "2026-11-29T13:17:30.889Z",
       "durationSeconds": 27.7,
       "releaseTag": "draft-2026-11-29-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-11-29-hi",
@@ -6149,6 +6153,9 @@
       ],
       "approvedAt": "2026-11-29T08:23:22.504Z",
       "telegramMessageId": 521,
+      "youtubeVideoId": "QbQT_9pIFJc",
+      "scheduledFor": "2026-12-01T11:30:00.000Z",
+      "uploadedAt": "2026-11-29T13:17:30.889Z",
       "includes": []
     },
     {
@@ -6194,10 +6201,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Bolt & Pip's Big Week: Why do camels have humps · Why do we get dizzy when we spin and more",
-      "status": "drafted",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-11-29T11:57:40.890Z",
-      "updatedAt": "2026-11-29T11:57:40.890Z",
+      "updatedAt": "2026-11-29T13:17:35.089Z",
       "durationSeconds": 306.9,
       "releaseTag": "weekly-2026-W48-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W48-en",
@@ -6219,6 +6226,10 @@
         "compilation"
       ],
       "reviewerIssues": [],
+      "approvedAt": "2026-11-29T13:17:25.735Z",
+      "youtubeVideoId": "-XiSJkUB9zM",
+      "scheduledFor": "2026-12-03T11:30:00.000Z",
+      "uploadedAt": "2026-11-29T13:17:35.089Z",
       "includes": [
         "short-2026-11-23-en-animals-027",
         "short-2026-11-24-en-human-body-027",
@@ -6276,7 +6287,7 @@
   "lastTelegramUpdateId": 171672820,
   "lastRuns": {
     "generate": "2026-11-29T08:32:09.236Z",
-    "publish": "2026-11-29T03:42:58.695Z",
+    "publish": "2026-11-29T13:17:35.377Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
 }
