@@ -6248,10 +6248,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "बोल्ट और पिप का बड़ा हफ़्ता: जीवाश्म कितने पुराने हैं कैसे पता लगाएं · गैलेक्सी क्या होती है and mor",
-      "status": "drafted",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-11-29T12:32:18.582Z",
-      "updatedAt": "2026-11-29T12:32:18.582Z",
+      "updatedAt": "2026-11-29T21:43:32.778Z",
       "durationSeconds": 308.03333333333336,
       "releaseTag": "weekly-2026-W48-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W48-hi",
@@ -6273,6 +6273,10 @@
         "compilation"
       ],
       "reviewerIssues": [],
+      "approvedAt": "2026-11-29T21:43:28.550Z",
+      "youtubeVideoId": "H-xmLFthw2I",
+      "scheduledFor": "2026-12-02T11:30:00.000Z",
+      "uploadedAt": "2026-11-29T21:43:32.778Z",
       "includes": [
         "short-2026-11-23-hi-dinosaurs-029",
         "short-2026-11-24-hi-space-035",
@@ -6287,7 +6291,7 @@
   "lastTelegramUpdateId": 171672820,
   "lastRuns": {
     "generate": "2026-11-29T08:32:09.236Z",
-    "publish": "2026-11-29T13:17:35.377Z",
+    "publish": "2026-11-29T21:43:33.305Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
 }
