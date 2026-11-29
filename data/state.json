@@ -72,7 +72,8 @@
         "feelings-friendship-034",
         "food-004",
         "ocean-023",
-        "weather-nature-029"
+        "weather-nature-029",
+        "dinosaurs-033"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6067,11 +6068,50 @@
       "reviewerIssues": [],
       "telegramMessageId": 514,
       "includes": []
+    },
+    {
+      "id": "short-2026-11-29-en-dinosaurs-033",
+      "kind": "short",
+      "topicId": "dinosaurs-033",
+      "date": "2026-11-29",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "What did the world look like when dinosaurs lived",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-11-29T08:11:15.833Z",
+      "updatedAt": "2026-11-29T08:11:15.833Z",
+      "durationSeconds": 39.46666666666667,
+      "releaseTag": "draft-2026-11-29-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-11-29-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/807631405",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-11-29-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/807631446",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/807631464",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/807631494"
+      },
+      "description": "Join Bolt and friends as we explore what the Earth looked like when dinosaurs walked around millions of years ago. Discover ancient jungles, tall plants, and fun facts for kids.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "dinosaurs",
+        "earth history",
+        "jungle",
+        "plants",
+        "learning for kids",
+        "bolt and pip"
+      ],
+      "reviewerIssues": [
+        "[validator 1] experiment: 16 words (allowed 18–35)",
+        "[validator 1] estimated length 41.8s (target 44–58s)"
+      ],
+      "approvedAt": "2026-11-29T08:11:15.833Z",
+      "telegramMessageId": 519,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672820,
   "lastRuns": {
-    "generate": "2026-11-28T08:50:24.922Z",
+    "generate": "2026-11-29T08:11:15.833Z",
     "publish": "2026-11-29T03:42:58.695Z",
     "weekly": "2026-11-22T11:32:09.127Z"
   }
