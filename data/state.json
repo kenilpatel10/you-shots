@@ -78,7 +78,8 @@
       "redoTopicIds": [],
       "usedFallbackScripts": [],
       "weeklyCompiled": [
-        "2026-W47"
+        "2026-W47",
+        "2026-W48"
       ]
     },
     "bolt-pip/hi": {
@@ -6183,12 +6184,55 @@
       "reviewerIssues": [],
       "telegramMessageId": 523,
       "includes": []
+    },
+    {
+      "id": "weekly-2026-W48-en",
+      "kind": "weekly",
+      "topicId": "2026-W48",
+      "date": "2026-11-29",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Bolt & Pip's Big Week: Why do camels have humps · Why do we get dizzy when we spin and more",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-11-29T11:57:40.890Z",
+      "updatedAt": "2026-11-29T11:57:40.890Z",
+      "durationSeconds": 306.9,
+      "releaseTag": "weekly-2026-W48-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W48-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/808225140",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/weekly-2026-W48-en/long.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/808225282",
+        "thumbnail": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/808225300",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/808225310"
+      },
+      "description": "Bolt answers 7 big questions this week.\n\n00:00 Why do camels have humps\n00:47 Why do we get dizzy when we spin\n01:29 Why do we feel grateful\n02:13 Why is honey sticky\n02:57 Why can't we drink sea water?\n03:38 Why does dew appear on grass in the morning\n04:20 What did the world look like when dinosaurs lived\n\n• Why do camels have humps\n• Why do we get dizzy when we spin\n• Why do we feel grateful\n• Why is honey sticky\n• Why can't we drink sea water?\n• Why does dew appear on grass in the morning\n• What did the world look like when dinosaurs lived\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "kids",
+        "learning",
+        "science for kids",
+        "why questions",
+        "Bolt & Pip",
+        "bolt and pip",
+        "compilation"
+      ],
+      "reviewerIssues": [],
+      "includes": [
+        "short-2026-11-23-en-animals-027",
+        "short-2026-11-24-en-human-body-027",
+        "short-2026-11-25-en-feelings-friendship-034",
+        "short-2026-11-26-en-food-004",
+        "short-2026-11-27-en-ocean-023",
+        "short-2026-11-28-en-weather-nature-029",
+        "short-2026-11-29-en-dinosaurs-033"
+      ]
     }
   ],
   "lastTelegramUpdateId": 171672820,
   "lastRuns": {
     "generate": "2026-11-29T08:32:09.236Z",
     "publish": "2026-11-29T03:42:58.695Z",
-    "weekly": "2026-11-22T11:32:09.127Z"
+    "weekly": "2026-11-29T11:57:40.890Z"
   }
 }
