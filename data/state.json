@@ -149,7 +149,8 @@
         "how-things-work-034",
         "animals-027",
         "human-body-027",
-        "feelings-friendship-034"
+        "feelings-friendship-034",
+        "food-007"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6107,11 +6108,50 @@
       "approvedAt": "2026-11-29T08:11:15.833Z",
       "telegramMessageId": 519,
       "includes": []
+    },
+    {
+      "id": "short-2026-11-29-hi-food-007",
+      "kind": "short",
+      "topicId": "food-007",
+      "date": "2026-11-29",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "दूध का रंग सफेद क्यों होता है",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-11-29T08:23:22.504Z",
+      "updatedAt": "2026-11-29T08:23:22.504Z",
+      "durationSeconds": 27.7,
+      "releaseTag": "draft-2026-11-29-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-11-29-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/807659653",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-11-29-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/807659681",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/807659696",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/807659719"
+      },
+      "description": "बोल्ट के साथ जानिए कि दूध का रंग सफेद क्यों होता है। बच्चों के लिए विज्ञान और मजेदार तथ्य।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "दूध",
+        "विज्ञान",
+        "बच्चों के लिए",
+        "रोचक तथ्य",
+        "बोल्ट और पिप"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The experiment section is missing the mandatory safety phrase 'बड़ों से मदद लो'.",
+        "[validator 1] experiment: 12 words (allowed 14–28)",
+        "[validator 1] banned words: प्रतिशत"
+      ],
+      "approvedAt": "2026-11-29T08:23:22.504Z",
+      "telegramMessageId": 521,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672820,
   "lastRuns": {
-    "generate": "2026-11-29T08:11:15.833Z",
+    "generate": "2026-11-29T08:23:22.504Z",
     "publish": "2026-11-29T03:42:58.695Z",
     "weekly": "2026-11-22T11:32:09.127Z"
   }
