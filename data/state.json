@@ -156,7 +156,8 @@
       "redoTopicIds": [],
       "usedFallbackScripts": [],
       "weeklyCompiled": [
-        "2026-W47"
+        "2026-W47",
+        "2026-W48"
       ]
     },
     "ai-digest/en": {
@@ -6227,12 +6228,55 @@
         "short-2026-11-28-en-weather-nature-029",
         "short-2026-11-29-en-dinosaurs-033"
       ]
+    },
+    {
+      "id": "weekly-2026-W48-hi",
+      "kind": "weekly",
+      "topicId": "2026-W48",
+      "date": "2026-11-29",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "बोल्ट और पिप का बड़ा हफ़्ता: जीवाश्म कितने पुराने हैं कैसे पता लगाएं · गैलेक्सी क्या होती है and mor",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-11-29T12:32:18.582Z",
+      "updatedAt": "2026-11-29T12:32:18.582Z",
+      "durationSeconds": 308.03333333333336,
+      "releaseTag": "weekly-2026-W48-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W48-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/808325771",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/weekly-2026-W48-hi/long.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/808325875",
+        "thumbnail": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/808325891",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/808325925"
+      },
+      "description": "Bolt answers 7 big questions this week.\n\n00:00 जीवाश्म कितने पुराने हैं कैसे पता लगाएं\n00:53 गैलेक्सी क्या होती है\n01:35 हाथ की घड़ी टिक टिक आवाज क्यों करती है\n02:23 ऊंट की पीठ पर कूबड़ क्यों होता है\n03:05 गोल घूमने पर चक्कर क्यों आते हैं\n03:49 हमें धन्यवाद महसूस क्यों होता है\n04:33 दूध का रंग सफेद क्यों होता है\n\n• जीवाश्म कितने पुराने हैं कैसे पता लगाएं\n• गैलेक्सी क्या होती है\n• हाथ की घड़ी टिक टिक आवाज क्यों करती है\n• ऊंट की पीठ पर कूबड़ क्यों होता है\n• गोल घूमने पर चक्कर क्यों आते हैं\n• हमें धन्यवाद महसूस क्यों होता है\n• दूध का रंग सफेद क्यों होता है\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "बच्चों के लिए",
+        "विज्ञान",
+        "क्यों",
+        "Bolt & Pip Hindi",
+        "bolt aur pip",
+        "hindi kids",
+        "compilation"
+      ],
+      "reviewerIssues": [],
+      "includes": [
+        "short-2026-11-23-hi-dinosaurs-029",
+        "short-2026-11-24-hi-space-035",
+        "short-2026-11-25-hi-how-things-work-034",
+        "short-2026-11-26-hi-animals-027",
+        "short-2026-11-27-hi-human-body-027",
+        "short-2026-11-28-hi-feelings-friendship-034",
+        "short-2026-11-29-hi-food-007"
+      ]
     }
   ],
   "lastTelegramUpdateId": 171672820,
   "lastRuns": {
     "generate": "2026-11-29T08:32:09.236Z",
     "publish": "2026-11-29T03:42:58.695Z",
-    "weekly": "2026-11-29T11:57:40.890Z"
+    "weekly": "2026-11-29T12:32:18.582Z"
   }
 }
