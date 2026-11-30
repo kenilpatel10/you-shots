@@ -172,7 +172,8 @@
         "gh-alesha-pro-llm-asm",
         "tech-001",
         "tech-004",
-        "tech-005"
+        "tech-005",
+        "tech-013"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6361,11 +6362,50 @@
       "approvedAt": "2026-11-30T09:19:20.971Z",
       "telegramMessageId": 543,
       "includes": []
+    },
+    {
+      "id": "short-2026-11-30-ai-digest-en-tech-013",
+      "kind": "short",
+      "topicId": "tech-013",
+      "date": "2026-11-30",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "What is an AI embedding and how does it work",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-11-30T09:30:21.463Z",
+      "updatedAt": "2026-11-30T09:30:21.463Z",
+      "durationSeconds": 48.06666666666667,
+      "releaseTag": "draft-2026-11-30-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-11-30-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/812016728",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-11-30-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/812016789",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/812016807",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/812016839"
+      },
+      "description": "Learn what AI embeddings are and how they represent text as mathematical vectors for semantic search simply for developers and curious learners.\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "embeddings",
+        "ai embeddings",
+        "vector search",
+        "python",
+        "machine learning",
+        "sentence transformers",
+        "developer tools"
+      ],
+      "reviewerIssues": [
+        "[validator 1] estimated length 61.2s (target 44–58s)",
+        "[attempt 2] Description mentions a real person's name ('Kenil') which violates the rule against mentioning living people beyond the project name."
+      ],
+      "telegramMessageId": 545,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672820,
   "lastRuns": {
-    "generate": "2026-11-30T09:19:20.971Z",
+    "generate": "2026-11-30T09:30:21.463Z",
     "publish": "2026-11-30T03:23:43.159Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
