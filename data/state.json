@@ -152,7 +152,8 @@
         "animals-027",
         "human-body-027",
         "feelings-friendship-034",
-        "food-007"
+        "food-007",
+        "ocean-023"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6324,11 +6325,47 @@
       "approvedAt": "2026-11-30T09:06:35.977Z",
       "telegramMessageId": 541,
       "includes": []
+    },
+    {
+      "id": "short-2026-11-30-hi-ocean-023",
+      "kind": "short",
+      "topicId": "ocean-023",
+      "date": "2026-11-30",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "समुद्र का पानी हम क्यों नहीं पी सकते",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-11-30T09:19:20.971Z",
+      "updatedAt": "2026-11-30T09:19:20.971Z",
+      "durationSeconds": 43.46666666666667,
+      "releaseTag": "draft-2026-11-30-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-11-30-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/811979294",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-11-30-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/811979355",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/811979390",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/811979413"
+      },
+      "description": "जानिए समुद्र का पानी पीने लायक क्यों नहीं होता और उसमें कितना नमक होता है। बच्चों के लिए एक मजेदार और आसान विज्ञान प्रयोग।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "ocean water",
+        "science for kids",
+        "bolt and pip",
+        "hindi science",
+        "sea salt experiment",
+        "kids ocean facts"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-11-30T09:19:20.971Z",
+      "telegramMessageId": 543,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672820,
   "lastRuns": {
-    "generate": "2026-11-30T09:06:35.977Z",
+    "generate": "2026-11-30T09:19:20.971Z",
     "publish": "2026-11-30T03:23:43.159Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
