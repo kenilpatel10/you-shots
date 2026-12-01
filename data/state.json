@@ -154,7 +154,8 @@
         "human-body-027",
         "feelings-friendship-034",
         "food-007",
-        "ocean-023"
+        "ocean-023",
+        "weather-nature-029"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6447,11 +6448,53 @@
       "approvedAt": "2026-12-01T16:53:19.724Z",
       "telegramMessageId": 550,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-01-hi-weather-nature-029",
+      "kind": "short",
+      "topicId": "weather-nature-029",
+      "date": "2026-12-01",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "सुबह घास पर ओस की बूंदें क्यों दिखती हैं",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-01T17:01:21.270Z",
+      "updatedAt": "2026-12-01T17:01:21.270Z",
+      "durationSeconds": 41.36666666666667,
+      "releaseTag": "draft-2026-12-01-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-01-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/818366825",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-01-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/818366929",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/818366976",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/818367044"
+      },
+      "description": "बोल्ट के साथ जानिए कि सुबह के समय घास पर ओस की बूंदें कैसे और क्यों बनती हैं। यह बच्चों के लिए एक सरल और मजेदार विज्ञान पाठ है।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "ओस",
+        "घास",
+        "सुबह",
+        "विज्ञान",
+        "बोल्ट और पिप",
+        "बच्चों के लिए",
+        "प्रकृति"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The experiment section is missing the mandatory phrase 'बड़ों से मदद लो' when handling a glass.",
+        "[attempt 1] The answer word count exceeds the strict limit of 47 words.",
+        "[validator 1] experiment: 12 words (allowed 14–28)",
+        "[validator 1] estimated length 43.6s (target 44–58s)"
+      ],
+      "approvedAt": "2026-12-01T17:01:21.270Z",
+      "telegramMessageId": 552,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-01T16:53:19.724Z",
+    "generate": "2026-12-01T17:01:21.270Z",
     "publish": "2026-12-01T06:47:19.595Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
