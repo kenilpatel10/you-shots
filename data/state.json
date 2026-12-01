@@ -74,7 +74,8 @@
         "ocean-023",
         "weather-nature-029",
         "dinosaurs-033",
-        "space-033"
+        "space-033",
+        "ocean-037"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6408,11 +6409,49 @@
       ],
       "telegramMessageId": 545,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-01-en-ocean-037",
+      "kind": "short",
+      "topicId": "ocean-037",
+      "date": "2026-12-01",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Why do hermit crabs change shells?",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-01T16:53:19.724Z",
+      "updatedAt": "2026-12-01T16:53:19.724Z",
+      "durationSeconds": 36.7,
+      "releaseTag": "draft-2026-12-01-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-01-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/818333459",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-01-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/818333515",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/818333538",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/818333579"
+      },
+      "description": "Join Bolt as he explores why hermit crabs move into new shells as they grow bigger. A fun and simple ocean science fact for kids with a safe drawing activity.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "hermit crabs",
+        "ocean animals",
+        "marine life",
+        "kids science",
+        "bolt and pip"
+      ],
+      "reviewerIssues": [
+        "[validator 1] experiment: 14 words (allowed 18–35)",
+        "[validator 1] estimated length 42.5s (target 44–58s)"
+      ],
+      "approvedAt": "2026-12-01T16:53:19.724Z",
+      "telegramMessageId": 550,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-11-30T09:30:21.463Z",
+    "generate": "2026-12-01T16:53:19.724Z",
     "publish": "2026-12-01T06:47:19.595Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
