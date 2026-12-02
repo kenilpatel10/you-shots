@@ -6197,6 +6197,7 @@
         "tech explained"
       ],
       "reviewerIssues": [],
+      "reminderSentAt": "2026-12-02T04:21:41.457Z",
       "telegramMessageId": 523,
       "includes": []
     },
@@ -6420,10 +6421,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Why do hermit crabs change shells?",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-01T16:53:19.724Z",
-      "updatedAt": "2026-12-01T16:53:19.724Z",
+      "updatedAt": "2026-12-02T04:21:44.898Z",
       "durationSeconds": 36.7,
       "releaseTag": "draft-2026-12-01-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-01-en",
@@ -6448,6 +6449,9 @@
       ],
       "approvedAt": "2026-12-01T16:53:19.724Z",
       "telegramMessageId": 550,
+      "youtubeVideoId": "DUxiEzaSBes",
+      "scheduledFor": "2026-12-05T11:30:00.000Z",
+      "uploadedAt": "2026-12-02T04:21:44.898Z",
       "includes": []
     },
     {
@@ -6458,10 +6462,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "सुबह घास पर ओस की बूंदें क्यों दिखती हैं",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-01T17:01:21.270Z",
-      "updatedAt": "2026-12-01T17:01:21.270Z",
+      "updatedAt": "2026-12-02T04:21:47.741Z",
       "durationSeconds": 41.36666666666667,
       "releaseTag": "draft-2026-12-01-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-01-hi",
@@ -6490,6 +6494,9 @@
       ],
       "approvedAt": "2026-12-01T17:01:21.270Z",
       "telegramMessageId": 552,
+      "youtubeVideoId": "kbImlrX2ALI",
+      "scheduledFor": "2026-12-04T11:30:00.000Z",
+      "uploadedAt": "2026-12-02T04:21:47.741Z",
       "includes": []
     },
     {
@@ -6531,7 +6538,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-01T17:09:41.583Z",
-    "publish": "2026-12-01T06:47:19.595Z",
+    "publish": "2026-12-02T04:21:48.066Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
 }
