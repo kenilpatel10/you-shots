@@ -75,7 +75,8 @@
         "weather-nature-029",
         "dinosaurs-033",
         "space-033",
-        "ocean-037"
+        "ocean-037",
+        "human-body-001"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6533,11 +6534,50 @@
       "reviewerIssues": [],
       "telegramMessageId": 554,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-03-en-human-body-001",
+      "kind": "short",
+      "topicId": "human-body-001",
+      "date": "2026-12-03",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Why do we yawn",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-02T22:13:26.480Z",
+      "updatedAt": "2026-12-02T22:13:26.480Z",
+      "durationSeconds": 31.866666666666667,
+      "releaseTag": "draft-2026-12-03-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-03-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/824337521",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-03-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/824337603",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/824337659",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/824337734"
+      },
+      "description": "Join Bolt to learn why our bodies yawn when we feel tired. Kids will discover how yawning helps cool the brain and why yawns are so catchy.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "yawn",
+        "human body",
+        "kids science",
+        "bolt and pip",
+        "curious kids"
+      ],
+      "reviewerIssues": [
+        "[validator 1] answer: 34 words (allowed 35–58)",
+        "[validator 1] experiment: 16 words (allowed 18–35)",
+        "[validator 1] estimated length 40.7s (target 44–58s)"
+      ],
+      "approvedAt": "2026-12-02T22:13:26.480Z",
+      "telegramMessageId": 559,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-01T17:09:41.583Z",
+    "generate": "2026-12-02T22:13:26.480Z",
     "publish": "2026-12-02T04:21:48.066Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
