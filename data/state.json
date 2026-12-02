@@ -156,7 +156,8 @@
         "feelings-friendship-034",
         "food-007",
         "ocean-023",
-        "weather-nature-029"
+        "weather-nature-029",
+        "dinosaurs-033"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6573,11 +6574,48 @@
       "approvedAt": "2026-12-02T22:13:26.480Z",
       "telegramMessageId": 559,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-03-hi-dinosaurs-033",
+      "kind": "short",
+      "topicId": "dinosaurs-033",
+      "date": "2026-12-03",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "डायनासोर के समय दुनिया कैसी दिखती थी",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-02T22:19:36.123Z",
+      "updatedAt": "2026-12-02T22:19:36.123Z",
+      "durationSeconds": 42.233333333333334,
+      "releaseTag": "draft-2026-12-03-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-03-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/824359404",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-03-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/824359491",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/824359535",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/824359577"
+      },
+      "description": "जानिए डायनासोर के समय हमारी पृथ्वी कैसी दिखती थी। बोल्ट के साथ छोटे बच्चों के लिए एक मजेदार और ज्ञानवर्धक वीडियो।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "dinosaurs",
+        "hindi",
+        "boltandpip",
+        "kids",
+        "learning",
+        "dinosaur world",
+        "education"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-02T22:19:36.123Z",
+      "telegramMessageId": 561,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-02T22:13:26.480Z",
+    "generate": "2026-12-02T22:19:36.123Z",
     "publish": "2026-12-02T04:21:48.066Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
