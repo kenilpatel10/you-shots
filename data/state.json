@@ -178,7 +178,8 @@
         "tech-004",
         "tech-005",
         "tech-013",
-        "tech-014"
+        "tech-014",
+        "gh-oathbreaker-ai-oathburn"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6611,11 +6612,50 @@
       "approvedAt": "2026-12-02T22:19:36.123Z",
       "telegramMessageId": 561,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-03-ai-digest-en-gh-oathbreaker-ai-oathburn",
+      "kind": "short",
+      "topicId": "gh-oathbreaker-ai-oathburn",
+      "date": "2026-12-03",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "Oathburn removes AI refusals and censorship automatically",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-02T22:34:21.260Z",
+      "updatedAt": "2026-12-02T22:34:21.260Z",
+      "durationSeconds": 53.96666666666667,
+      "releaseTag": "draft-2026-12-03-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-03-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/824413018",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-03-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/824413059",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/824413077",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/824413121"
+      },
+      "description": "Oathburn is an open-source Python tool that automatically removes refusals and censorship from language models without retraining. It is designed for developers and researchers who want to steer model behavior on their own hardware.\n\nSource: Oathbreaker-AI/oathburn\nhttps://github.com/Oathbreaker-AI/oathburn\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "oathburn",
+        "abliteration",
+        "llm",
+        "python",
+        "opensource",
+        "ai"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The repository name should be stated exactly as in the notes ('Oathbreaker-AI/oathburn') in either the hook or answer.",
+        "[attempt 1] The script missed an explicit everyday sentence stating what you would use it for.",
+        "[attempt 1] The wowFact did not mention the GPU requirement/limitation noted in the source notes for faster execution."
+      ],
+      "telegramMessageId": 563,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-02T22:19:36.123Z",
+    "generate": "2026-12-02T22:34:21.260Z",
     "publish": "2026-12-02T04:21:48.066Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
