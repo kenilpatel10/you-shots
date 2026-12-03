@@ -6413,6 +6413,7 @@
         "[validator 1] estimated length 61.2s (target 44–58s)",
         "[attempt 2] Description mentions a real person's name ('Kenil') which violates the rule against mentioning living people beyond the project name."
       ],
+      "reminderSentAt": "2026-12-03T04:53:56.094Z",
       "telegramMessageId": 545,
       "includes": []
     },
@@ -6545,10 +6546,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Why do we yawn",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-02T22:13:26.480Z",
-      "updatedAt": "2026-12-02T22:13:26.480Z",
+      "updatedAt": "2026-12-03T04:53:58.761Z",
       "durationSeconds": 31.866666666666667,
       "releaseTag": "draft-2026-12-03-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-03-en",
@@ -6574,6 +6575,9 @@
       ],
       "approvedAt": "2026-12-02T22:13:26.480Z",
       "telegramMessageId": 559,
+      "youtubeVideoId": "ruCyZx6ojbs",
+      "scheduledFor": "2026-12-06T11:30:00.000Z",
+      "uploadedAt": "2026-12-03T04:53:58.761Z",
       "includes": []
     },
     {
@@ -6584,10 +6588,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "डायनासोर के समय दुनिया कैसी दिखती थी",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-02T22:19:36.123Z",
-      "updatedAt": "2026-12-02T22:19:36.123Z",
+      "updatedAt": "2026-12-03T04:54:01.614Z",
       "durationSeconds": 42.233333333333334,
       "releaseTag": "draft-2026-12-03-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-03-hi",
@@ -6611,6 +6615,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-02T22:19:36.123Z",
       "telegramMessageId": 561,
+      "youtubeVideoId": "ZvsLWcZtL_g",
+      "scheduledFor": "2026-12-05T11:30:00.000Z",
+      "uploadedAt": "2026-12-03T04:54:01.614Z",
       "includes": []
     },
     {
@@ -6656,7 +6663,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-02T22:34:21.260Z",
-    "publish": "2026-12-02T04:21:48.066Z",
+    "publish": "2026-12-03T04:54:01.956Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
 }
