@@ -6538,6 +6538,7 @@
         "tech"
       ],
       "reviewerIssues": [],
+      "reminderSentAt": "2026-12-04T05:53:59.233Z",
       "telegramMessageId": 554,
       "includes": []
     },
@@ -6670,10 +6671,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "How do seeds grow into plants",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-04T01:37:45.186Z",
-      "updatedAt": "2026-12-04T01:37:45.186Z",
+      "updatedAt": "2026-12-04T05:54:01.722Z",
       "durationSeconds": 38.7,
       "releaseTag": "draft-2026-12-04-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-04-en",
@@ -6696,6 +6697,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-04T01:37:45.186Z",
       "telegramMessageId": 568,
+      "youtubeVideoId": "OOnuDpd5Og0",
+      "scheduledFor": "2026-12-07T11:30:00.000Z",
+      "uploadedAt": "2026-12-04T05:54:01.722Z",
       "includes": []
     },
     {
@@ -6706,10 +6710,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "दूरबीन इतनी दूर कैसे देख सकती है",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-04T01:50:02.397Z",
-      "updatedAt": "2026-12-04T01:50:02.397Z",
+      "updatedAt": "2026-12-04T05:54:04.859Z",
       "durationSeconds": 45.3,
       "releaseTag": "draft-2026-12-04-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-04-hi",
@@ -6733,6 +6737,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-04T01:50:02.397Z",
       "telegramMessageId": 570,
+      "youtubeVideoId": "90p5dBEklQo",
+      "scheduledFor": "2026-12-06T11:30:00.000Z",
+      "uploadedAt": "2026-12-04T05:54:04.859Z",
       "includes": []
     },
     {
@@ -6776,7 +6783,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-04T02:02:03.151Z",
-    "publish": "2026-12-03T04:54:01.956Z",
+    "publish": "2026-12-04T05:54:05.230Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
 }
