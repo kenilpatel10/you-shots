@@ -76,7 +76,8 @@
         "dinosaurs-033",
         "space-033",
         "ocean-037",
-        "human-body-001"
+        "human-body-001",
+        "weather-nature-017"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6658,11 +6659,47 @@
       ],
       "telegramMessageId": 563,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-04-en-weather-nature-017",
+      "kind": "short",
+      "topicId": "weather-nature-017",
+      "date": "2026-12-04",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "How do seeds grow into plants",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-04T01:37:45.186Z",
+      "updatedAt": "2026-12-04T01:37:45.186Z",
+      "durationSeconds": 38.7,
+      "releaseTag": "draft-2026-12-04-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-04-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/829939908",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-04-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/829939997",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/829940034",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/829940086"
+      },
+      "description": "Learn how tiny seeds sprout into big green plants with water and warmth. Bolt explains seed growth in a fun, simple way for kids. Includes a safe seed experiment to try at home.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "seeds",
+        "plants",
+        "how seeds grow",
+        "nature for kids",
+        "science for kids",
+        "bolt and pip"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-04T01:37:45.186Z",
+      "telegramMessageId": 568,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-02T22:34:21.260Z",
+    "generate": "2026-12-04T01:37:45.186Z",
     "publish": "2026-12-03T04:54:01.956Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
