@@ -181,7 +181,8 @@
         "tech-005",
         "tech-013",
         "tech-014",
-        "gh-oathbreaker-ai-oathburn"
+        "gh-oathbreaker-ai-oathburn",
+        "tech-011"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6733,11 +6734,48 @@
       "approvedAt": "2026-12-04T01:50:02.397Z",
       "telegramMessageId": 570,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-04-ai-digest-en-tech-011",
+      "kind": "short",
+      "topicId": "tech-011",
+      "date": "2026-12-04",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "What is a GPU and Why AI Needs It",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-04T02:02:03.151Z",
+      "updatedAt": "2026-12-04T02:02:03.151Z",
+      "durationSeconds": 52.233333333333334,
+      "releaseTag": "draft-2026-12-04-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-04-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/830018865",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-04-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/830018959",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/830018994",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/830019036"
+      },
+      "description": "Learn what a GPU is and why artificial intelligence workloads rely on parallel processing. Understand the difference between a CPU and GPU for running AI models locally.\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "gpu",
+        "ai",
+        "hardware",
+        "cuda",
+        "vram",
+        "cpu",
+        "machine learning",
+        "developer"
+      ],
+      "reviewerIssues": [],
+      "telegramMessageId": 572,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-04T01:50:02.397Z",
+    "generate": "2026-12-04T02:02:03.151Z",
     "publish": "2026-12-03T04:54:01.956Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
