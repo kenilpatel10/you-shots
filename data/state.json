@@ -158,7 +158,8 @@
         "food-007",
         "ocean-023",
         "weather-nature-029",
-        "dinosaurs-033"
+        "dinosaurs-033",
+        "space-033"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6695,11 +6696,48 @@
       "approvedAt": "2026-12-04T01:37:45.186Z",
       "telegramMessageId": 568,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-04-hi-space-033",
+      "kind": "short",
+      "topicId": "space-033",
+      "date": "2026-12-04",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "दूरबीन इतनी दूर कैसे देख सकती है",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-04T01:50:02.397Z",
+      "updatedAt": "2026-12-04T01:50:02.397Z",
+      "durationSeconds": 45.3,
+      "releaseTag": "draft-2026-12-04-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-04-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/829980468",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-04-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/829980522",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/829980545",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/829980591"
+      },
+      "description": "जानिए दूरबीन इतनी दूर की चीजें कैसे साफ़ देख पाती है। बच्चों के लिए विज्ञान की यह आसान और मजेदार जानकारी ज़रूर देखिए।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "space",
+        "telescope",
+        "science for kids",
+        "bolt and pip",
+        "hindi kids video",
+        "अंतरिक्ष",
+        "दूरबीन"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-04T01:50:02.397Z",
+      "telegramMessageId": 570,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-04T01:37:45.186Z",
+    "generate": "2026-12-04T01:50:02.397Z",
     "publish": "2026-12-03T04:54:01.956Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
