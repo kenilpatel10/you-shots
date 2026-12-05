@@ -184,7 +184,8 @@
         "tech-013",
         "tech-014",
         "gh-oathbreaker-ai-oathburn",
-        "tech-011"
+        "tech-011",
+        "gh-pihedy-laravel-cobol"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6855,11 +6856,49 @@
       "approvedAt": "2026-12-05T08:41:52.321Z",
       "telegramMessageId": 580,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-05-ai-digest-en-gh-pihedy-laravel-cobol",
+      "kind": "short",
+      "topicId": "gh-pihedy-laravel-cobol",
+      "date": "2026-12-05",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "pihedy/laravel-cobol brings Laravel to COBOL",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-05T08:53:20.056Z",
+      "updatedAt": "2026-12-05T08:53:20.056Z",
+      "durationSeconds": 52.03333333333333,
+      "releaseTag": "draft-2026-12-05-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-05-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/835963456",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-05-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/835963489",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/835963501",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/835963520"
+      },
+      "description": "pihedy/laravel-cobol is an unofficial satirical web framework that ports Laravel syntax to COBOL. Designed as a parody for the age of AI coding agents, it showcases enterprise COBOL running web endpoints.\n\nSource: pihedy/laravel-cobol\nhttps://github.com/pihedy/laravel-cobol\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "laravel-cobol",
+        "cobol",
+        "laravel",
+        "ai",
+        "open source",
+        "pihedy",
+        "web framework"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The repository name must be exact (`pihedy/laravel-cobol`) once in the hook or answer."
+      ],
+      "telegramMessageId": 582,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-05T08:41:52.321Z",
+    "generate": "2026-12-05T08:53:20.056Z",
     "publish": "2026-12-05T04:16:51.703Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
