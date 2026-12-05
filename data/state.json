@@ -6791,10 +6791,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Why does fizzy water fizz",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-05T08:33:41.020Z",
-      "updatedAt": "2026-12-05T08:33:41.020Z",
+      "updatedAt": "2026-12-05T14:16:38.802Z",
       "durationSeconds": 42.833333333333336,
       "releaseTag": "draft-2026-12-05-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-05-en",
@@ -6818,6 +6818,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-05T08:33:41.020Z",
       "telegramMessageId": 578,
+      "youtubeVideoId": "uuFcpfMhiOM",
+      "scheduledFor": "2026-12-08T11:30:00.000Z",
+      "uploadedAt": "2026-12-05T14:16:38.802Z",
       "includes": []
     },
     {
@@ -6828,10 +6831,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "साधु केकड़े अपना खोल क्यों बदलते हैं",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-05T08:41:52.321Z",
-      "updatedAt": "2026-12-05T08:41:52.321Z",
+      "updatedAt": "2026-12-05T14:16:42.215Z",
       "durationSeconds": 45.53333333333333,
       "releaseTag": "draft-2026-12-05-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-05-hi",
@@ -6855,6 +6858,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-05T08:41:52.321Z",
       "telegramMessageId": 580,
+      "youtubeVideoId": "AKgP43LCW4A",
+      "scheduledFor": "2026-12-07T11:30:00.000Z",
+      "uploadedAt": "2026-12-05T14:16:42.215Z",
       "includes": []
     },
     {
@@ -6899,7 +6905,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-05T08:53:20.056Z",
-    "publish": "2026-12-05T04:16:51.703Z",
+    "publish": "2026-12-05T14:16:42.594Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
 }
