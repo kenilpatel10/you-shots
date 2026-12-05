@@ -160,7 +160,8 @@
         "ocean-023",
         "weather-nature-029",
         "dinosaurs-033",
-        "space-033"
+        "space-033",
+        "ocean-037"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6817,11 +6818,48 @@
       "approvedAt": "2026-12-05T08:33:41.020Z",
       "telegramMessageId": 578,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-05-hi-ocean-037",
+      "kind": "short",
+      "topicId": "ocean-037",
+      "date": "2026-12-05",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "साधु केकड़े अपना खोल क्यों बदलते हैं",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-05T08:41:52.321Z",
+      "updatedAt": "2026-12-05T08:41:52.321Z",
+      "durationSeconds": 45.53333333333333,
+      "releaseTag": "draft-2026-12-05-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-05-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/835931813",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-05-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/835931882",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/835931910",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/835931958"
+      },
+      "description": "साधु केकड़े बड़े होने पर अपना खोल क्यों बदलते हैं? जानिए बोल्ट के साथ इस मजेदार वीडियो में। बच्चों के लिए एक आसान और मजेदार विज्ञान वीडियो।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "hermit crab",
+        "ocean life",
+        "kids science",
+        "bolt and pip",
+        "hindi for kids",
+        "समुद्री जीव",
+        "बच्चों के वीडियो"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-05T08:41:52.321Z",
+      "telegramMessageId": 580,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-05T08:33:41.020Z",
+    "generate": "2026-12-05T08:41:52.321Z",
     "publish": "2026-12-05T04:16:51.703Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
