@@ -77,7 +77,8 @@
         "space-033",
         "ocean-037",
         "human-body-001",
-        "weather-nature-017"
+        "weather-nature-017",
+        "food-012"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6779,11 +6780,48 @@
       "reviewerIssues": [],
       "telegramMessageId": 572,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-05-en-food-012",
+      "kind": "short",
+      "topicId": "food-012",
+      "date": "2026-12-05",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Why does fizzy water fizz",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-05T08:33:41.020Z",
+      "updatedAt": "2026-12-05T08:33:41.020Z",
+      "durationSeconds": 42.833333333333336,
+      "releaseTag": "draft-2026-12-05-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-05-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/835908119",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-05-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/835908186",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/835908214",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/835908339"
+      },
+      "description": "Bolt explains why sparkling water gets so bubbly when you open the bottle. Learn how trapped gas escapes and try a fun dancing raisin experiment at home. Perfect science fun for curious young minds.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "fizzy water",
+        "science for kids",
+        "bolt and pip",
+        "bubbles",
+        "kitchen science",
+        "fun facts",
+        "kids learning"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-05T08:33:41.020Z",
+      "telegramMessageId": 578,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-04T02:02:03.151Z",
+    "generate": "2026-12-05T08:33:41.020Z",
     "publish": "2026-12-05T04:16:51.703Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
