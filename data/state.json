@@ -162,7 +162,8 @@
         "weather-nature-029",
         "dinosaurs-033",
         "space-033",
-        "ocean-037"
+        "ocean-037",
+        "human-body-001"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6938,11 +6939,47 @@
       "approvedAt": "2026-12-06T08:17:51.824Z",
       "telegramMessageId": 587,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-06-hi-human-body-001",
+      "kind": "short",
+      "topicId": "human-body-001",
+      "date": "2026-12-06",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "हमें उबासी क्यों आती है",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-06T08:24:01.508Z",
+      "updatedAt": "2026-12-06T08:24:01.508Z",
+      "durationSeconds": 40.5,
+      "releaseTag": "draft-2026-12-06-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-06-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840104663",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-06-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840104738",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840104778",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840104818"
+      },
+      "description": "जानिए कि हमें उबासी क्यों आती है और यह हमारे दिमाग को कैसे ठंडा रखती है। बच्चों के लिए एक मजेदार विज्ञान की जानकारी।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "yawning",
+        "human body",
+        "kids science",
+        "हिंदी",
+        "बोल्ट और पिप",
+        "शरीर के रहस्य"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-06T08:24:01.508Z",
+      "telegramMessageId": 589,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-06T08:17:51.824Z",
+    "generate": "2026-12-06T08:24:01.508Z",
     "publish": "2026-12-06T03:54:40.919Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
