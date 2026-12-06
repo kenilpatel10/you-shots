@@ -187,7 +187,8 @@
         "tech-014",
         "gh-oathbreaker-ai-oathburn",
         "tech-011",
-        "gh-pihedy-laravel-cobol"
+        "gh-pihedy-laravel-cobol",
+        "gh-l0k1ngg-how-to-train-your-gpt-zh"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6975,11 +6976,48 @@
       "approvedAt": "2026-12-06T08:24:01.508Z",
       "telegramMessageId": 589,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-06-ai-digest-en-gh-l0k1ngg-how-to-train-your-gpt-zh",
+      "kind": "short",
+      "topicId": "gh-l0k1ngg-how-to-train-your-gpt-zh",
+      "date": "2026-12-06",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "how-to-train-your-gpt-zh build a mini GPT from scratch",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-06T08:30:53.182Z",
+      "updatedAt": "2026-12-06T08:30:53.182Z",
+      "durationSeconds": 55.9,
+      "releaseTag": "draft-2026-12-06-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-06-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840122850",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-06-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840122909",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840122939",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840122978"
+      },
+      "description": "Learn how to build and train a custom GPT model from scratch using PyTorch. This interactive tutorial features step-by-step Jupyter notebooks with Chinese tokenization and local setup guides. It is designed for developers and students wanting to understand LLM internals.\n\nSource: l0K1ngg/how-to-train-your-gpt-zh\nhttps://github.com/l0K1ngg/how-to-train-your-gpt-zh\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "how-to-train-your-gpt-zh",
+        "gpt",
+        "pytorch",
+        "llm",
+        "deep learning",
+        "ai",
+        "machine learning",
+        "python"
+      ],
+      "reviewerIssues": [],
+      "telegramMessageId": 591,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-06T08:24:01.508Z",
+    "generate": "2026-12-06T08:30:53.182Z",
     "publish": "2026-12-06T03:54:40.919Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
