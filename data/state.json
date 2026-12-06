@@ -6780,6 +6780,7 @@
         "developer"
       ],
       "reviewerIssues": [],
+      "reminderSentAt": "2026-12-06T03:54:40.918Z",
       "telegramMessageId": 572,
       "includes": []
     },
@@ -6905,7 +6906,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-05T08:53:20.056Z",
-    "publish": "2026-12-05T22:16:52.164Z",
+    "publish": "2026-12-06T03:54:40.919Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
 }
