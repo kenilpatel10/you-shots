@@ -6915,10 +6915,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Why does a bicycle stay up when it moves",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-06T08:17:51.824Z",
-      "updatedAt": "2026-12-06T08:17:51.824Z",
+      "updatedAt": "2026-12-06T13:22:21.061Z",
       "durationSeconds": 43.166666666666664,
       "releaseTag": "draft-2026-12-06-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-06-en",
@@ -6941,6 +6941,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-06T08:17:51.824Z",
       "telegramMessageId": 587,
+      "youtubeVideoId": "XXiSHBx1pQ8",
+      "scheduledFor": "2026-12-09T11:30:00.000Z",
+      "uploadedAt": "2026-12-06T13:22:21.061Z",
       "includes": []
     },
     {
@@ -6951,10 +6954,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "हमें उबासी क्यों आती है",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-06T08:24:01.508Z",
-      "updatedAt": "2026-12-06T08:24:01.508Z",
+      "updatedAt": "2026-12-06T13:22:23.148Z",
       "durationSeconds": 40.5,
       "releaseTag": "draft-2026-12-06-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-06-hi",
@@ -6977,6 +6980,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-06T08:24:01.508Z",
       "telegramMessageId": 589,
+      "youtubeVideoId": "4GdZg_lI-Qs",
+      "scheduledFor": "2026-12-08T11:30:00.000Z",
+      "uploadedAt": "2026-12-06T13:22:23.148Z",
       "includes": []
     },
     {
@@ -7024,10 +7030,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Bolt & Pip's Big Week: How do telescopes see so far · Why do hermit crabs change shells and more",
-      "status": "drafted",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-06T11:58:07.108Z",
-      "updatedAt": "2026-12-06T11:58:07.108Z",
+      "updatedAt": "2026-12-06T13:22:26.901Z",
       "durationSeconds": 258.03333333333336,
       "releaseTag": "weekly-2026-W49-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W49-en",
@@ -7049,6 +7055,10 @@
         "compilation"
       ],
       "reviewerIssues": [],
+      "approvedAt": "2026-12-06T13:22:18.204Z",
+      "youtubeVideoId": "TNIb3wyFVMc",
+      "scheduledFor": "2026-12-10T11:30:00.000Z",
+      "uploadedAt": "2026-12-06T13:22:26.901Z",
       "includes": [
         "short-2026-11-30-en-space-033",
         "short-2026-12-01-en-ocean-037",
@@ -7104,7 +7114,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-06T08:30:53.182Z",
-    "publish": "2026-12-06T03:54:40.919Z",
+    "publish": "2026-12-06T13:22:27.269Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
 }
