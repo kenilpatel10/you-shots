@@ -7076,10 +7076,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "बोल्ट और पिप का बड़ा हफ़्ता: समुद्र का पानी हम क्यों नहीं पी सकते · सुबह घास पर ओस की बूंदें क्यों द",
-      "status": "drafted",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-06T12:28:57.295Z",
-      "updatedAt": "2026-12-06T12:28:57.295Z",
+      "updatedAt": "2026-12-06T21:48:57.843Z",
       "durationSeconds": 280.4,
       "releaseTag": "weekly-2026-W49-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W49-hi",
@@ -7101,6 +7101,10 @@
         "compilation"
       ],
       "reviewerIssues": [],
+      "approvedAt": "2026-12-06T21:48:52.736Z",
+      "youtubeVideoId": "y3Ya55W5S6Q",
+      "scheduledFor": "2026-12-09T11:30:00.000Z",
+      "uploadedAt": "2026-12-06T21:48:57.843Z",
       "includes": [
         "short-2026-11-30-hi-ocean-023",
         "short-2026-12-01-hi-weather-nature-029",
@@ -7114,7 +7118,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-06T08:30:53.182Z",
-    "publish": "2026-12-06T13:22:27.269Z",
+    "publish": "2026-12-06T21:48:58.373Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
 }
