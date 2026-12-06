@@ -170,7 +170,8 @@
       "usedFallbackScripts": [],
       "weeklyCompiled": [
         "2026-W47",
-        "2026-W48"
+        "2026-W48",
+        "2026-W49"
       ]
     },
     "ai-digest/en": {
@@ -7056,12 +7057,54 @@
         "short-2026-12-05-en-food-012",
         "short-2026-12-06-en-everyday-things-027"
       ]
+    },
+    {
+      "id": "weekly-2026-W49-hi",
+      "kind": "weekly",
+      "topicId": "2026-W49",
+      "date": "2026-12-06",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "बोल्ट और पिप का बड़ा हफ़्ता: समुद्र का पानी हम क्यों नहीं पी सकते · सुबह घास पर ओस की बूंदें क्यों द",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-06T12:28:57.295Z",
+      "updatedAt": "2026-12-06T12:28:57.295Z",
+      "durationSeconds": 280.4,
+      "releaseTag": "weekly-2026-W49-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W49-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840848406",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/weekly-2026-W49-hi/long.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840848583",
+        "thumbnail": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840848610",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840848637"
+      },
+      "description": "Bolt answers 6 big questions this week.\n\n00:00 समुद्र का पानी हम क्यों नहीं पी सकते\n00:48 सुबह घास पर ओस की बूंदें क्यों दिखती हैं\n01:32 डायनासोर के समय दुनिया कैसी दिखती थी\n02:17 दूरबीन इतनी दूर कैसे देख सकती है\n03:05 साधु केकड़े अपना खोल क्यों बदलते हैं\n03:53 हमें उबासी क्यों आती है\n\n• समुद्र का पानी हम क्यों नहीं पी सकते\n• सुबह घास पर ओस की बूंदें क्यों दिखती हैं\n• डायनासोर के समय दुनिया कैसी दिखती थी\n• दूरबीन इतनी दूर कैसे देख सकती है\n• साधु केकड़े अपना खोल क्यों बदलते हैं\n• हमें उबासी क्यों आती है\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "बच्चों के लिए",
+        "विज्ञान",
+        "क्यों",
+        "Bolt & Pip Hindi",
+        "bolt aur pip",
+        "hindi kids",
+        "compilation"
+      ],
+      "reviewerIssues": [],
+      "includes": [
+        "short-2026-11-30-hi-ocean-023",
+        "short-2026-12-01-hi-weather-nature-029",
+        "short-2026-12-03-hi-dinosaurs-033",
+        "short-2026-12-04-hi-space-033",
+        "short-2026-12-05-hi-ocean-037",
+        "short-2026-12-06-hi-human-body-001"
+      ]
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-06T08:30:53.182Z",
     "publish": "2026-12-06T03:54:40.919Z",
-    "weekly": "2026-12-06T11:58:07.108Z"
+    "weekly": "2026-12-06T12:28:57.295Z"
   }
 }
