@@ -78,7 +78,8 @@
         "ocean-037",
         "human-body-001",
         "weather-nature-017",
-        "food-012"
+        "food-012",
+        "everyday-things-027"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -6901,11 +6902,47 @@
       ],
       "telegramMessageId": 582,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-06-en-everyday-things-027",
+      "kind": "short",
+      "topicId": "everyday-things-027",
+      "date": "2026-12-06",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Why does a bicycle stay up when it moves",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-06T08:17:51.824Z",
+      "updatedAt": "2026-12-06T08:17:51.824Z",
+      "durationSeconds": 43.166666666666664,
+      "releaseTag": "draft-2026-12-06-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-06-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840087777",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-06-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840087837",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840087874",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840087932"
+      },
+      "description": "Bolt explains how spinning wheels and steering help a bicycle stay upright while moving. Learn how motion creates balance with a simple hands-on coin experiment. Designed for curious young learners aged 5 to 9.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "bicycle",
+        "how bikes work",
+        "science for kids",
+        "bolt and pip",
+        "physics for kids",
+        "everyday science"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-06T08:17:51.824Z",
+      "telegramMessageId": 587,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-05T08:53:20.056Z",
+    "generate": "2026-12-06T08:17:51.824Z",
     "publish": "2026-12-06T03:54:40.919Z",
     "weekly": "2026-11-29T12:32:18.582Z"
   }
