@@ -85,7 +85,8 @@
       "usedFallbackScripts": [],
       "weeklyCompiled": [
         "2026-W47",
-        "2026-W48"
+        "2026-W48",
+        "2026-W49"
       ]
     },
     "bolt-pip/hi": {
@@ -7013,12 +7014,54 @@
       "reviewerIssues": [],
       "telegramMessageId": 591,
       "includes": []
+    },
+    {
+      "id": "weekly-2026-W49-en",
+      "kind": "weekly",
+      "topicId": "2026-W49",
+      "date": "2026-12-06",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Bolt & Pip's Big Week: How do telescopes see so far · Why do hermit crabs change shells and more",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-06T11:58:07.108Z",
+      "updatedAt": "2026-12-06T11:58:07.108Z",
+      "durationSeconds": 258.03333333333336,
+      "releaseTag": "weekly-2026-W49-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W49-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840751843",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/weekly-2026-W49-en/long.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840751962",
+        "thumbnail": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840751991",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/840752009"
+      },
+      "description": "Bolt answers 6 big questions this week.\n\n00:00 How do telescopes see so far\n00:48 Why do hermit crabs change shells?\n01:27 Why do we yawn\n02:01 How do seeds grow into plants\n02:43 Why does fizzy water fizz\n03:28 Why does a bicycle stay up when it moves\n\n• How do telescopes see so far\n• Why do hermit crabs change shells?\n• Why do we yawn\n• How do seeds grow into plants\n• Why does fizzy water fizz\n• Why does a bicycle stay up when it moves\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "kids",
+        "learning",
+        "science for kids",
+        "why questions",
+        "Bolt & Pip",
+        "bolt and pip",
+        "compilation"
+      ],
+      "reviewerIssues": [],
+      "includes": [
+        "short-2026-11-30-en-space-033",
+        "short-2026-12-01-en-ocean-037",
+        "short-2026-12-03-en-human-body-001",
+        "short-2026-12-04-en-weather-nature-017",
+        "short-2026-12-05-en-food-012",
+        "short-2026-12-06-en-everyday-things-027"
+      ]
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-06T08:30:53.182Z",
     "publish": "2026-12-06T03:54:40.919Z",
-    "weekly": "2026-11-29T12:32:18.582Z"
+    "weekly": "2026-12-06T11:58:07.108Z"
   }
 }
