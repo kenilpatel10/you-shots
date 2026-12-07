@@ -192,7 +192,8 @@
         "gh-oathbreaker-ai-oathburn",
         "tech-011",
         "gh-pihedy-laravel-cobol",
-        "gh-l0k1ngg-how-to-train-your-gpt-zh"
+        "gh-l0k1ngg-how-to-train-your-gpt-zh",
+        "gh-hkuds-game-anything"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7189,11 +7190,51 @@
       "approvedAt": "2026-12-07T09:22:58.567Z",
       "telegramMessageId": 607,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-07-ai-digest-en-gh-hkuds-game-anything",
+      "kind": "short",
+      "topicId": "gh-hkuds-game-anything",
+      "date": "2026-12-07",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "HKUDS/Game-Anything Turn Learning into AI Games",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-07T09:39:10.292Z",
+      "updatedAt": "2026-12-07T09:39:10.292Z",
+      "durationSeconds": 53.2,
+      "releaseTag": "draft-2026-12-07-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-07-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/844857258",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-07-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/844857341",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/844857381",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/844857445"
+      },
+      "description": "Game-Anything is an open-source platform that turns any subject into interactive browser games using AI. Instead of reading docs or taking quizzes, learners apply concepts directly through game decisions. It is designed for students and developers who want to learn through interactive play.\n\nSource: HKUDS/Game-Anything\nhttps://github.com/HKUDS/Game-Anything\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "hkuds/game-anything",
+        "game-anything",
+        "ai agents",
+        "browser games",
+        "edtech",
+        "game development",
+        "javascript"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The repository name must be exact as specified in the notes ('HKUDS/Game-Anything') in either the hook or answer section.",
+        "[attempt 1] The answer section must state what you would use it for in one everyday sentence.",
+        "[validator 1] invented statistics/studies: \\bstud(y|ies)\\b"
+      ],
+      "telegramMessageId": 609,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-07T09:22:58.567Z",
+    "generate": "2026-12-07T09:39:10.292Z",
     "publish": "2026-12-07T03:24:58.692Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
