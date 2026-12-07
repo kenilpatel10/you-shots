@@ -165,7 +165,8 @@
         "dinosaurs-033",
         "space-033",
         "ocean-037",
-        "human-body-001"
+        "human-body-001",
+        "weather-nature-017"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7153,11 +7154,46 @@
       "approvedAt": "2026-12-07T09:09:11.219Z",
       "telegramMessageId": 605,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-07-hi-weather-nature-017",
+      "kind": "short",
+      "topicId": "weather-nature-017",
+      "date": "2026-12-07",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "बीज पौधे कैसे बनते हैं",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-07T09:22:58.567Z",
+      "updatedAt": "2026-12-07T09:22:58.567Z",
+      "durationSeconds": 41.233333333333334,
+      "releaseTag": "draft-2026-12-07-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-07-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/844800870",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-07-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/844800957",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/844801012",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/844801081"
+      },
+      "description": "इस वीडियो में बच्चे सीखेंगे कि बीज से पौधा कैसे उगता है। आसान उदाहरणों और मजेदार प्रयोग के साथ विज्ञान समझें।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "science for kids",
+        "botany for kids",
+        "hindi kids video",
+        "how seeds grow",
+        "bolt and pip"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-07T09:22:58.567Z",
+      "telegramMessageId": 607,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-07T09:09:11.219Z",
+    "generate": "2026-12-07T09:22:58.567Z",
     "publish": "2026-12-07T03:24:58.692Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
