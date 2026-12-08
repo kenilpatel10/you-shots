@@ -80,7 +80,8 @@
         "weather-nature-017",
         "food-012",
         "everyday-things-027",
-        "how-things-work-023"
+        "how-things-work-023",
+        "animals-005"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7237,11 +7238,50 @@
       ],
       "telegramMessageId": 609,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-08-en-animals-005",
+      "kind": "short",
+      "topicId": "animals-005",
+      "date": "2026-12-08",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Why do rabbits have long ears",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-08T11:29:44.440Z",
+      "updatedAt": "2026-12-08T11:29:44.440Z",
+      "durationSeconds": 41.7,
+      "releaseTag": "draft-2026-12-08-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-08-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/850153221",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-08-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/850153271",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/850153300",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/850153347"
+      },
+      "description": "Bolt explains how a rabbit's long ears help catch distant sounds and keep the rabbit cool. Children learn fun nature facts and try a simple sound experiment at home.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "rabbits",
+        "animal facts",
+        "science for kids",
+        "bolt and pip",
+        "ears",
+        "nature"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] Fact accuracy in wowFact: Rabbits rotate their ears about 270 degrees, not all the way around (360 degrees). Updated wording to 'almost all the way around' to remain factually accurate for young children.",
+        "[validator 1] experiment involves pouring/handling but does not say \"ask a grown-up\""
+      ],
+      "approvedAt": "2026-12-08T11:29:44.440Z",
+      "telegramMessageId": 614,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-07T09:39:10.292Z",
+    "generate": "2026-12-08T11:29:44.440Z",
     "publish": "2026-12-08T04:19:22.917Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
