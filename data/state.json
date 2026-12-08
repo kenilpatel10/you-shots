@@ -195,7 +195,8 @@
         "tech-011",
         "gh-pihedy-laravel-cobol",
         "gh-l0k1ngg-how-to-train-your-gpt-zh",
-        "gh-hkuds-game-anything"
+        "gh-hkuds-game-anything",
+        "gh-el4cteo-rust-blender-mcp"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7316,11 +7317,51 @@
       "approvedAt": "2026-12-08T11:41:19.163Z",
       "telegramMessageId": 616,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-08-ai-digest-en-gh-el4cteo-rust-blender-mcp",
+      "kind": "short",
+      "topicId": "gh-el4cteo-rust-blender-mcp",
+      "date": "2026-12-08",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "rust-blender-mcp connects AI agents to Blender",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-08T11:53:37.938Z",
+      "updatedAt": "2026-12-08T11:53:37.938Z",
+      "durationSeconds": 55.13333333333333,
+      "releaseTag": "draft-2026-12-08-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-08-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/850239742",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-08-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/850239807",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/850239833",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/850239882"
+      },
+      "description": "rust-blender-mcp is an open-source Model Context Protocol server that links AI assistants to Blender. It allows developers and 3D artists to run batch modeling, material shading, and rendering commands safely with high performance.\n\nSource: EL4CTEO/rust-blender-mcp\nhttps://github.com/EL4CTEO/rust-blender-mcp\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "rust-blender-mcp",
+        "blender",
+        "rust",
+        "mcp",
+        "ai tools",
+        "3d modeling",
+        "claude",
+        "open source"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The wowFact section should explicitly state the system requirement (requires Blender 4.2 or newer).",
+        "[attempt 1] The script should state what you would use it for in one simple everyday sentence."
+      ],
+      "telegramMessageId": 618,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-08T11:41:19.163Z",
+    "generate": "2026-12-08T11:53:37.938Z",
     "publish": "2026-12-08T04:19:22.917Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
