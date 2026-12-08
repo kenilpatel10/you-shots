@@ -167,7 +167,8 @@
         "space-033",
         "ocean-037",
         "human-body-001",
-        "weather-nature-017"
+        "weather-nature-017",
+        "food-013"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7277,11 +7278,49 @@
       "approvedAt": "2026-12-08T11:29:44.440Z",
       "telegramMessageId": 614,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-08-hi-food-013",
+      "kind": "short",
+      "topicId": "food-013",
+      "date": "2026-12-08",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "सब्जियां क्यों खानी चाहिए",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-08T11:41:19.163Z",
+      "updatedAt": "2026-12-08T11:41:19.163Z",
+      "durationSeconds": 36.8,
+      "releaseTag": "draft-2026-12-08-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-08-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/850195970",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-08-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/850196055",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/850196110",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/850196156"
+      },
+      "description": "बोल्ट के साथ जानिए कि बच्चों को हरी सब्जियां और पौष्टिक खाना क्यों खाना चाहिए। यह बच्चों के लिए एक सरल और मजेदार विज्ञान वीडियो है।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "सब्जी",
+        "फूड",
+        "बच्चे",
+        "साइंस",
+        "bolt and pip"
+      ],
+      "reviewerIssues": [
+        "[validator 1] estimated length 59.0s (target 44–58s)",
+        "[validator 1] banned words: मार"
+      ],
+      "approvedAt": "2026-12-08T11:41:19.163Z",
+      "telegramMessageId": 616,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-08T11:29:44.440Z",
+    "generate": "2026-12-08T11:41:19.163Z",
     "publish": "2026-12-08T04:19:22.917Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
