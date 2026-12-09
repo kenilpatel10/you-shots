@@ -7242,6 +7242,7 @@
         "[attempt 1] The answer section must state what you would use it for in one everyday sentence.",
         "[validator 1] invented statistics/studies: \\bstud(y|ies)\\b"
       ],
+      "reminderSentAt": "2026-12-09T16:28:31.482Z",
       "telegramMessageId": 609,
       "includes": []
     },
@@ -7376,10 +7377,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Why do we feel bored",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-09T12:05:45.728Z",
-      "updatedAt": "2026-12-09T12:05:45.728Z",
+      "updatedAt": "2026-12-09T16:28:33.694Z",
       "durationSeconds": 38.46666666666667,
       "releaseTag": "draft-2026-12-09-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-09-en",
@@ -7402,6 +7403,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-09T12:05:45.728Z",
       "telegramMessageId": 623,
+      "youtubeVideoId": "l9SwpG5sPH0",
+      "scheduledFor": "2026-12-13T11:30:00.000Z",
+      "uploadedAt": "2026-12-09T16:28:33.694Z",
       "includes": []
     },
     {
@@ -7412,10 +7416,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "चलती हुई साइकिल क्यों नहीं गिरती",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-09T12:13:11.296Z",
-      "updatedAt": "2026-12-09T12:13:11.296Z",
+      "updatedAt": "2026-12-09T16:28:36.429Z",
       "durationSeconds": 42,
       "releaseTag": "draft-2026-12-09-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-09-hi",
@@ -7439,6 +7443,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-09T12:13:11.296Z",
       "telegramMessageId": 625,
+      "youtubeVideoId": "-M5v6qBez6Y",
+      "scheduledFor": "2026-12-12T11:30:00.000Z",
+      "uploadedAt": "2026-12-09T16:28:36.429Z",
       "includes": []
     },
     {
@@ -7485,7 +7492,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-09T12:22:53.807Z",
-    "publish": "2026-12-09T02:32:45.175Z",
+    "publish": "2026-12-09T16:28:36.715Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
 }
