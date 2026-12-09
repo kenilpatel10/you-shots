@@ -198,7 +198,8 @@
         "gh-pihedy-laravel-cobol",
         "gh-l0k1ngg-how-to-train-your-gpt-zh",
         "gh-hkuds-game-anything",
-        "gh-el4cteo-rust-blender-mcp"
+        "gh-el4cteo-rust-blender-mcp",
+        "gh-aporiafox-ai-xue"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7439,11 +7440,51 @@
       "approvedAt": "2026-12-09T12:13:11.296Z",
       "telegramMessageId": 625,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-09-ai-digest-en-gh-aporiafox-ai-xue",
+      "kind": "short",
+      "topicId": "gh-aporiafox-ai-xue",
+      "date": "2026-12-09",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "aporiafox/AI-Xue free high school AI textbook",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-09T12:22:53.807Z",
+      "updatedAt": "2026-12-09T12:22:53.807Z",
+      "durationSeconds": 48.1,
+      "releaseTag": "draft-2026-12-09-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-09-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/855275376",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-09-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/855275444",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/855275511",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/855275578"
+      },
+      "description": "Discover aporiafox/AI-Xue, a free high-school AI and LLM math textbook featuring bilingual editions and interactive labs. Built for students and curious readers using Typst.\n\nSource: aporiafox/AI-Xue\nhttps://github.com/aporiafox/AI-Xue\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "ai-xue",
+        "typst",
+        "textbook",
+        "education",
+        "llm",
+        "python"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The repository name should be stated exactly as 'aporiafox/AI-Xue' in the hook or answer.",
+        "[attempt 1] The answer must state what you would use the project for in one everyday sentence.",
+        "[validator 1] estimated length 58.9s (target 44–58s)",
+        "[attempt 2] The script omitted the repository's license (CC BY-NC-SA 4.0 and MIT) in the hook or answer section, which is required when specified in the source notes."
+      ],
+      "telegramMessageId": 627,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-09T12:13:11.296Z",
+    "generate": "2026-12-09T12:22:53.807Z",
     "publish": "2026-12-09T02:32:45.175Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
