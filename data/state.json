@@ -169,7 +169,8 @@
         "ocean-037",
         "human-body-001",
         "weather-nature-017",
-        "food-013"
+        "food-013",
+        "everyday-things-027"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7401,11 +7402,48 @@
       "approvedAt": "2026-12-09T12:05:45.728Z",
       "telegramMessageId": 623,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-09-hi-everyday-things-027",
+      "kind": "short",
+      "topicId": "everyday-things-027",
+      "date": "2026-12-09",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "चलती हुई साइकिल क्यों नहीं गिरती",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-09T12:13:11.296Z",
+      "updatedAt": "2026-12-09T12:13:11.296Z",
+      "durationSeconds": 42,
+      "releaseTag": "draft-2026-12-09-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-09-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/855238532",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-09-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/855238615",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/855238659",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/855238733"
+      },
+      "description": "जानिए साइकिल चलते समय कैसे संतुलन बनाए रखती है। घूमते पहियों के विज्ञान को बच्चों के लिए आसान उदाहरण के साथ समझें।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "साइकिल",
+        "विज्ञान",
+        "बच्चों के खेल",
+        "लट्टू",
+        "science for kids",
+        "bolt and pip",
+        "hindi shorts"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-09T12:13:11.296Z",
+      "telegramMessageId": 625,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-09T12:05:45.728Z",
+    "generate": "2026-12-09T12:13:11.296Z",
     "publish": "2026-12-09T02:32:45.175Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
