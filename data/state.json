@@ -81,7 +81,8 @@
         "food-012",
         "everyday-things-027",
         "how-things-work-023",
-        "animals-005"
+        "animals-005",
+        "feelings-friendship-028"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7364,11 +7365,47 @@
       ],
       "telegramMessageId": 618,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-09-en-feelings-friendship-028",
+      "kind": "short",
+      "topicId": "feelings-friendship-028",
+      "date": "2026-12-09",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Why do we feel bored",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-09T12:05:45.728Z",
+      "updatedAt": "2026-12-09T12:05:45.728Z",
+      "durationSeconds": 38.46666666666667,
+      "releaseTag": "draft-2026-12-09-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-09-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/855210563",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-09-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/855210617",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/855210662",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/855210725"
+      },
+      "description": "Learn why we feel bored and how our amazing brains ask for fun new activities. Discover how boredom actually helps us become more creative.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "boredom",
+        "feelings",
+        "kids science",
+        "brain facts",
+        "emotions",
+        "creativity"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-09T12:05:45.728Z",
+      "telegramMessageId": 623,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-08T11:53:37.938Z",
+    "generate": "2026-12-09T12:05:45.728Z",
     "publish": "2026-12-09T02:32:45.175Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
