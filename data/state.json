@@ -82,7 +82,8 @@
         "everyday-things-027",
         "how-things-work-023",
         "animals-005",
-        "feelings-friendship-028"
+        "feelings-friendship-028",
+        "dinosaurs-021"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7487,11 +7488,51 @@
       ],
       "telegramMessageId": 627,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-10-en-dinosaurs-021",
+      "kind": "short",
+      "topicId": "dinosaurs-021",
+      "date": "2026-12-10",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Are birds really dinosaurs",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-10T14:57:44.451Z",
+      "updatedAt": "2026-12-10T14:57:44.451Z",
+      "durationSeconds": 41.9,
+      "releaseTag": "draft-2026-12-10-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-10-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/860873480",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-10-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/860873548",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/860873618",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/860873707"
+      },
+      "description": "Learn how modern birds are connected to ancient dinosaurs in this fun video for kids. Bolt explains how feathered dinosaurs lived long ago and are related to the birds we see today. Discover fascinating dinosaur facts with Bolt and Pip.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "dinosaurs",
+        "birds",
+        "dinosaur facts",
+        "science for kids",
+        "bolt and pip",
+        "nature for kids",
+        "fun facts"
+      ],
+      "reviewerIssues": [
+        "[validator 1] invented statistics/studies: \\bscientists (say|found|discovered)",
+        "[attempt 2] Fact check: While some close relatives of T. rex had feathers, direct evidence for feathers on T. rex hatchlings is an inference rather than a proven fact. Rephrased wowFact to focus on the indisputable scientific fact that many ancient dinosaurs had soft feathers."
+      ],
+      "approvedAt": "2026-12-10T14:57:44.451Z",
+      "telegramMessageId": 632,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-09T12:22:53.807Z",
+    "generate": "2026-12-10T14:57:44.451Z",
     "publish": "2026-12-10T06:49:01.988Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
