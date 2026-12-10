@@ -201,7 +201,8 @@
         "gh-l0k1ngg-how-to-train-your-gpt-zh",
         "gh-hkuds-game-anything",
         "gh-el4cteo-rust-blender-mcp",
-        "gh-aporiafox-ai-xue"
+        "gh-aporiafox-ai-xue",
+        "gh-dominikscholz-walzer"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7568,11 +7569,50 @@
       "approvedAt": "2026-12-10T15:04:22.120Z",
       "telegramMessageId": 634,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-10-ai-digest-en-gh-dominikscholz-walzer",
+      "kind": "short",
+      "topicId": "gh-dominikscholz-walzer",
+      "date": "2026-12-10",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "walzer: write music in code with a small Rust engine",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-10T15:12:21.955Z",
+      "updatedAt": "2026-12-10T15:12:21.955Z",
+      "durationSeconds": 44.46666666666667,
+      "releaseTag": "draft-2026-12-10-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-10-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/860934196",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-10-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/860934305",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/860934367",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/860934451"
+      },
+      "description": "Walzer is an AI-first open source tool that lets developers write songs in JavaScript and play them in apps using a lightweight Rust and WASM engine. It is built for developers and creators looking to add dynamic music without large audio files.\n\nSource: DominikScholz/walzer\nhttps://github.com/DominikScholz/walzer\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "walzer",
+        "typescript",
+        "rust",
+        "wasm",
+        "audio",
+        "music",
+        "ai",
+        "gameaudio"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The original script failed to mention the MIT license specified in the source notes."
+      ],
+      "telegramMessageId": 636,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-10T15:04:22.120Z",
+    "generate": "2026-12-10T15:12:21.955Z",
     "publish": "2026-12-10T06:49:01.988Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
