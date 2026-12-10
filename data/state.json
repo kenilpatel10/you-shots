@@ -171,7 +171,8 @@
         "human-body-001",
         "weather-nature-017",
         "food-013",
-        "everyday-things-027"
+        "everyday-things-027",
+        "how-things-work-023"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7528,11 +7529,50 @@
       "approvedAt": "2026-12-10T14:57:44.451Z",
       "telegramMessageId": 632,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-10-hi-how-things-work-023",
+      "kind": "short",
+      "topicId": "how-things-work-023",
+      "date": "2026-12-10",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "कंप्यूटर कैसे सोचता है",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-10T15:04:22.120Z",
+      "updatedAt": "2026-12-10T15:04:22.120Z",
+      "durationSeconds": 45.7,
+      "releaseTag": "draft-2026-12-10-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-10-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/860899851",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-10-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/860899962",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/860900017",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/860900085"
+      },
+      "description": "जानिए कंप्यूटर कैसे काम करता है और उसके नन्हे स्विच कैसे काम करते हैं। बच्चों के लिए बोल्ट का एक मजेदार और सरल विज्ञान वीडियो।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "computer",
+        "hindi science",
+        "bolt and pip",
+        "kids science",
+        "how computers work",
+        "stem for kids",
+        "science for kids"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The total spoken word count (78 words) is below the required range of 81–104 words."
+      ],
+      "approvedAt": "2026-12-10T15:04:22.120Z",
+      "telegramMessageId": 634,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-10T14:57:44.451Z",
+    "generate": "2026-12-10T15:04:22.120Z",
     "publish": "2026-12-10T06:49:01.988Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
