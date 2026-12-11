@@ -83,7 +83,8 @@
         "how-things-work-023",
         "animals-005",
         "feelings-friendship-028",
-        "dinosaurs-021"
+        "dinosaurs-021",
+        "ocean-030"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7616,11 +7617,47 @@
       ],
       "telegramMessageId": 636,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-11-en-ocean-030",
+      "kind": "short",
+      "topicId": "ocean-030",
+      "date": "2026-12-11",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "How do dolphins talk to each other",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-11T15:56:54.682Z",
+      "updatedAt": "2026-12-11T15:56:54.682Z",
+      "durationSeconds": 40.766666666666666,
+      "releaseTag": "draft-2026-12-11-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-11-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/866093394",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-11-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/866093501",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/866093535",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/866093581"
+      },
+      "description": "Learn how dolphins communicate underwater using unique whistles and clicks. Bolt explains dolphin sounds with a fun ocean experiment to try at home.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "dolphins",
+        "ocean life",
+        "dolphin sounds",
+        "science for kids",
+        "bolt and pip",
+        "ocean animals"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-11T15:56:54.682Z",
+      "telegramMessageId": 642,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-10T15:12:21.955Z",
+    "generate": "2026-12-11T15:56:54.682Z",
     "publish": "2026-12-11T14:57:44.795Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
