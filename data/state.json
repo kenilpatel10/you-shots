@@ -7369,6 +7369,7 @@
         "[attempt 1] The wowFact section should explicitly state the system requirement (requires Blender 4.2 or newer).",
         "[attempt 1] The script should state what you would use it for in one simple everyday sentence."
       ],
+      "reminderSentAt": "2026-12-11T00:02:57.146Z",
       "telegramMessageId": 618,
       "includes": []
     },
@@ -7499,10 +7500,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Are birds really dinosaurs",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-10T14:57:44.451Z",
-      "updatedAt": "2026-12-10T14:57:44.451Z",
+      "updatedAt": "2026-12-11T00:03:00.367Z",
       "durationSeconds": 41.9,
       "releaseTag": "draft-2026-12-10-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-10-en",
@@ -7529,6 +7530,9 @@
       ],
       "approvedAt": "2026-12-10T14:57:44.451Z",
       "telegramMessageId": 632,
+      "youtubeVideoId": "lpUD7NAjypo",
+      "scheduledFor": "2026-12-14T11:30:00.000Z",
+      "uploadedAt": "2026-12-11T00:03:00.367Z",
       "includes": []
     },
     {
@@ -7539,10 +7543,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "कंप्यूटर कैसे सोचता है",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-10T15:04:22.120Z",
-      "updatedAt": "2026-12-10T15:04:22.120Z",
+      "updatedAt": "2026-12-11T00:03:04.462Z",
       "durationSeconds": 45.7,
       "releaseTag": "draft-2026-12-10-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-10-hi",
@@ -7568,6 +7572,9 @@
       ],
       "approvedAt": "2026-12-10T15:04:22.120Z",
       "telegramMessageId": 634,
+      "youtubeVideoId": "y7xUwzSkdcQ",
+      "scheduledFor": "2026-12-13T11:30:00.000Z",
+      "uploadedAt": "2026-12-11T00:03:04.462Z",
       "includes": []
     },
     {
@@ -7613,7 +7620,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-10T15:12:21.955Z",
-    "publish": "2026-12-10T06:49:01.988Z",
+    "publish": "2026-12-11T00:03:04.913Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
 }
