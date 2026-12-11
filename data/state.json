@@ -173,7 +173,8 @@
         "weather-nature-017",
         "food-013",
         "everyday-things-027",
-        "how-things-work-023"
+        "how-things-work-023",
+        "animals-006"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7653,11 +7654,49 @@
       "approvedAt": "2026-12-11T15:56:54.682Z",
       "telegramMessageId": 642,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-11-hi-animals-006",
+      "kind": "short",
+      "topicId": "animals-006",
+      "date": "2026-12-11",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "गाय मूं क्यों करती है",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-11T16:06:47.519Z",
+      "updatedAt": "2026-12-11T16:06:47.519Z",
+      "durationSeconds": 42.666666666666664,
+      "releaseTag": "draft-2026-12-11-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-11-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/866130907",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-11-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/866130987",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/866131035",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/866131077"
+      },
+      "description": "इस वीडियो में बोल्ट बच्चों को समझाता है कि गायें मूं आवाज़ क्यों निकालती हैं। बच्चे जानेंगे कि जानवर आपस में अपनी बात कैसे बताते हैं। घर पर करने के लिए एक आसान और सुरक्षित गतिविधि भी शामिल है।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "cows",
+        "animals",
+        "kids learning",
+        "bolt and pip",
+        "hindi science",
+        "cow sound"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] Total spoken word count was 80 words, which is below the minimum required total of 81-104 words."
+      ],
+      "approvedAt": "2026-12-11T16:06:47.519Z",
+      "telegramMessageId": 644,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-11T15:56:54.682Z",
+    "generate": "2026-12-11T16:06:47.519Z",
     "publish": "2026-12-11T14:57:44.795Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
