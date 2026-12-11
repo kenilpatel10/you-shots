@@ -7489,6 +7489,7 @@
         "[validator 1] estimated length 58.9s (target 44–58s)",
         "[attempt 2] The script omitted the repository's license (CC BY-NC-SA 4.0 and MIT) in the hook or answer section, which is required when specified in the source notes."
       ],
+      "reminderSentAt": "2026-12-11T14:57:44.795Z",
       "telegramMessageId": 627,
       "includes": []
     },
@@ -7620,7 +7621,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-10T15:12:21.955Z",
-    "publish": "2026-12-11T00:03:04.913Z",
+    "publish": "2026-12-11T14:57:44.795Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
 }
