@@ -204,7 +204,8 @@
         "gh-hkuds-game-anything",
         "gh-el4cteo-rust-blender-mcp",
         "gh-aporiafox-ai-xue",
-        "gh-dominikscholz-walzer"
+        "gh-dominikscholz-walzer",
+        "gh-51bodila-all-uncensored-ai"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7692,11 +7693,47 @@
       "approvedAt": "2026-12-11T16:06:47.519Z",
       "telegramMessageId": 644,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-11-ai-digest-en-gh-51bodila-all-uncensored-ai",
+      "kind": "short",
+      "topicId": "gh-51bodila-all-uncensored-ai",
+      "date": "2026-12-11",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "all-uncensored-ai Auto installs local AI models",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-11T16:15:28.437Z",
+      "updatedAt": "2026-12-11T16:15:28.437Z",
+      "durationSeconds": 52.03333333333333,
+      "releaseTag": "draft-2026-12-11-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-11-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/866162988",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-11-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/866163115",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/866163203",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/866163301"
+      },
+      "description": "51bodila/all-uncensored-ai is an open-source Python tool that automatically selects, installs, and tunes local AI models using Ollama. It evaluates your computer hardware to set optimal memory context and benchmark model responses. It is designed for developers wanting private offline AI without manual configuration.\n\nSource: 51bodila/all-uncensored-ai\nhttps://github.com/51bodila/all-uncensored-ai\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "51bodila",
+        "all-uncensored-ai",
+        "ollama",
+        "local ai",
+        "python",
+        "open source",
+        "llm"
+      ],
+      "reviewerIssues": [],
+      "telegramMessageId": 646,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-11T16:06:47.519Z",
+    "generate": "2026-12-11T16:15:28.437Z",
     "publish": "2026-12-11T14:57:44.795Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
