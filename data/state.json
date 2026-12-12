@@ -84,7 +84,8 @@
         "animals-005",
         "feelings-friendship-028",
         "dinosaurs-021",
-        "ocean-030"
+        "ocean-030",
+        "food-026"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7735,11 +7736,48 @@
       "reviewerIssues": [],
       "telegramMessageId": 646,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-12-en-food-026",
+      "kind": "short",
+      "topicId": "food-026",
+      "date": "2026-12-12",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "How Bees Help Make Our Food",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-12T15:10:37.675Z",
+      "updatedAt": "2026-12-12T15:10:37.675Z",
+      "durationSeconds": 46.3,
+      "releaseTag": "draft-2026-12-12-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-12-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/870579410",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-12-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/870579483",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/870579509",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/870579547"
+      },
+      "description": "Learn how buzzing bees move pollen between flowers to help grow delicious fruits. Bolt explains pollination using a simple glitter comparison for kids. Perfect for young curious minds learning about nature and food.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "bees",
+        "pollination",
+        "how food grows",
+        "science for kids",
+        "bolt and pip",
+        "insects",
+        "nature for kids"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-12T15:10:37.675Z",
+      "telegramMessageId": 650,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-11T16:15:28.437Z",
+    "generate": "2026-12-12T15:10:37.675Z",
     "publish": "2026-12-12T07:40:19.275Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
