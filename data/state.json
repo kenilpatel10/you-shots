@@ -207,7 +207,8 @@
         "gh-el4cteo-rust-blender-mcp",
         "gh-aporiafox-ai-xue",
         "gh-dominikscholz-walzer",
-        "gh-51bodila-all-uncensored-ai"
+        "gh-51bodila-all-uncensored-ai",
+        "gh-erkamyaman-sleepytoken"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7813,11 +7814,50 @@
       "approvedAt": "2026-12-12T15:23:31.117Z",
       "telegramMessageId": 652,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-12-ai-digest-en-gh-erkamyaman-sleepytoken",
+      "kind": "short",
+      "topicId": "gh-erkamyaman-sleepytoken",
+      "date": "2026-12-12",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "sleepytoken spend leftover AI tokens overnight",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-12T15:30:03.413Z",
+      "updatedAt": "2026-12-12T15:30:03.413Z",
+      "durationSeconds": 45.46666666666667,
+      "releaseTag": "draft-2026-12-12-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-12-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/870649411",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-12-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/870649507",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/870649549",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/870649597"
+      },
+      "description": "sleepytoken is an open-source Rust CLI that uses leftover AI subscription tokens overnight to build projects from your notes. It helps developers put unused Claude, Codex, and Gemini query limits to work without extra costs.\n\nSource: erkamyaman/sleepytoken\nhttps://github.com/erkamyaman/sleepytoken\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "sleepytoken",
+        "rust",
+        "ai agents",
+        "developer tools",
+        "claude",
+        "gemini",
+        "cli",
+        "open source"
+      ],
+      "reviewerIssues": [
+        "[validator 1] estimated length 59.1s (target 44–58s)"
+      ],
+      "telegramMessageId": 654,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-12T15:23:31.117Z",
+    "generate": "2026-12-12T15:30:03.413Z",
     "publish": "2026-12-12T07:40:19.275Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
