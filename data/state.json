@@ -175,7 +175,8 @@
         "food-013",
         "everyday-things-027",
         "how-things-work-023",
-        "animals-006"
+        "animals-006",
+        "feelings-friendship-028"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7773,11 +7774,50 @@
       "approvedAt": "2026-12-12T15:10:37.675Z",
       "telegramMessageId": 650,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-12-hi-feelings-friendship-028",
+      "kind": "short",
+      "topicId": "feelings-friendship-028",
+      "date": "2026-12-12",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "हमें बोरियत क्यों होती है",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-12T15:23:31.117Z",
+      "updatedAt": "2026-12-12T15:23:31.117Z",
+      "durationSeconds": 40.96666666666667,
+      "releaseTag": "draft-2026-12-12-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-12-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/870623920",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-12-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/870623976",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/870624003",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/870624042"
+      },
+      "description": "जानिए कि हमें बोरियत क्यों महसूस होती है और हमारा दिमाग नई चीजें सीखने के लिए कैसे काम करता है। बच्चों के लिए एक आसान और मजेदार वीडियो।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "feelings",
+        "kids science",
+        "bolt and pip",
+        "hindi kids video",
+        "boredom",
+        "brain facts"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The experiment section handles materials but lacks the mandatory safety phrase 'बड़ों से मदद लो'.",
+        "[attempt 1] The total spoken word count (79 words) is below the required range of 81–104 words."
+      ],
+      "approvedAt": "2026-12-12T15:23:31.117Z",
+      "telegramMessageId": 652,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-12T15:10:37.675Z",
+    "generate": "2026-12-12T15:23:31.117Z",
     "publish": "2026-12-12T07:40:19.275Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
