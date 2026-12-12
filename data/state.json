@@ -7628,10 +7628,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "How do dolphins talk to each other",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-11T15:56:54.682Z",
-      "updatedAt": "2026-12-11T15:56:54.682Z",
+      "updatedAt": "2026-12-12T07:40:16.626Z",
       "durationSeconds": 40.766666666666666,
       "releaseTag": "draft-2026-12-11-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-11-en",
@@ -7654,6 +7654,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-11T15:56:54.682Z",
       "telegramMessageId": 642,
+      "youtubeVideoId": "wPcP3ctMYUY",
+      "scheduledFor": "2026-12-15T11:30:00.000Z",
+      "uploadedAt": "2026-12-12T07:40:16.626Z",
       "includes": []
     },
     {
@@ -7664,10 +7667,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "गाय मूं क्यों करती है",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-11T16:06:47.519Z",
-      "updatedAt": "2026-12-11T16:06:47.519Z",
+      "updatedAt": "2026-12-12T07:40:18.971Z",
       "durationSeconds": 42.666666666666664,
       "releaseTag": "draft-2026-12-11-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-11-hi",
@@ -7692,6 +7695,9 @@
       ],
       "approvedAt": "2026-12-11T16:06:47.519Z",
       "telegramMessageId": 644,
+      "youtubeVideoId": "BUgBRYWCeSI",
+      "scheduledFor": "2026-12-14T11:30:00.000Z",
+      "uploadedAt": "2026-12-12T07:40:18.971Z",
       "includes": []
     },
     {
@@ -7734,7 +7740,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-11T16:15:28.437Z",
-    "publish": "2026-12-11T14:57:44.795Z",
+    "publish": "2026-12-12T07:40:19.275Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
 }
