@@ -210,7 +210,8 @@
         "gh-aporiafox-ai-xue",
         "gh-dominikscholz-walzer",
         "gh-51bodila-all-uncensored-ai",
-        "gh-erkamyaman-sleepytoken"
+        "gh-erkamyaman-sleepytoken",
+        "gh-gogoymh-ontology-anything"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7934,11 +7935,47 @@
       "approvedAt": "2026-12-13T14:11:10.916Z",
       "telegramMessageId": 661,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-13-ai-digest-en-gh-gogoymh-ontology-anything",
+      "kind": "short",
+      "topicId": "gh-gogoymh-ontology-anything",
+      "date": "2026-12-13",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "gogoymh ontology anything turns files into knowledge graphs",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-13T14:28:53.037Z",
+      "updatedAt": "2026-12-13T14:28:53.037Z",
+      "durationSeconds": 52.766666666666666,
+      "releaseTag": "draft-2026-12-13-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-13-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/874947617",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-13-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/874947693",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/874947743",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/874947791"
+      },
+      "description": "gogoymh/ontology-anything is an open-source Rust tool that transforms raw documents, audio, and video into verified schemas and knowledge graphs. It tracks exact source provenance for every extracted fact and entity. It is ideal for developers building long-term memory and retrieval engines for AI agents.\n\nSource: gogoymh/ontology-anything\nhttps://github.com/gogoymh/ontology-anything\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "ontology-anything",
+        "rust",
+        "ai agents",
+        "knowledge graph",
+        "mcp",
+        "entity extraction",
+        "open source"
+      ],
+      "reviewerIssues": [],
+      "telegramMessageId": 663,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-13T14:11:10.916Z",
+    "generate": "2026-12-13T14:28:53.037Z",
     "publish": "2026-12-13T13:18:07.497Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
