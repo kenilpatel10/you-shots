@@ -177,7 +177,8 @@
         "everyday-things-027",
         "how-things-work-023",
         "animals-006",
-        "feelings-friendship-028"
+        "feelings-friendship-028",
+        "dinosaurs-021"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7897,11 +7898,47 @@
       "approvedAt": "2026-12-13T14:04:25.015Z",
       "telegramMessageId": 659,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-13-hi-dinosaurs-021",
+      "kind": "short",
+      "topicId": "dinosaurs-021",
+      "date": "2026-12-13",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "क्या चिड़िया सच में डायनासोर होती हैं",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-13T14:11:10.916Z",
+      "updatedAt": "2026-12-13T14:11:10.916Z",
+      "durationSeconds": 40.7,
+      "releaseTag": "draft-2026-12-13-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-13-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/874881676",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-13-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/874881774",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/874881817",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/874881884"
+      },
+      "description": "इस वीडियो में बच्चे जानेंगे कि आज की सुंदर चिड़िया वास्तव में प्राचीन पंख वाले डायनासोर की रिश्तेदार कैसे हैं। सरल और मजेदार उदाहरणों से विज्ञान की समझ बढ़ाएं।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "dinosaurs",
+        "birds",
+        "science for kids",
+        "bolt and pip",
+        "hindi science",
+        "dinosaurs 021"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-13T14:11:10.916Z",
+      "telegramMessageId": 661,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-13T14:04:25.015Z",
+    "generate": "2026-12-13T14:11:10.916Z",
     "publish": "2026-12-13T13:18:07.497Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
