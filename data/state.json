@@ -93,7 +93,8 @@
       "weeklyCompiled": [
         "2026-W47",
         "2026-W48",
-        "2026-W49"
+        "2026-W49",
+        "2026-W50"
       ]
     },
     "bolt-pip/hi": {
@@ -7971,12 +7972,55 @@
       "reviewerIssues": [],
       "telegramMessageId": 663,
       "includes": []
+    },
+    {
+      "id": "weekly-2026-W50-en",
+      "kind": "weekly",
+      "topicId": "2026-W50",
+      "date": "2026-12-13",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Bolt & Pip's Big Week: How does a computer think · Why do rabbits have long ears and more",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-13T17:45:24.864Z",
+      "updatedAt": "2026-12-13T17:45:24.864Z",
+      "durationSeconds": 314.56666666666666,
+      "releaseTag": "weekly-2026-W50-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W50-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/875678552",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/weekly-2026-W50-en/long.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/875678779",
+        "thumbnail": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/875678826",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/875678887"
+      },
+      "description": "Bolt answers 7 big questions this week.\n\n00:00 How does a computer think\n00:43 Why do rabbits have long ears\n01:28 Why do we feel bored\n02:09 Are birds really dinosaurs\n02:53 How do dolphins talk to each other\n03:36 How Bees Help Make Our Food\n04:25 What makes thunder so loud\n\n• How does a computer think\n• Why do rabbits have long ears\n• Why do we feel bored\n• Are birds really dinosaurs\n• How do dolphins talk to each other\n• How Bees Help Make Our Food\n• What makes thunder so loud\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "kids",
+        "learning",
+        "science for kids",
+        "why questions",
+        "Bolt & Pip",
+        "bolt and pip",
+        "compilation"
+      ],
+      "reviewerIssues": [],
+      "includes": [
+        "short-2026-12-07-en-how-things-work-023",
+        "short-2026-12-08-en-animals-005",
+        "short-2026-12-09-en-feelings-friendship-028",
+        "short-2026-12-10-en-dinosaurs-021",
+        "short-2026-12-11-en-ocean-030",
+        "short-2026-12-12-en-food-026",
+        "short-2026-12-13-en-weather-nature-010"
+      ]
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-13T14:28:53.037Z",
     "publish": "2026-12-13T13:18:07.497Z",
-    "weekly": "2026-12-06T12:28:57.295Z"
+    "weekly": "2026-12-13T17:45:24.864Z"
   }
 }
