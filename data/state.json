@@ -85,7 +85,8 @@
         "feelings-friendship-028",
         "dinosaurs-021",
         "ocean-030",
-        "food-026"
+        "food-026",
+        "weather-nature-010"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -7860,11 +7861,47 @@
       ],
       "telegramMessageId": 654,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-13-en-weather-nature-010",
+      "kind": "short",
+      "topicId": "weather-nature-010",
+      "date": "2026-12-13",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "What makes thunder so loud",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-13T14:04:25.015Z",
+      "updatedAt": "2026-12-13T14:04:25.015Z",
+      "durationSeconds": 42.5,
+      "releaseTag": "draft-2026-12-13-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-13-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/874857845",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-13-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/874857948",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/874858014",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/874858095"
+      },
+      "description": "Learn why thunder makes such a loud sound when it storms outside. Bolt explains how warming air expands quickly to create sound waves. Try a fun paper bag activity at home to hear how expanding air works.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "thunder",
+        "weather",
+        "science for kids",
+        "lightning",
+        "bolt and pip",
+        "nature"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-13T14:04:25.015Z",
+      "telegramMessageId": 659,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-12T15:30:03.413Z",
+    "generate": "2026-12-13T14:04:25.015Z",
     "publish": "2026-12-13T13:18:07.497Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
