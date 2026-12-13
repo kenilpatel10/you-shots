@@ -186,7 +186,8 @@
       "weeklyCompiled": [
         "2026-W47",
         "2026-W48",
-        "2026-W49"
+        "2026-W49",
+        "2026-W50"
       ]
     },
     "ai-digest/en": {
@@ -8015,12 +8016,55 @@
         "short-2026-12-12-en-food-026",
         "short-2026-12-13-en-weather-nature-010"
       ]
+    },
+    {
+      "id": "weekly-2026-W50-hi",
+      "kind": "weekly",
+      "topicId": "2026-W50",
+      "date": "2026-12-13",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "बोल्ट और पिप का बड़ा हफ़्ता: बीज पौधे कैसे बनते हैं · सब्जियां क्यों खानी चाहिए and more",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-13T18:32:29.990Z",
+      "updatedAt": "2026-12-13T18:32:29.990Z",
+      "durationSeconds": 314.56666666666666,
+      "releaseTag": "weekly-2026-W50-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W50-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/875854842",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/weekly-2026-W50-hi/long.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/875855012",
+        "thumbnail": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/875855072",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/875855113"
+      },
+      "description": "Bolt answers 7 big questions this week.\n\n00:00 बीज पौधे कैसे बनते हैं\n00:46 सब्जियां क्यों खानी चाहिए\n01:26 चलती हुई साइकिल क्यों नहीं गिरती\n02:10 कंप्यूटर कैसे सोचता है\n02:58 गाय मूं क्यों करती है\n03:43 हमें बोरियत क्यों होती है\n04:27 क्या चिड़िया सच में डायनासोर होती हैं\n\n• बीज पौधे कैसे बनते हैं\n• सब्जियां क्यों खानी चाहिए\n• चलती हुई साइकिल क्यों नहीं गिरती\n• कंप्यूटर कैसे सोचता है\n• गाय मूं क्यों करती है\n• हमें बोरियत क्यों होती है\n• क्या चिड़िया सच में डायनासोर होती हैं\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "बच्चों के लिए",
+        "विज्ञान",
+        "क्यों",
+        "Bolt & Pip Hindi",
+        "bolt aur pip",
+        "hindi kids",
+        "compilation"
+      ],
+      "reviewerIssues": [],
+      "includes": [
+        "short-2026-12-07-hi-weather-nature-017",
+        "short-2026-12-08-hi-food-013",
+        "short-2026-12-09-hi-everyday-things-027",
+        "short-2026-12-10-hi-how-things-work-023",
+        "short-2026-12-11-hi-animals-006",
+        "short-2026-12-12-hi-feelings-friendship-028",
+        "short-2026-12-13-hi-dinosaurs-021"
+      ]
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-13T14:28:53.037Z",
     "publish": "2026-12-13T13:18:07.497Z",
-    "weekly": "2026-12-13T17:45:24.864Z"
+    "weekly": "2026-12-13T18:32:29.990Z"
   }
 }
