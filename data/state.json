@@ -7620,6 +7620,7 @@
       "reviewerIssues": [
         "[attempt 1] The original script failed to mention the MIT license specified in the source notes."
       ],
+      "reminderSentAt": "2026-12-13T00:00:29.435Z",
       "telegramMessageId": 636,
       "includes": []
     },
@@ -7747,10 +7748,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "How Bees Help Make Our Food",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-12T15:10:37.675Z",
-      "updatedAt": "2026-12-12T15:10:37.675Z",
+      "updatedAt": "2026-12-13T00:00:32.443Z",
       "durationSeconds": 46.3,
       "releaseTag": "draft-2026-12-12-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-12-en",
@@ -7774,6 +7775,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-12T15:10:37.675Z",
       "telegramMessageId": 650,
+      "youtubeVideoId": "_ym0I-7VDZk",
+      "scheduledFor": "2026-12-16T11:30:00.000Z",
+      "uploadedAt": "2026-12-13T00:00:32.443Z",
       "includes": []
     },
     {
@@ -7784,10 +7788,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "हमें बोरियत क्यों होती है",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-12T15:23:31.117Z",
-      "updatedAt": "2026-12-12T15:23:31.117Z",
+      "updatedAt": "2026-12-13T00:00:35.110Z",
       "durationSeconds": 40.96666666666667,
       "releaseTag": "draft-2026-12-12-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-12-hi",
@@ -7813,6 +7817,9 @@
       ],
       "approvedAt": "2026-12-12T15:23:31.117Z",
       "telegramMessageId": 652,
+      "youtubeVideoId": "G4D33eTUIOc",
+      "scheduledFor": "2026-12-15T11:30:00.000Z",
+      "uploadedAt": "2026-12-13T00:00:35.110Z",
       "includes": []
     },
     {
@@ -7858,7 +7865,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-12T15:30:03.413Z",
-    "publish": "2026-12-12T07:40:19.275Z",
+    "publish": "2026-12-13T00:00:35.442Z",
     "weekly": "2026-12-06T12:28:57.295Z"
   }
 }
