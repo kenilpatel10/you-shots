@@ -215,7 +215,8 @@
         "gh-dominikscholz-walzer",
         "gh-51bodila-all-uncensored-ai",
         "gh-erkamyaman-sleepytoken",
-        "gh-gogoymh-ontology-anything"
+        "gh-gogoymh-ontology-anything",
+        "gh-thinkoffapp-tensorfold-iphone"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8152,11 +8153,46 @@
       "approvedAt": "2026-12-14T15:15:30.304Z",
       "telegramMessageId": 680,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-14-ai-digest-en-gh-thinkoffapp-tensorfold-iphone",
+      "kind": "short",
+      "topicId": "gh-thinkoffapp-tensorfold-iphone",
+      "date": "2026-12-14",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "TensorFold iPhone runs Qwen4-35B locally",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-14T15:24:43.559Z",
+      "updatedAt": "2026-12-14T15:24:43.559Z",
+      "durationSeconds": 56,
+      "releaseTag": "draft-2026-12-14-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-14-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/880324725",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-14-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/880324842",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/880324888",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/880324940"
+      },
+      "description": "TensorFold for iPhone lets you run offline voice and text chat using Qwen4-35B-A3B completely on-device. This tool is built for developers and mobile enthusiasts interested in local AI execution.\n\nSource: ThinkOffApp/tensorfold-iphone\nhttps://github.com/ThinkOffApp/tensorfold-iphone\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "tensorfold-iphone",
+        "ios",
+        "iphone",
+        "local-llm",
+        "swift",
+        "apple-silicon"
+      ],
+      "reviewerIssues": [],
+      "telegramMessageId": 682,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-14T15:15:30.304Z",
+    "generate": "2026-12-14T15:24:43.559Z",
     "publish": "2026-12-14T05:01:05.492Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
