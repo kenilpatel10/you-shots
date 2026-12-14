@@ -180,7 +180,8 @@
         "how-things-work-023",
         "animals-006",
         "feelings-friendship-028",
-        "dinosaurs-021"
+        "dinosaurs-021",
+        "ocean-030"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8115,11 +8116,47 @@
       "approvedAt": "2026-12-14T15:04:31.662Z",
       "telegramMessageId": 678,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-14-hi-ocean-030",
+      "kind": "short",
+      "topicId": "ocean-030",
+      "date": "2026-12-14",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "डॉल्फ़िन आपस में कैसे बातें करती हैं",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-14T15:15:30.304Z",
+      "updatedAt": "2026-12-14T15:15:30.304Z",
+      "durationSeconds": 37.166666666666664,
+      "releaseTag": "draft-2026-12-14-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-14-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/880286223",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-14-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/880286300",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/880286356",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/880286450"
+      },
+      "description": "जानिए कैसे डॉल्फ़िन पानी के नीचे सीटी बजाकर आपस में बातें करती हैं। बच्चों के लिए एक मजेदार और आसान विज्ञान वीडियो।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "dolphins",
+        "ocean life",
+        "kids science hindi",
+        "bolt and pip",
+        "sea animals",
+        "dolphin sounds"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-14T15:15:30.304Z",
+      "telegramMessageId": 680,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-14T15:04:31.662Z",
+    "generate": "2026-12-14T15:15:30.304Z",
     "publish": "2026-12-14T05:01:05.492Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
