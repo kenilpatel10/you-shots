@@ -7742,6 +7742,7 @@
         "llm"
       ],
       "reviewerIssues": [],
+      "reminderSentAt": "2026-12-14T05:00:51.142Z",
       "telegramMessageId": 646,
       "includes": []
     },
@@ -7874,10 +7875,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "What makes thunder so loud",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-13T14:04:25.015Z",
-      "updatedAt": "2026-12-13T14:04:25.015Z",
+      "updatedAt": "2026-12-14T05:00:54.039Z",
       "durationSeconds": 42.5,
       "releaseTag": "draft-2026-12-13-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-13-en",
@@ -7900,6 +7901,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-13T14:04:25.015Z",
       "telegramMessageId": 659,
+      "youtubeVideoId": "Ok5sdk7FXNA",
+      "scheduledFor": "2026-12-17T11:30:00.000Z",
+      "uploadedAt": "2026-12-14T05:00:54.039Z",
       "includes": []
     },
     {
@@ -7910,10 +7914,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "क्या चिड़िया सच में डायनासोर होती हैं",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-13T14:11:10.916Z",
-      "updatedAt": "2026-12-13T14:11:10.916Z",
+      "updatedAt": "2026-12-14T05:00:57.039Z",
       "durationSeconds": 40.7,
       "releaseTag": "draft-2026-12-13-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-13-hi",
@@ -7936,6 +7940,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-13T14:11:10.916Z",
       "telegramMessageId": 661,
+      "youtubeVideoId": "cpjDCKysvGM",
+      "scheduledFor": "2026-12-16T11:30:00.000Z",
+      "uploadedAt": "2026-12-14T05:00:57.039Z",
       "includes": []
     },
     {
@@ -7982,10 +7989,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Bolt & Pip's Big Week: How does a computer think · Why do rabbits have long ears and more",
-      "status": "drafted",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-13T17:45:24.864Z",
-      "updatedAt": "2026-12-13T17:45:24.864Z",
+      "updatedAt": "2026-12-14T05:01:01.130Z",
       "durationSeconds": 314.56666666666666,
       "releaseTag": "weekly-2026-W50-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W50-en",
@@ -8007,6 +8014,10 @@
         "compilation"
       ],
       "reviewerIssues": [],
+      "approvedAt": "2026-12-14T05:00:49.633Z",
+      "youtubeVideoId": "oYMFsxOg0q4",
+      "scheduledFor": "2026-12-18T11:30:00.000Z",
+      "uploadedAt": "2026-12-14T05:01:01.130Z",
       "includes": [
         "short-2026-12-07-en-how-things-work-023",
         "short-2026-12-08-en-animals-005",
@@ -8025,10 +8036,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "बोल्ट और पिप का बड़ा हफ़्ता: बीज पौधे कैसे बनते हैं · सब्जियां क्यों खानी चाहिए and more",
-      "status": "drafted",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-13T18:32:29.990Z",
-      "updatedAt": "2026-12-13T18:32:29.990Z",
+      "updatedAt": "2026-12-14T05:01:05.198Z",
       "durationSeconds": 314.56666666666666,
       "releaseTag": "weekly-2026-W50-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W50-hi",
@@ -8050,6 +8061,10 @@
         "compilation"
       ],
       "reviewerIssues": [],
+      "approvedAt": "2026-12-14T05:00:50.554Z",
+      "youtubeVideoId": "t23Ya4tO1Qg",
+      "scheduledFor": "2026-12-17T11:30:00.000Z",
+      "uploadedAt": "2026-12-14T05:01:05.198Z",
       "includes": [
         "short-2026-12-07-hi-weather-nature-017",
         "short-2026-12-08-hi-food-013",
@@ -8064,7 +8079,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-13T14:28:53.037Z",
-    "publish": "2026-12-13T13:18:07.497Z",
+    "publish": "2026-12-14T05:01:05.492Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
 }
