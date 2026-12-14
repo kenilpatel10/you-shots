@@ -7867,6 +7867,7 @@
       "reviewerIssues": [
         "[validator 1] estimated length 59.1s (target 44–58s)"
       ],
+      "reminderSentAt": "2026-12-14T22:25:55.131Z",
       "telegramMessageId": 654,
       "includes": []
     },
@@ -8086,10 +8087,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "How does food become energy",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-14T15:04:31.662Z",
-      "updatedAt": "2026-12-14T15:04:31.662Z",
+      "updatedAt": "2026-12-14T22:25:58.351Z",
       "durationSeconds": 39.5,
       "releaseTag": "draft-2026-12-14-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-14-en",
@@ -8116,6 +8117,9 @@
       ],
       "approvedAt": "2026-12-14T15:04:31.662Z",
       "telegramMessageId": 678,
+      "youtubeVideoId": "MB-WM9WJpOI",
+      "scheduledFor": "2026-12-19T11:30:00.000Z",
+      "uploadedAt": "2026-12-14T22:25:58.351Z",
       "includes": []
     },
     {
@@ -8126,10 +8130,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "डॉल्फ़िन आपस में कैसे बातें करती हैं",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-14T15:15:30.304Z",
-      "updatedAt": "2026-12-14T15:15:30.304Z",
+      "updatedAt": "2026-12-14T22:26:01.250Z",
       "durationSeconds": 37.166666666666664,
       "releaseTag": "draft-2026-12-14-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-14-hi",
@@ -8152,6 +8156,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-14T15:15:30.304Z",
       "telegramMessageId": 680,
+      "youtubeVideoId": "YxvR_Rh_HBs",
+      "scheduledFor": "2026-12-18T11:30:00.000Z",
+      "uploadedAt": "2026-12-14T22:26:01.250Z",
       "includes": []
     },
     {
@@ -8193,7 +8200,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-14T15:24:43.559Z",
-    "publish": "2026-12-14T05:01:05.492Z",
+    "publish": "2026-12-14T22:26:01.607Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
 }
