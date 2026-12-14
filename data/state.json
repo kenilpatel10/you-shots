@@ -86,7 +86,8 @@
         "dinosaurs-021",
         "ocean-030",
         "food-026",
-        "weather-nature-010"
+        "weather-nature-010",
+        "human-body-024"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8074,11 +8075,51 @@
         "short-2026-12-12-hi-feelings-friendship-028",
         "short-2026-12-13-hi-dinosaurs-021"
       ]
+    },
+    {
+      "id": "short-2026-12-14-en-human-body-024",
+      "kind": "short",
+      "topicId": "human-body-024",
+      "date": "2026-12-14",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "How does food become energy",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-14T15:04:31.662Z",
+      "updatedAt": "2026-12-14T15:04:31.662Z",
+      "durationSeconds": 39.5,
+      "releaseTag": "draft-2026-12-14-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-14-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/880236788",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-14-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/880236879",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/880236929",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/880237011"
+      },
+      "description": "Bolt explains how the human body processes food to create energy for daily activities. This simple breakdown helps children understand digestion in a fun way.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "science",
+        "body",
+        "digestion",
+        "energy",
+        "kids",
+        "learning",
+        "boltandpip"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The wowFact claim that the stomach can dissolve metal coins is scientifically inaccurate and misleading (stomach acid cannot easily dissolve solid coins, and it is a common myth that can be unsafe if children attempt it).",
+        "[attempt 2] The wowFact contains the banned word 'boil'."
+      ],
+      "approvedAt": "2026-12-14T15:04:31.662Z",
+      "telegramMessageId": 678,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-13T14:28:53.037Z",
+    "generate": "2026-12-14T15:04:31.662Z",
     "publish": "2026-12-14T05:01:05.492Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
