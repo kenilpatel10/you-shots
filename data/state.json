@@ -218,7 +218,8 @@
         "gh-51bodila-all-uncensored-ai",
         "gh-erkamyaman-sleepytoken",
         "gh-gogoymh-ontology-anything",
-        "gh-thinkoffapp-tensorfold-iphone"
+        "gh-thinkoffapp-tensorfold-iphone",
+        "gh-ds-kimi-keytremor"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8271,11 +8272,54 @@
       "approvedAt": "2026-12-15T20:05:52.712Z",
       "telegramMessageId": 690,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-16-ai-digest-en-gh-ds-kimi-keytremor",
+      "kind": "short",
+      "topicId": "gh-ds-kimi-keytremor",
+      "date": "2026-12-16",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "ds-kimi keytremor reads typing from laptop motion",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-15T20:20:28.893Z",
+      "updatedAt": "2026-12-15T20:20:28.893Z",
+      "durationSeconds": 50.8,
+      "releaseTag": "draft-2026-12-16-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-16-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/886971464",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-16-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/886971603",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/886971653",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/886971739"
+      },
+      "description": "ds-kimi keytremor is an open-source security tool that demonstrates how MacBook motion sensors can capture keystroke vibrations without special system permissions. It includes proof-of-concept code, an evaluation suite, and a browser test game for developers and security researchers.\n\nSource: ds-kimi/keytremor\nhttps://github.com/ds-kimi/keytremor\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "keytremor",
+        "ds-kimi",
+        "python",
+        "macos",
+        "cybersecurity",
+        "ai tools",
+        "apple silicon",
+        "privacy"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The script included percentages ('eighty-eight percent' and '88%'), violating the rule against using percentages and the forbidden symbol '%'.",
+        "[attempt 1] The answer section did not include an explicit sentence stating what you would use the tool for.",
+        "[validator 1] estimated length 58.0s (target 44–58s)",
+        "[attempt 2] The analogy 'digital seismograph' in the answer section is not mentioned in the source notes.",
+        "[attempt 2] The wowFact section did not mention the hardware and software requirements (Apple Silicon MacBook, Python, Xcode tools) stated in the source notes."
+      ],
+      "telegramMessageId": 692,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-15T20:05:52.712Z",
+    "generate": "2026-12-15T20:20:28.893Z",
     "publish": "2026-12-15T16:44:37.523Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
