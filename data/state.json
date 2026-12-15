@@ -87,7 +87,8 @@
         "ocean-030",
         "food-026",
         "weather-nature-010",
-        "human-body-024"
+        "human-body-024",
+        "animals-010"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8196,11 +8197,48 @@
       "reviewerIssues": [],
       "telegramMessageId": 682,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-16-en-animals-010",
+      "kind": "short",
+      "topicId": "animals-010",
+      "date": "2026-12-16",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "How do birds fly",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-15T19:57:43.534Z",
+      "updatedAt": "2026-12-15T19:57:43.534Z",
+      "durationSeconds": 38.93333333333333,
+      "releaseTag": "draft-2026-12-16-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-16-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/886879294",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-16-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/886879372",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/886879429",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/886879477"
+      },
+      "description": "Bolt explains how curved wings give birds lift to fly in the air. Kids will learn about aerodynamics through a simple paper blowing experiment. Perfect for young curious minds who love nature and animals.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "birds",
+        "how birds fly",
+        "science for kids",
+        "animals",
+        "bolt and pip",
+        "hummingbird facts",
+        "nature"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-15T19:57:43.534Z",
+      "telegramMessageId": 688,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-14T15:24:43.559Z",
+    "generate": "2026-12-15T19:57:43.534Z",
     "publish": "2026-12-15T16:44:37.523Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
