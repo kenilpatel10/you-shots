@@ -7982,6 +7982,7 @@
         "open source"
       ],
       "reviewerIssues": [],
+      "reminderSentAt": "2026-12-15T16:44:37.522Z",
       "telegramMessageId": 663,
       "includes": []
     },
@@ -8200,7 +8201,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-14T15:24:43.559Z",
-    "publish": "2026-12-14T22:26:01.607Z",
+    "publish": "2026-12-15T16:44:37.523Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
 }
