@@ -182,7 +182,8 @@
         "animals-006",
         "feelings-friendship-028",
         "dinosaurs-021",
-        "ocean-030"
+        "ocean-030",
+        "food-026"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8234,11 +8235,47 @@
       "approvedAt": "2026-12-15T19:57:43.534Z",
       "telegramMessageId": 688,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-16-hi-food-026",
+      "kind": "short",
+      "topicId": "food-026",
+      "date": "2026-12-16",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "मधुमक्खियाँ हमारा खाना बनाने में कैसे मदद करती हैं",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-15T20:05:52.712Z",
+      "updatedAt": "2026-12-15T20:05:52.712Z",
+      "durationSeconds": 44.4,
+      "releaseTag": "draft-2026-12-16-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-16-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/886914186",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-16-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/886914292",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/886914347",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/886914419"
+      },
+      "description": "जानिए कि मधुमक्खियाँ हमारे फलों और सब्जियों को उगाने में कैसे मदद करती हैं। बोल्ट बच्चों को परागण के बारे में आसान भाषा में समझाते हैं।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "bees hindi",
+        "kids science hindi",
+        "bolt and pip",
+        "food for kids",
+        "pollination hindi",
+        "learning hindi"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-15T20:05:52.712Z",
+      "telegramMessageId": 690,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-15T19:57:43.534Z",
+    "generate": "2026-12-15T20:05:52.712Z",
     "publish": "2026-12-15T16:44:37.523Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
