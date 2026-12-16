@@ -8208,10 +8208,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "How do birds fly",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-15T19:57:43.534Z",
-      "updatedAt": "2026-12-15T19:57:43.534Z",
+      "updatedAt": "2026-12-16T08:01:06.549Z",
       "durationSeconds": 38.93333333333333,
       "releaseTag": "draft-2026-12-16-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-16-en",
@@ -8235,6 +8235,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-15T19:57:43.534Z",
       "telegramMessageId": 688,
+      "youtubeVideoId": "Lqrg7bB6suQ",
+      "scheduledFor": "2026-12-20T11:30:00.000Z",
+      "uploadedAt": "2026-12-16T08:01:06.549Z",
       "includes": []
     },
     {
@@ -8245,10 +8248,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "मधुमक्खियाँ हमारा खाना बनाने में कैसे मदद करती हैं",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-15T20:05:52.712Z",
-      "updatedAt": "2026-12-15T20:05:52.712Z",
+      "updatedAt": "2026-12-16T08:01:09.386Z",
       "durationSeconds": 44.4,
       "releaseTag": "draft-2026-12-16-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-16-hi",
@@ -8271,6 +8274,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-15T20:05:52.712Z",
       "telegramMessageId": 690,
+      "youtubeVideoId": "Tm1sopvo7_E",
+      "scheduledFor": "2026-12-19T11:30:00.000Z",
+      "uploadedAt": "2026-12-16T08:01:09.386Z",
       "includes": []
     },
     {
@@ -8320,7 +8326,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-15T20:20:28.893Z",
-    "publish": "2026-12-15T16:44:37.523Z",
+    "publish": "2026-12-16T08:01:09.750Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
 }
