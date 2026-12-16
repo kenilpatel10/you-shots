@@ -8197,6 +8197,7 @@
         "apple-silicon"
       ],
       "reviewerIssues": [],
+      "reminderSentAt": "2026-12-16T18:54:43.401Z",
       "telegramMessageId": 682,
       "includes": []
     },
@@ -8326,7 +8327,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-15T20:20:28.893Z",
-    "publish": "2026-12-16T08:01:09.750Z",
+    "publish": "2026-12-16T18:54:43.402Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
 }
