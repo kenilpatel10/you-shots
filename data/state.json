@@ -221,7 +221,8 @@
         "gh-erkamyaman-sleepytoken",
         "gh-gogoymh-ontology-anything",
         "gh-thinkoffapp-tensorfold-iphone",
-        "gh-ds-kimi-keytremor"
+        "gh-ds-kimi-keytremor",
+        "gh-priyankavergadia-fde-cookbook"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8401,11 +8402,50 @@
       "approvedAt": "2026-12-17T07:27:26.214Z",
       "telegramMessageId": 699,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-17-ai-digest-en-gh-priyankavergadia-fde-cookbook",
+      "kind": "short",
+      "topicId": "gh-priyankavergadia-fde-cookbook",
+      "date": "2026-12-17",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "fde cookbook 30 AI system design recipes",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-17T07:46:57.504Z",
+      "updatedAt": "2026-12-17T07:46:57.504Z",
+      "durationSeconds": 49.06666666666667,
+      "releaseTag": "draft-2026-12-17-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-17-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/894656046",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-17-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/894656120",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/894656168",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/894656217"
+      },
+      "description": "The priyankavergadia/fde-cookbook repository provides thirty AI system design recipes and soft skills guides for developers. Created by Priyanka Vergadia, it helps engineers learn how to build real-world AI applications with runnable code samples.\n\nSource: priyankavergadia/fde-cookbook\nhttps://github.com/priyankavergadia/fde-cookbook\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "fde-cookbook",
+        "ai engineering",
+        "python",
+        "system design",
+        "ai agents",
+        "open source"
+      ],
+      "reviewerIssues": [
+        "[validator 1] estimated length 58.2s (target 44–58s)",
+        "[attempt 2] The full repository name 'priyankavergadia/fde-cookbook' was not stated in the hook or answer.",
+        "[attempt 2] Requirements (Python 3.9 or newer) and early-stage limitations (only 15 of 30 recipes released so far) must be stated in the wowFact section."
+      ],
+      "telegramMessageId": 701,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-17T07:27:26.214Z",
+    "generate": "2026-12-17T07:46:57.504Z",
     "publish": "2026-12-17T00:55:09.343Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
