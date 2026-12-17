@@ -8334,10 +8334,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "How far away is the Moon",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-17T06:50:13.496Z",
-      "updatedAt": "2026-12-17T06:50:13.496Z",
+      "updatedAt": "2026-12-17T07:48:01.735Z",
       "durationSeconds": 39.5,
       "releaseTag": "draft-2026-12-17-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-17-en",
@@ -8364,6 +8364,9 @@
       ],
       "approvedAt": "2026-12-17T06:50:13.496Z",
       "telegramMessageId": 697,
+      "youtubeVideoId": "epKv9aQVkiw",
+      "scheduledFor": "2026-12-21T11:30:00.000Z",
+      "uploadedAt": "2026-12-17T07:48:01.735Z",
       "includes": []
     },
     {
@@ -8374,10 +8377,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "बादल क्यों गरजते हैं",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-17T07:27:26.214Z",
-      "updatedAt": "2026-12-17T07:27:26.214Z",
+      "updatedAt": "2026-12-17T07:48:04.234Z",
       "durationSeconds": 43.63333333333333,
       "releaseTag": "draft-2026-12-17-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-17-hi",
@@ -8401,6 +8404,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-17T07:27:26.214Z",
       "telegramMessageId": 699,
+      "youtubeVideoId": "B4dRYXMNGh4",
+      "scheduledFor": "2026-12-20T11:30:00.000Z",
+      "uploadedAt": "2026-12-17T07:48:04.234Z",
       "includes": []
     },
     {
@@ -8446,7 +8452,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-17T07:46:57.504Z",
-    "publish": "2026-12-17T00:55:09.343Z",
+    "publish": "2026-12-17T07:48:04.619Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
 }
