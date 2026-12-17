@@ -184,7 +184,8 @@
         "feelings-friendship-028",
         "dinosaurs-021",
         "ocean-030",
-        "food-026"
+        "food-026",
+        "weather-nature-010"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8363,11 +8364,48 @@
       "approvedAt": "2026-12-17T06:50:13.496Z",
       "telegramMessageId": 697,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-17-hi-weather-nature-010",
+      "kind": "short",
+      "topicId": "weather-nature-010",
+      "date": "2026-12-17",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "बादल क्यों गरजते हैं",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-17T07:27:26.214Z",
+      "updatedAt": "2026-12-17T07:27:26.214Z",
+      "durationSeconds": 43.63333333333333,
+      "releaseTag": "draft-2026-12-17-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-17-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/894588801",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-17-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/894588896",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/894588919",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/894588970"
+      },
+      "description": "जानिए कि बारिश के मौसम में बादल के गरजने की तेज़ आवाज़ क्यों आती है। बोल्ट आसान भाषा में समझाते हैं कि बिजली हवा को कैसे गर्म करके फैलाती है।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "thunder",
+        "weather for kids",
+        "bolt and pip",
+        "science for kids",
+        "hindi shorts",
+        "बादल क्यों गरजते हैं",
+        "बिजली"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-17T07:27:26.214Z",
+      "telegramMessageId": 699,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-17T06:50:13.496Z",
+    "generate": "2026-12-17T07:27:26.214Z",
     "publish": "2026-12-17T00:55:09.343Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
