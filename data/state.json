@@ -8323,6 +8323,7 @@
         "[attempt 2] The analogy 'digital seismograph' in the answer section is not mentioned in the source notes.",
         "[attempt 2] The wowFact section did not mention the hardware and software requirements (Apple Silicon MacBook, Python, Xcode tools) stated in the source notes."
       ],
+      "reminderSentAt": "2026-12-17T23:36:30.793Z",
       "telegramMessageId": 692,
       "includes": []
     },
@@ -8452,7 +8453,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-17T07:46:57.504Z",
-    "publish": "2026-12-17T19:43:00.312Z",
+    "publish": "2026-12-17T23:36:30.793Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
 }
