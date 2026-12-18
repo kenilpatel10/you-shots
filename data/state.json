@@ -186,7 +186,8 @@
         "dinosaurs-021",
         "ocean-030",
         "food-026",
-        "weather-nature-010"
+        "weather-nature-010",
+        "human-body-024"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8486,11 +8487,48 @@
       "approvedAt": "2026-12-18T06:22:20.345Z",
       "telegramMessageId": 706,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-18-hi-human-body-024",
+      "kind": "short",
+      "topicId": "human-body-024",
+      "date": "2026-12-18",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "खाना ऊर्जा कैसे बनता है",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-18T06:34:38.054Z",
+      "updatedAt": "2026-12-18T06:34:38.054Z",
+      "durationSeconds": 41.2,
+      "releaseTag": "draft-2026-12-18-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-18-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/899729228",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-18-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/899729322",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/899729367",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/899729434"
+      },
+      "description": "बोल्ट और पिप के साथ जानिए कि हमारे शरीर में खाया हुआ खाना कैसे ताकत और ऊर्जा में बदल जाता है। बच्चों के लिए विज्ञान की बहुत ही सरल और मजेदार जानकारी।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "body",
+        "science",
+        "kids",
+        "hindi",
+        "bolt"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The experiment section uses the prohibited word 'गर्म'."
+      ],
+      "approvedAt": "2026-12-18T06:34:38.054Z",
+      "telegramMessageId": 708,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-18T06:22:20.345Z",
+    "generate": "2026-12-18T06:34:38.054Z",
     "publish": "2026-12-18T05:11:25.007Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
