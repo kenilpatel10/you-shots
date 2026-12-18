@@ -224,7 +224,8 @@
         "gh-gogoymh-ontology-anything",
         "gh-thinkoffapp-tensorfold-iphone",
         "gh-ds-kimi-keytremor",
-        "gh-priyankavergadia-fde-cookbook"
+        "gh-priyankavergadia-fde-cookbook",
+        "gh-xuliang2024-lowb"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8524,11 +8525,48 @@
       "approvedAt": "2026-12-18T06:34:38.054Z",
       "telegramMessageId": 708,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-18-ai-digest-en-gh-xuliang2024-lowb",
+      "kind": "short",
+      "topicId": "gh-xuliang2024-lowb",
+      "date": "2026-12-18",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "xuliang2024 lowb AI Subscription Price Radar",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-18T06:48:34.073Z",
+      "updatedAt": "2026-12-18T06:48:34.073Z",
+      "durationSeconds": 51.63333333333333,
+      "releaseTag": "draft-2026-12-18-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-18-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/899775820",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-18-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/899775921",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/899775961",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/899775998"
+      },
+      "description": "lowb is an AI subscription and API relay price comparison tracker. It aggregates quotes across online shops and monitors uptime for API relays to help users find fair prices. Ideal for developers and users wanting to verify market rates for AI tools.\n\nSource: xuliang2024/lowb\nhttps://github.com/xuliang2024/lowb\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "xuliang2024/lowb",
+        "lowb",
+        "ai tools",
+        "chatgpt",
+        "claude",
+        "api relay",
+        "typescript",
+        "open source"
+      ],
+      "reviewerIssues": [],
+      "telegramMessageId": 710,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-18T06:34:38.054Z",
+    "generate": "2026-12-18T06:48:34.073Z",
     "publish": "2026-12-18T05:11:25.007Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
