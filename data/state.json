@@ -89,7 +89,8 @@
         "weather-nature-010",
         "human-body-024",
         "animals-010",
-        "space-010"
+        "space-010",
+        "feelings-friendship-019"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8448,11 +8449,48 @@
       ],
       "telegramMessageId": 701,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-18-en-feelings-friendship-019",
+      "kind": "short",
+      "topicId": "feelings-friendship-019",
+      "date": "2026-12-18",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Why do we sometimes feel nervous",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-18T06:22:20.345Z",
+      "updatedAt": "2026-12-18T06:22:20.345Z",
+      "durationSeconds": 38.93333333333333,
+      "releaseTag": "draft-2026-12-18-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-18-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/899691652",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-18-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/899691698",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/899691728",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/899691783"
+      },
+      "description": "Learn why our bodies feel nervous before trying something new. Bolt explains how your brain gets you ready and how deep breathing helps. A simple, reassuring video for kids.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "feelings",
+        "emotions",
+        "nervous",
+        "kids science",
+        "bolt and pip",
+        "body facts",
+        "mindfulness for kids"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-18T06:22:20.345Z",
+      "telegramMessageId": 706,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-17T07:46:57.504Z",
+    "generate": "2026-12-18T06:22:20.345Z",
     "publish": "2026-12-18T05:11:25.007Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
