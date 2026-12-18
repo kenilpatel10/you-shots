@@ -8460,10 +8460,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Why do we sometimes feel nervous",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-18T06:22:20.345Z",
-      "updatedAt": "2026-12-18T06:22:20.345Z",
+      "updatedAt": "2026-12-18T11:14:35.114Z",
       "durationSeconds": 38.93333333333333,
       "releaseTag": "draft-2026-12-18-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-18-en",
@@ -8487,6 +8487,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-18T06:22:20.345Z",
       "telegramMessageId": 706,
+      "youtubeVideoId": "4tGIyBtC2b0",
+      "scheduledFor": "2026-12-22T11:30:00.000Z",
+      "uploadedAt": "2026-12-18T11:14:35.114Z",
       "includes": []
     },
     {
@@ -8497,10 +8500,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "खाना ऊर्जा कैसे बनता है",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-18T06:34:38.054Z",
-      "updatedAt": "2026-12-18T06:34:38.054Z",
+      "updatedAt": "2026-12-18T11:14:38.100Z",
       "durationSeconds": 41.2,
       "releaseTag": "draft-2026-12-18-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-18-hi",
@@ -8524,6 +8527,9 @@
       ],
       "approvedAt": "2026-12-18T06:34:38.054Z",
       "telegramMessageId": 708,
+      "youtubeVideoId": "xcrG3HsV-kU",
+      "scheduledFor": "2026-12-21T11:30:00.000Z",
+      "uploadedAt": "2026-12-18T11:14:38.100Z",
       "includes": []
     },
     {
@@ -8567,7 +8573,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-18T06:48:34.073Z",
-    "publish": "2026-12-18T05:11:25.007Z",
+    "publish": "2026-12-18T11:14:38.468Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
 }
