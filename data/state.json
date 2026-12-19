@@ -227,7 +227,8 @@
         "gh-thinkoffapp-tensorfold-iphone",
         "gh-ds-kimi-keytremor",
         "gh-priyankavergadia-fde-cookbook",
-        "gh-xuliang2024-lowb"
+        "gh-xuliang2024-lowb",
+        "gh-linus-ma-cryptoperpml"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8645,11 +8646,52 @@
       "approvedAt": "2026-12-19T06:09:57.583Z",
       "telegramMessageId": 716,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-19-ai-digest-en-gh-linus-ma-cryptoperpml",
+      "kind": "short",
+      "topicId": "gh-linus-ma-cryptoperpml",
+      "date": "2026-12-19",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "CryptoPerpML: Deep learning crypto trading system",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-19T06:23:34.937Z",
+      "updatedAt": "2026-12-19T06:23:34.937Z",
+      "durationSeconds": 47.8,
+      "releaseTag": "draft-2026-12-19-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-19-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/904719852",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-19-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/904719877",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/904719898",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/904719918"
+      },
+      "description": "CryptoPerpML is a deep learning trading system built in Python for cryptocurrency perpetual futures. It features offline replay, PyTorch models, and backtesting for quantitative crypto trading.\n\nSource: Linus-Ma/CryptoPerpML\nhttps://github.com/Linus-Ma/CryptoPerpML\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "cryptoperpml",
+        "python",
+        "pytorch",
+        "algorithmic trading",
+        "crypto trading",
+        "deep learning",
+        "backtesting"
+      ],
+      "reviewerIssues": [
+        "[validator 1] estimated length 60.8s (target 44–58s)",
+        "[validator 1] invented statistics/studies: \\bresearch(ers)?\\b",
+        "[attempt 2] wowFact invents the rationale 'for safety' which is not in the source notes.",
+        "[attempt 2] wowFact misattributes Binance demo integration to the public edition replay (the notes specify Binance USD-M Demo is used by the private VPS system, while the public edition uses synthetic results and offline replay)."
+      ],
+      "telegramMessageId": 718,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-19T06:09:57.583Z",
+    "generate": "2026-12-19T06:23:34.937Z",
     "publish": "2026-12-19T00:25:24.517Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
