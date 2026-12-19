@@ -8580,10 +8580,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "How do glasses help people see",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-19T05:54:30.384Z",
-      "updatedAt": "2026-12-19T05:54:30.384Z",
+      "updatedAt": "2026-12-19T06:25:05.016Z",
       "durationSeconds": 41.266666666666666,
       "releaseTag": "draft-2026-12-19-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-19-en",
@@ -8606,6 +8606,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-19T05:54:30.384Z",
       "telegramMessageId": 714,
+      "youtubeVideoId": "ctoL1F52DQI",
+      "scheduledFor": "2026-12-23T11:30:00.000Z",
+      "uploadedAt": "2026-12-19T06:25:05.016Z",
       "includes": []
     },
     {
@@ -8616,10 +8619,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "पक्षी हवा में कैसे उड़ते हैं",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-19T06:09:57.583Z",
-      "updatedAt": "2026-12-19T06:09:57.583Z",
+      "updatedAt": "2026-12-19T06:25:07.195Z",
       "durationSeconds": 44.43333333333333,
       "releaseTag": "draft-2026-12-19-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-19-hi",
@@ -8645,6 +8648,9 @@
       ],
       "approvedAt": "2026-12-19T06:09:57.583Z",
       "telegramMessageId": 716,
+      "youtubeVideoId": "CWVb485-nRM",
+      "scheduledFor": "2026-12-22T11:30:00.000Z",
+      "uploadedAt": "2026-12-19T06:25:07.195Z",
       "includes": []
     },
     {
@@ -8692,7 +8698,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-19T06:23:34.937Z",
-    "publish": "2026-12-19T00:25:24.517Z",
+    "publish": "2026-12-19T06:25:07.513Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
 }
