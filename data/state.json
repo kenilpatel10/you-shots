@@ -90,7 +90,8 @@
         "human-body-024",
         "animals-010",
         "space-010",
-        "feelings-friendship-019"
+        "feelings-friendship-019",
+        "how-things-work-031"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8568,11 +8569,47 @@
       "reviewerIssues": [],
       "telegramMessageId": 710,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-19-en-how-things-work-031",
+      "kind": "short",
+      "topicId": "how-things-work-031",
+      "date": "2026-12-19",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "How do glasses help people see",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-19T05:54:30.384Z",
+      "updatedAt": "2026-12-19T05:54:30.384Z",
+      "durationSeconds": 41.266666666666666,
+      "releaseTag": "draft-2026-12-19-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-19-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/904632443",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-19-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/904632534",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/904632579",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/904632633"
+      },
+      "description": "Learn how glass lenses bend light to help people see clearly. Bolt explains how glasses focus pictures for our eyes with a fun water magnifying experiment.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "glasses",
+        "lenses",
+        "how glasses work",
+        "science for kids",
+        "eye sight",
+        "bolt and pip"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-19T05:54:30.384Z",
+      "telegramMessageId": 714,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-18T06:48:34.073Z",
+    "generate": "2026-12-19T05:54:30.384Z",
     "publish": "2026-12-19T00:25:24.517Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
