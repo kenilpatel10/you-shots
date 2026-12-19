@@ -188,7 +188,8 @@
         "ocean-030",
         "food-026",
         "weather-nature-010",
-        "human-body-024"
+        "human-body-024",
+        "animals-010"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8605,11 +8606,50 @@
       "approvedAt": "2026-12-19T05:54:30.384Z",
       "telegramMessageId": 714,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-19-hi-animals-010",
+      "kind": "short",
+      "topicId": "animals-010",
+      "date": "2026-12-19",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "पक्षी हवा में कैसे उड़ते हैं",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-19T06:09:57.583Z",
+      "updatedAt": "2026-12-19T06:09:57.583Z",
+      "durationSeconds": 44.43333333333333,
+      "releaseTag": "draft-2026-12-19-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-19-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/904677975",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-19-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/904678055",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/904678101",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/904678149"
+      },
+      "description": "इस वीडियो में बच्चे सीखेंगे कि पक्षी हवा में कैसे उड़ते हैं। बोल्ट बहुत ही सरल और मजेदार तरीके से पंखों और हवा के विज्ञान को समझाता है।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "birds",
+        "birds flying",
+        "kids science",
+        "bolt and pip",
+        "hindi kids channel",
+        "पक्षी",
+        "विज्ञान"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The total spoken word count of the original script is 72 words, which is below the minimum required range of 81–104 words."
+      ],
+      "approvedAt": "2026-12-19T06:09:57.583Z",
+      "telegramMessageId": 716,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-19T05:54:30.384Z",
+    "generate": "2026-12-19T06:09:57.583Z",
     "publish": "2026-12-19T00:25:24.517Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
