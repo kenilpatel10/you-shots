@@ -8452,6 +8452,7 @@
         "[attempt 2] The full repository name 'priyankavergadia/fde-cookbook' was not stated in the hook or answer.",
         "[attempt 2] Requirements (Python 3.9 or newer) and early-stage limitations (only 15 of 30 recipes released so far) must be stated in the wowFact section."
       ],
+      "reminderSentAt": "2026-12-19T11:56:13.738Z",
       "telegramMessageId": 701,
       "includes": []
     },
@@ -8698,7 +8699,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-19T06:23:34.937Z",
-    "publish": "2026-12-19T06:25:07.513Z",
+    "publish": "2026-12-19T11:56:13.739Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
 }
