@@ -100,7 +100,8 @@
         "2026-W47",
         "2026-W48",
         "2026-W49",
-        "2026-W50"
+        "2026-W50",
+        "2026-W51"
       ]
     },
     "bolt-pip/hi": {
@@ -8818,12 +8819,54 @@
       ],
       "telegramMessageId": 727,
       "includes": []
+    },
+    {
+      "id": "weekly-2026-W51-en",
+      "kind": "weekly",
+      "topicId": "2026-W51",
+      "date": "2026-12-20",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Bolt & Pip's Big Week: How does food become energy · How do birds fly and more",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-20T09:25:54.187Z",
+      "updatedAt": "2026-12-20T09:25:54.187Z",
+      "durationSeconds": 258.8,
+      "releaseTag": "weekly-2026-W51-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W51-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/909915413",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/weekly-2026-W51-en/long.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/909915870",
+        "thumbnail": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/909915911",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/909915947"
+      },
+      "description": "Bolt answers 6 big questions this week.\n\n00:00 How does food become energy\n00:45 How do birds fly\n01:26 How far away is the Moon\n02:08 Why do we sometimes feel nervous\n02:49 How do glasses help people see\n03:33 Why do we see ourselves in a mirror\n\n• How does food become energy\n• How do birds fly\n• How far away is the Moon\n• Why do we sometimes feel nervous\n• How do glasses help people see\n• Why do we see ourselves in a mirror\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "kids",
+        "learning",
+        "science for kids",
+        "why questions",
+        "Bolt & Pip",
+        "bolt and pip",
+        "compilation"
+      ],
+      "reviewerIssues": [],
+      "includes": [
+        "short-2026-12-14-en-human-body-024",
+        "short-2026-12-16-en-animals-010",
+        "short-2026-12-17-en-space-010",
+        "short-2026-12-18-en-feelings-friendship-019",
+        "short-2026-12-19-en-how-things-work-031",
+        "short-2026-12-20-en-everyday-things-004"
+      ]
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-20T06:06:03.916Z",
     "publish": "2026-12-20T08:00:07.209Z",
-    "weekly": "2026-12-13T18:32:29.990Z"
+    "weekly": "2026-12-20T09:25:54.187Z"
   }
 }
