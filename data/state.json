@@ -230,7 +230,8 @@
         "gh-ds-kimi-keytremor",
         "gh-priyankavergadia-fde-cookbook",
         "gh-xuliang2024-lowb",
-        "gh-linus-ma-cryptoperpml"
+        "gh-linus-ma-cryptoperpml",
+        "gh-bndrwe-bob"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8769,11 +8770,52 @@
       "approvedAt": "2026-12-20T05:56:58.570Z",
       "telegramMessageId": 725,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-20-ai-digest-en-gh-bndrwe-bob",
+      "kind": "short",
+      "topicId": "gh-bndrwe-bob",
+      "date": "2026-12-20",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "Bndrwe/bob: A 3D engine for AI agents",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-20T06:06:03.916Z",
+      "updatedAt": "2026-12-20T06:06:03.916Z",
+      "durationSeconds": 54.7,
+      "releaseTag": "draft-2026-12-20-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-20-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/909303509",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-20-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/909303596",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/909303657",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/909303700"
+      },
+      "description": "Bob is a lightweight 3D modeling and rendering engine designed specifically for AI agents. It packages CPU path tracing into a tiny static binary without external dependencies. Developers can integrate it with coding agents to create and edit 3D scenes using simple text prompts.\n\nSource: Bndrwe/bob\nhttps://github.com/Bndrwe/bob\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "bob",
+        "bndrwe/bob",
+        "ai agents",
+        "3d modeling",
+        "path tracing",
+        "mcp",
+        "open source"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The answer section missed an explicit everyday sentence stating what you would use the tool for.",
+        "[validator 1] estimated length 58.2s (target 44–58s)",
+        "[attempt 2] The repository name 'Bndrwe/bob' must be stated exactly in the hook or answer section.",
+        "[attempt 2] The wowFact section missed mentioning the requirement noted in the source material: macOS and Windows require Docker or WSL to run."
+      ],
+      "telegramMessageId": 727,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-20T05:56:58.570Z",
+    "generate": "2026-12-20T06:06:03.916Z",
     "publish": "2026-12-20T01:52:39.483Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
