@@ -8573,6 +8573,7 @@
         "open source"
       ],
       "reviewerIssues": [],
+      "reminderSentAt": "2026-12-20T08:00:02.346Z",
       "telegramMessageId": 710,
       "includes": []
     },
@@ -8706,10 +8707,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Why do we see ourselves in a mirror",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-20T05:48:29.880Z",
-      "updatedAt": "2026-12-20T05:48:29.880Z",
+      "updatedAt": "2026-12-20T08:00:04.824Z",
       "durationSeconds": 38.666666666666664,
       "releaseTag": "draft-2026-12-20-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-20-en",
@@ -8732,6 +8733,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-20T05:48:29.880Z",
       "telegramMessageId": 723,
+      "youtubeVideoId": "uGc3hpLW810",
+      "scheduledFor": "2026-12-24T11:30:00.000Z",
+      "uploadedAt": "2026-12-20T08:00:04.824Z",
       "includes": []
     },
     {
@@ -8742,10 +8746,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "चांद हमसे कितना दूर है",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-20T05:56:58.570Z",
-      "updatedAt": "2026-12-20T05:56:58.570Z",
+      "updatedAt": "2026-12-20T08:00:06.911Z",
       "durationSeconds": 46.166666666666664,
       "releaseTag": "draft-2026-12-20-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-20-hi",
@@ -8769,6 +8773,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-20T05:56:58.570Z",
       "telegramMessageId": 725,
+      "youtubeVideoId": "oO1z5unxRaU",
+      "scheduledFor": "2026-12-23T11:30:00.000Z",
+      "uploadedAt": "2026-12-20T08:00:06.911Z",
       "includes": []
     },
     {
@@ -8816,7 +8823,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-20T06:06:03.916Z",
-    "publish": "2026-12-20T01:52:39.483Z",
+    "publish": "2026-12-20T08:00:07.209Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
 }
