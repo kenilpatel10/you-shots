@@ -190,7 +190,8 @@
         "food-026",
         "weather-nature-010",
         "human-body-024",
-        "animals-010"
+        "animals-010",
+        "space-010"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8731,11 +8732,48 @@
       "approvedAt": "2026-12-20T05:48:29.880Z",
       "telegramMessageId": 723,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-20-hi-space-010",
+      "kind": "short",
+      "topicId": "space-010",
+      "date": "2026-12-20",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "चांद हमसे कितना दूर है",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-20T05:56:58.570Z",
+      "updatedAt": "2026-12-20T05:56:58.570Z",
+      "durationSeconds": 46.166666666666664,
+      "releaseTag": "draft-2026-12-20-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-20-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/909277240",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-20-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/909277304",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/909277331",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/909277419"
+      },
+      "description": "जानिए चांद हमसे कितना दूर है और वहां पहुंचने में कितना समय लगेगा। बच्चों के लिए अंतरिक्ष के बारे में एक मजेदार और आसान वीडियो।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "moon",
+        "space for kids",
+        "bolt and pip",
+        "hindi science",
+        "चांद",
+        "अंतरिक्ष",
+        "बच्चों के वीडियो"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-20T05:56:58.570Z",
+      "telegramMessageId": 725,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-20T05:48:29.880Z",
+    "generate": "2026-12-20T05:56:58.570Z",
     "publish": "2026-12-20T01:52:39.483Z",
     "weekly": "2026-12-13T18:32:29.990Z"
   }
