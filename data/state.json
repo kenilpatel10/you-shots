@@ -200,7 +200,8 @@
         "2026-W47",
         "2026-W48",
         "2026-W49",
-        "2026-W50"
+        "2026-W50",
+        "2026-W51"
       ]
     },
     "ai-digest/en": {
@@ -8861,12 +8862,54 @@
         "short-2026-12-19-en-how-things-work-031",
         "short-2026-12-20-en-everyday-things-004"
       ]
+    },
+    {
+      "id": "weekly-2026-W51-hi",
+      "kind": "weekly",
+      "topicId": "2026-W51",
+      "date": "2026-12-20",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "बोल्ट और पिप का बड़ा हफ़्ता: डॉल्फ़िन आपस में कैसे बातें करती हैं · मधुमक्खियाँ हमारा खाना बनाने में",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-20T10:03:40.368Z",
+      "updatedAt": "2026-12-20T10:03:40.368Z",
+      "durationSeconds": 279,
+      "releaseTag": "weekly-2026-W51-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W51-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/910047208",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/weekly-2026-W51-hi/long.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/910047427",
+        "thumbnail": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/910047477",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/910047528"
+      },
+      "description": "Bolt answers 6 big questions this week.\n\n00:00 डॉल्फ़िन आपस में कैसे बातें करती हैं\n00:42 मधुमक्खियाँ हमारा खाना बनाने में कैसे मदद करती हैं\n01:29 बादल क्यों गरजते हैं\n02:15 खाना ऊर्जा कैसे बनता है\n02:59 पक्षी हवा में कैसे उड़ते हैं\n03:46 चांद हमसे कितना दूर है\n\n• डॉल्फ़िन आपस में कैसे बातें करती हैं\n• मधुमक्खियाँ हमारा खाना बनाने में कैसे मदद करती हैं\n• बादल क्यों गरजते हैं\n• खाना ऊर्जा कैसे बनता है\n• पक्षी हवा में कैसे उड़ते हैं\n• चांद हमसे कितना दूर है\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "बच्चों के लिए",
+        "विज्ञान",
+        "क्यों",
+        "Bolt & Pip Hindi",
+        "bolt aur pip",
+        "hindi kids",
+        "compilation"
+      ],
+      "reviewerIssues": [],
+      "includes": [
+        "short-2026-12-14-hi-ocean-030",
+        "short-2026-12-16-hi-food-026",
+        "short-2026-12-17-hi-weather-nature-010",
+        "short-2026-12-18-hi-human-body-024",
+        "short-2026-12-19-hi-animals-010",
+        "short-2026-12-20-hi-space-010"
+      ]
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-20T06:06:03.916Z",
     "publish": "2026-12-20T08:00:07.209Z",
-    "weekly": "2026-12-20T09:25:54.187Z"
+    "weekly": "2026-12-20T10:03:40.368Z"
   }
 }
