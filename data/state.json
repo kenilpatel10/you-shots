@@ -8829,10 +8829,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Bolt & Pip's Big Week: How does food become energy · How do birds fly and more",
-      "status": "drafted",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-20T09:25:54.187Z",
-      "updatedAt": "2026-12-20T09:25:54.187Z",
+      "updatedAt": "2026-12-20T14:27:59.845Z",
       "durationSeconds": 258.8,
       "releaseTag": "weekly-2026-W51-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W51-en",
@@ -8854,6 +8854,10 @@
         "compilation"
       ],
       "reviewerIssues": [],
+      "approvedAt": "2026-12-20T14:27:54.237Z",
+      "youtubeVideoId": "NSNgVJjgTmc",
+      "scheduledFor": "2026-12-25T11:30:00.000Z",
+      "uploadedAt": "2026-12-20T14:27:59.845Z",
       "includes": [
         "short-2026-12-14-en-human-body-024",
         "short-2026-12-16-en-animals-010",
@@ -8871,10 +8875,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "बोल्ट और पिप का बड़ा हफ़्ता: डॉल्फ़िन आपस में कैसे बातें करती हैं · मधुमक्खियाँ हमारा खाना बनाने में",
-      "status": "drafted",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-20T10:03:40.368Z",
-      "updatedAt": "2026-12-20T10:03:40.368Z",
+      "updatedAt": "2026-12-20T14:28:06.031Z",
       "durationSeconds": 279,
       "releaseTag": "weekly-2026-W51-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W51-hi",
@@ -8896,6 +8900,10 @@
         "compilation"
       ],
       "reviewerIssues": [],
+      "approvedAt": "2026-12-20T14:27:54.919Z",
+      "youtubeVideoId": "tAdbLHI-Wck",
+      "scheduledFor": "2026-12-24T11:30:00.000Z",
+      "uploadedAt": "2026-12-20T14:28:06.031Z",
       "includes": [
         "short-2026-12-14-hi-ocean-030",
         "short-2026-12-16-hi-food-026",
@@ -8909,7 +8917,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-20T06:06:03.916Z",
-    "publish": "2026-12-20T08:00:07.209Z",
+    "publish": "2026-12-20T14:28:06.707Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
 }
