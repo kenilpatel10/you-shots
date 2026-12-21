@@ -92,7 +92,8 @@
         "space-010",
         "feelings-friendship-019",
         "how-things-work-031",
-        "everyday-things-004"
+        "everyday-things-004",
+        "ocean-036"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8912,11 +8913,49 @@
         "short-2026-12-19-hi-animals-010",
         "short-2026-12-20-hi-space-010"
       ]
+    },
+    {
+      "id": "short-2026-12-21-en-ocean-036",
+      "kind": "short",
+      "topicId": "ocean-036",
+      "date": "2026-12-21",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "How do fish swim in groups without bumping",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-21T06:47:32.135Z",
+      "updatedAt": "2026-12-21T06:47:32.135Z",
+      "durationSeconds": 42.833333333333336,
+      "releaseTag": "draft-2026-12-21-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-21-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/914443251",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-21-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/914443369",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/914443412",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/914443575"
+      },
+      "description": "Learn how giant schools of fish swim together in perfect harmony without bumping into each other. Bolt explains how fish feel water movements to stay synchronized.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "fish",
+        "ocean",
+        "animals",
+        "science for kids",
+        "bolt and pip",
+        "nature"
+      ],
+      "reviewerIssues": [
+        "[validator 1] experiment involves pouring/handling but does not say \"ask a grown-up\""
+      ],
+      "approvedAt": "2026-12-21T06:47:32.135Z",
+      "telegramMessageId": 742,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-20T06:06:03.916Z",
+    "generate": "2026-12-21T06:47:32.135Z",
     "publish": "2026-12-21T05:27:09.917Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
