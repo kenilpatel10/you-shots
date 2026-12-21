@@ -8701,6 +8701,7 @@
         "[attempt 2] wowFact invents the rationale 'for safety' which is not in the source notes.",
         "[attempt 2] wowFact misattributes Binance demo integration to the public edition replay (the notes specify Binance USD-M Demo is used by the private VPS system, while the public edition uses synthetic results and offline replay)."
       ],
+      "reminderSentAt": "2026-12-21T14:59:58.582Z",
       "telegramMessageId": 718,
       "includes": []
     },
@@ -8924,10 +8925,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "How do fish swim in groups without bumping",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-21T06:47:32.135Z",
-      "updatedAt": "2026-12-21T06:47:32.135Z",
+      "updatedAt": "2026-12-21T15:00:01.363Z",
       "durationSeconds": 42.833333333333336,
       "releaseTag": "draft-2026-12-21-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-21-en",
@@ -8952,6 +8953,9 @@
       ],
       "approvedAt": "2026-12-21T06:47:32.135Z",
       "telegramMessageId": 742,
+      "youtubeVideoId": "WlUZCw61uM8",
+      "scheduledFor": "2026-12-26T11:30:00.000Z",
+      "uploadedAt": "2026-12-21T15:00:01.363Z",
       "includes": []
     },
     {
@@ -8962,10 +8966,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "हमें कभी कभी घबराहट क्यों होती है",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-21T07:00:37.683Z",
-      "updatedAt": "2026-12-21T07:00:37.683Z",
+      "updatedAt": "2026-12-21T15:00:04.945Z",
       "durationSeconds": 42.833333333333336,
       "releaseTag": "draft-2026-12-21-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-21-hi",
@@ -8990,6 +8994,9 @@
       ],
       "approvedAt": "2026-12-21T07:00:37.683Z",
       "telegramMessageId": 744,
+      "youtubeVideoId": "cJW8opxkiJk",
+      "scheduledFor": "2026-12-25T11:30:00.000Z",
+      "uploadedAt": "2026-12-21T15:00:04.945Z",
       "includes": []
     },
     {
@@ -9032,7 +9039,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-21T07:11:51.578Z",
-    "publish": "2026-12-21T05:27:09.917Z",
+    "publish": "2026-12-21T15:00:05.450Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
 }
