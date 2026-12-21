@@ -193,7 +193,8 @@
         "weather-nature-010",
         "human-body-024",
         "animals-010",
-        "space-010"
+        "space-010",
+        "feelings-friendship-019"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8951,11 +8952,49 @@
       "approvedAt": "2026-12-21T06:47:32.135Z",
       "telegramMessageId": 742,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-21-hi-feelings-friendship-019",
+      "kind": "short",
+      "topicId": "feelings-friendship-019",
+      "date": "2026-12-21",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "हमें कभी कभी घबराहट क्यों होती है",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-21T07:00:37.683Z",
+      "updatedAt": "2026-12-21T07:00:37.683Z",
+      "durationSeconds": 42.833333333333336,
+      "releaseTag": "draft-2026-12-21-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-21-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/914486761",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-21-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/914486853",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/914486888",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/914486956"
+      },
+      "description": "जानिए कि हमें कभी-कभी घबराहट क्यों महसूस होती है और हमारा शरीर हमें कैसे तैयार करता है। बच्चों के लिए एक मजेदार और आसान वैज्ञानिक व्याख्या।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "ghabrahat",
+        "nervousness",
+        "bolt and pip",
+        "kids science hindi",
+        "feelings for kids",
+        "body facts"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The answer section contained awkward phrasing ('सही जवाब की तरह'). It has been rephrased for clarity while keeping word counts within strict limits."
+      ],
+      "approvedAt": "2026-12-21T07:00:37.683Z",
+      "telegramMessageId": 744,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-21T06:47:32.135Z",
+    "generate": "2026-12-21T07:00:37.683Z",
     "publish": "2026-12-21T05:27:09.917Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
