@@ -235,7 +235,8 @@
         "gh-priyankavergadia-fde-cookbook",
         "gh-xuliang2024-lowb",
         "gh-linus-ma-cryptoperpml",
-        "gh-bndrwe-bob"
+        "gh-bndrwe-bob",
+        "gh-gmidave-ai-motion-studio"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -8990,11 +8991,47 @@
       "approvedAt": "2026-12-21T07:00:37.683Z",
       "telegramMessageId": 744,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-21-ai-digest-en-gh-gmidave-ai-motion-studio",
+      "kind": "short",
+      "topicId": "gh-gmidave-ai-motion-studio",
+      "date": "2026-12-21",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "ai-motion-studio connects AI agents to video tools",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-21T07:11:51.578Z",
+      "updatedAt": "2026-12-21T07:11:51.578Z",
+      "durationSeconds": 53.7,
+      "releaseTag": "draft-2026-12-21-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-21-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/914525049",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-21-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/914525107",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/914525147",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/914525213"
+      },
+      "description": "ai-motion-studio provides a unified control plane for AI coding agents to control 38 open-source video, 3D, and audio tools. It helps developers automate motion graphics and 3D rendering workflows through structured agent skills and setup profiles.\n\nSource: gmidave/ai-motion-studio\nhttps://github.com/gmidave/ai-motion-studio\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "ai-motion-studio",
+        "ai",
+        "coding-agents",
+        "motion-graphics",
+        "remotion",
+        "threejs",
+        "shell"
+      ],
+      "reviewerIssues": [],
+      "telegramMessageId": 746,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-21T07:00:37.683Z",
+    "generate": "2026-12-21T07:11:51.578Z",
     "publish": "2026-12-21T05:27:09.917Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
