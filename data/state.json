@@ -195,7 +195,8 @@
         "human-body-024",
         "animals-010",
         "space-010",
-        "feelings-friendship-019"
+        "feelings-friendship-019",
+        "how-things-work-031"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9074,11 +9075,46 @@
       "approvedAt": "2026-12-22T07:10:45.618Z",
       "telegramMessageId": 751,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-22-hi-how-things-work-031",
+      "kind": "short",
+      "topicId": "how-things-work-031",
+      "date": "2026-12-22",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "चश्मा लोगों को देखने में कैसे मदद करता है",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-22T07:21:56.276Z",
+      "updatedAt": "2026-12-22T07:21:56.276Z",
+      "durationSeconds": 38.43333333333333,
+      "releaseTag": "draft-2026-12-22-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-22-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/920187086",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-22-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/920187197",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/920187252",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/920187325"
+      },
+      "description": "बोल्ट के साथ जानिए कि चश्मा कैसे हमारी आंखों को साफ देखने में मदद करता है। यह बच्चों के लिए एक सरल और ज्ञानवर्धक वीडियो है।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "चश्मा",
+        "विज्ञान",
+        "बच्चे",
+        "बोल्ट और पिप",
+        "आंखें"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-22T07:21:56.276Z",
+      "telegramMessageId": 753,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-22T07:10:45.618Z",
+    "generate": "2026-12-22T07:21:56.276Z",
     "publish": "2026-12-22T03:53:18.646Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
