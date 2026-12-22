@@ -93,7 +93,8 @@
         "feelings-friendship-019",
         "how-things-work-031",
         "everyday-things-004",
-        "ocean-036"
+        "ocean-036",
+        "weather-nature-034"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9034,11 +9035,50 @@
       "reviewerIssues": [],
       "telegramMessageId": 746,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-22-en-weather-nature-034",
+      "kind": "short",
+      "topicId": "weather-nature-034",
+      "date": "2026-12-22",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Why are some lakes salty",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-22T07:10:45.618Z",
+      "updatedAt": "2026-12-22T07:10:45.618Z",
+      "durationSeconds": 39.53333333333333,
+      "releaseTag": "draft-2026-12-22-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-22-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/920144573",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-22-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/920144666",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/920144707",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/920144771"
+      },
+      "description": "Join Bolt to discover why certain lakes taste salty. Learn how rivers and sunshine work together in a fun and simple way for kids.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "lakes",
+        "salt",
+        "nature",
+        "rivers",
+        "science for kids",
+        "bolt and pip"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The wowFact mentions 'Dead Sea', which uses the word 'Dead', violating content safety rules regarding prohibited terms (die, dead, death).",
+        "[attempt 1] The experiment uses the word 'warm', which implies heat/stove usage and should be avoided or replaced."
+      ],
+      "approvedAt": "2026-12-22T07:10:45.618Z",
+      "telegramMessageId": 751,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-21T07:11:51.578Z",
+    "generate": "2026-12-22T07:10:45.618Z",
     "publish": "2026-12-22T03:53:18.646Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
