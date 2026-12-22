@@ -238,7 +238,8 @@
         "gh-xuliang2024-lowb",
         "gh-linus-ma-cryptoperpml",
         "gh-bndrwe-bob",
-        "gh-gmidave-ai-motion-studio"
+        "gh-gmidave-ai-motion-studio",
+        "gh-sudhendra-pretrain-index"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9110,11 +9111,48 @@
       "approvedAt": "2026-12-22T07:21:56.276Z",
       "telegramMessageId": 753,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-22-ai-digest-en-gh-sudhendra-pretrain-index",
+      "kind": "short",
+      "topicId": "gh-sudhendra-pretrain-index",
+      "date": "2026-12-22",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "Sudhendra/pretrain-index knowledge base for AI training",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-22T07:33:40.371Z",
+      "updatedAt": "2026-12-22T07:33:40.371Z",
+      "durationSeconds": 50.86666666666667,
+      "releaseTag": "draft-2026-12-22-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-22-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/920236623",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-22-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/920236738",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/920236799",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/920236856"
+      },
+      "description": "Discover Sudhendra/pretrain-index, a Markdown-first knowledge base and lite-graph for foundation model pre-training techniques and hardware fleets. Perfect for developers and AI researchers looking for structured specs and verified sources.\n\nSource: Sudhendra/pretrain-index\nhttps://github.com/Sudhendra/pretrain-index\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "pretrain-index",
+        "ai-agents",
+        "machine-learning",
+        "llm",
+        "typescript",
+        "knowledge-base"
+      ],
+      "reviewerIssues": [
+        "[validator 1] estimated length 63.9s (target 44–58s)"
+      ],
+      "telegramMessageId": 755,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-22T07:21:56.276Z",
+    "generate": "2026-12-22T07:33:40.371Z",
     "publish": "2026-12-22T03:53:18.646Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
