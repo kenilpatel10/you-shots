@@ -8825,6 +8825,7 @@
         "[attempt 2] The repository name 'Bndrwe/bob' must be stated exactly in the hook or answer section.",
         "[attempt 2] The wowFact section missed mentioning the requirement noted in the source material: macOS and Windows require Docker or WSL to run."
       ],
+      "reminderSentAt": "2026-12-22T11:28:19.318Z",
       "telegramMessageId": 727,
       "includes": []
     },
@@ -9046,10 +9047,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Why are some lakes salty",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-22T07:10:45.618Z",
-      "updatedAt": "2026-12-22T07:10:45.618Z",
+      "updatedAt": "2026-12-22T11:28:23.342Z",
       "durationSeconds": 39.53333333333333,
       "releaseTag": "draft-2026-12-22-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-22-en",
@@ -9075,6 +9076,9 @@
       ],
       "approvedAt": "2026-12-22T07:10:45.618Z",
       "telegramMessageId": 751,
+      "youtubeVideoId": "yW1q6kxtfmk",
+      "scheduledFor": "2026-12-27T11:30:00.000Z",
+      "uploadedAt": "2026-12-22T11:28:23.342Z",
       "includes": []
     },
     {
@@ -9085,10 +9089,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "चश्मा लोगों को देखने में कैसे मदद करता है",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-22T07:21:56.276Z",
-      "updatedAt": "2026-12-22T07:21:56.276Z",
+      "updatedAt": "2026-12-22T11:28:25.982Z",
       "durationSeconds": 38.43333333333333,
       "releaseTag": "draft-2026-12-22-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-22-hi",
@@ -9110,6 +9114,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-22T07:21:56.276Z",
       "telegramMessageId": 753,
+      "youtubeVideoId": "vZAJv7LvLkY",
+      "scheduledFor": "2026-12-26T11:30:00.000Z",
+      "uploadedAt": "2026-12-22T11:28:25.982Z",
       "includes": []
     },
     {
@@ -9153,7 +9160,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-22T07:33:40.371Z",
-    "publish": "2026-12-22T03:53:18.646Z",
+    "publish": "2026-12-22T11:28:26.345Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
 }
