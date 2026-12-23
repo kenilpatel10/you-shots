@@ -94,7 +94,8 @@
         "how-things-work-031",
         "everyday-things-004",
         "ocean-036",
-        "weather-nature-034"
+        "weather-nature-034",
+        "human-body-002"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9155,11 +9156,48 @@
       ],
       "telegramMessageId": 755,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-23-en-human-body-002",
+      "kind": "short",
+      "topicId": "human-body-002",
+      "date": "2026-12-23",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Why do we have eyebrows",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-23T06:41:25.146Z",
+      "updatedAt": "2026-12-23T06:41:25.146Z",
+      "durationSeconds": 40.86666666666667,
+      "releaseTag": "draft-2026-12-23-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-23-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/926299791",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-23-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/926299904",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/926299970",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/926300077"
+      },
+      "description": "Bolt explores why human bodies have eyebrows and how they keep our eyes clean. Learn how eyebrows act like little roof gutters to redirect sweat away from your eyes.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "eyebrows",
+        "human body",
+        "kids science",
+        "bolt and pip",
+        "body facts",
+        "eyes",
+        "sweat"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-23T06:41:25.146Z",
+      "telegramMessageId": 760,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-22T07:33:40.371Z",
+    "generate": "2026-12-23T06:41:25.146Z",
     "publish": "2026-12-23T05:53:12.619Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
