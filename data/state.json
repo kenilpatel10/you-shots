@@ -241,7 +241,8 @@
         "gh-linus-ma-cryptoperpml",
         "gh-bndrwe-bob",
         "gh-gmidave-ai-motion-studio",
-        "gh-sudhendra-pretrain-index"
+        "gh-sudhendra-pretrain-index",
+        "gh-zhu-j-faceonlive-chotu-tts"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9230,11 +9231,47 @@
       "approvedAt": "2026-12-23T06:49:05.070Z",
       "telegramMessageId": 762,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-23-ai-digest-en-gh-zhu-j-faceonlive-chotu-tts",
+      "kind": "short",
+      "topicId": "gh-zhu-j-faceonlive-chotu-tts",
+      "date": "2026-12-23",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "Chotu-TTS: One-megabyte text-to-speech for browsers",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-23T06:57:08.558Z",
+      "updatedAt": "2026-12-23T06:57:08.558Z",
+      "durationSeconds": 54.5,
+      "releaseTag": "draft-2026-12-23-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-23-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/926368072",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-23-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/926368230",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/926368277",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/926368333"
+      },
+      "description": "Discover Chotu-TTS, a tiny one-megabyte text-to-speech model that runs entirely offline in Python or browsers via WebAssembly. Perfect for developers building fast local voice agents and edge applications.\n\nSource: zhu-j-faceonlive/Chotu-TTS\nhttps://github.com/zhu-j-faceonlive/Chotu-TTS\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "chotu-tts",
+        "tts",
+        "edge-ai",
+        "javascript",
+        "python",
+        "onnx",
+        "offline"
+      ],
+      "reviewerIssues": [],
+      "telegramMessageId": 764,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-23T06:49:05.070Z",
+    "generate": "2026-12-23T06:57:08.558Z",
     "publish": "2026-12-23T05:53:12.619Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
