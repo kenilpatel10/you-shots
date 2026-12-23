@@ -197,7 +197,8 @@
         "animals-010",
         "space-010",
         "feelings-friendship-019",
-        "how-things-work-031"
+        "how-things-work-031",
+        "everyday-things-004"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9193,11 +9194,47 @@
       "approvedAt": "2026-12-23T06:41:25.146Z",
       "telegramMessageId": 760,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-23-hi-everyday-things-004",
+      "kind": "short",
+      "topicId": "everyday-things-004",
+      "date": "2026-12-23",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "आईने में अपना चेहरा क्यों दिखता है",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-23T06:49:05.070Z",
+      "updatedAt": "2026-12-23T06:49:05.070Z",
+      "durationSeconds": 37.86666666666667,
+      "releaseTag": "draft-2026-12-23-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-23-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/926331465",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-23-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/926331608",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/926331663",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/926331719"
+      },
+      "description": "जानिए कि आईने में हमें अपना चेहरा कैसे दिखाई देता है। बोल्ट और पिप के साथ विज्ञान की एक सरल और मजेदार बात सीखें।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "bolt and pip",
+        "science for kids",
+        "hindi science",
+        "mirror",
+        "everyday things",
+        "curiosity"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-23T06:49:05.070Z",
+      "telegramMessageId": 762,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-23T06:41:25.146Z",
+    "generate": "2026-12-23T06:49:05.070Z",
     "publish": "2026-12-23T05:53:12.619Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
