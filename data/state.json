@@ -9039,6 +9039,7 @@
         "shell"
       ],
       "reviewerIssues": [],
+      "reminderSentAt": "2026-12-23T13:38:25.618Z",
       "telegramMessageId": 746,
       "includes": []
     },
@@ -9167,10 +9168,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Why do we have eyebrows",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-23T06:41:25.146Z",
-      "updatedAt": "2026-12-23T06:41:25.146Z",
+      "updatedAt": "2026-12-23T13:38:27.853Z",
       "durationSeconds": 40.86666666666667,
       "releaseTag": "draft-2026-12-23-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-23-en",
@@ -9194,6 +9195,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-23T06:41:25.146Z",
       "telegramMessageId": 760,
+      "youtubeVideoId": "tV6HtFaoMNo",
+      "scheduledFor": "2026-12-28T11:30:00.000Z",
+      "uploadedAt": "2026-12-23T13:38:27.853Z",
       "includes": []
     },
     {
@@ -9204,10 +9208,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "आईने में अपना चेहरा क्यों दिखता है",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-23T06:49:05.070Z",
-      "updatedAt": "2026-12-23T06:49:05.070Z",
+      "updatedAt": "2026-12-23T13:38:30.053Z",
       "durationSeconds": 37.86666666666667,
       "releaseTag": "draft-2026-12-23-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-23-hi",
@@ -9230,6 +9234,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-23T06:49:05.070Z",
       "telegramMessageId": 762,
+      "youtubeVideoId": "d7cptd41Q4w",
+      "scheduledFor": "2026-12-27T11:30:00.000Z",
+      "uploadedAt": "2026-12-23T13:38:30.053Z",
       "includes": []
     },
     {
@@ -9272,7 +9279,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-23T06:57:08.558Z",
-    "publish": "2026-12-23T05:53:12.619Z",
+    "publish": "2026-12-23T13:38:30.388Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
 }
