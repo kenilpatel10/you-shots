@@ -244,7 +244,8 @@
         "gh-bndrwe-bob",
         "gh-gmidave-ai-motion-studio",
         "gh-sudhendra-pretrain-index",
-        "gh-zhu-j-faceonlive-chotu-tts"
+        "gh-zhu-j-faceonlive-chotu-tts",
+        "gh-erfanzar-inferrax"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9351,11 +9352,51 @@
       "approvedAt": "2026-12-24T07:01:56.319Z",
       "telegramMessageId": 771,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-24-ai-digest-en-gh-erfanzar-inferrax",
+      "kind": "short",
+      "topicId": "gh-erfanzar-inferrax",
+      "date": "2026-12-24",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "inferrax: Local Rust LLM Engine for Apple Silicon",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-24T07:10:28.731Z",
+      "updatedAt": "2026-12-24T07:10:28.731Z",
+      "durationSeconds": 50.06666666666667,
+      "releaseTag": "draft-2026-12-24-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-24-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/932958637",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-24-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/932958744",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/932958805",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/932958871"
+      },
+      "description": "inferrax is an open-source Rust and Metal LLM engine built specifically for Apple Silicon Macs. It streams model weights on demand to run large mixture-of-experts models in limited memory while providing local OpenAI and Anthropic API servers. It is built for developers who want native local inference without Python or heavy runtimes.\n\nSource: erfanzar/inferrax\nhttps://github.com/erfanzar/inferrax\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "inferrax",
+        "rust",
+        "apple silicon",
+        "metal",
+        "llm",
+        "local ai",
+        "open source"
+      ],
+      "reviewerIssues": [
+        "[validator 1] estimated length 60.5s (target 44–58s)",
+        "[attempt 2] Repository name should match the notes exactly as 'erfanzar/inferrax' in the hook or answer section.",
+        "[attempt 2] Answer section should clearly include a single everyday sentence explaining what you would use it for."
+      ],
+      "telegramMessageId": 773,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-24T07:01:56.319Z",
+    "generate": "2026-12-24T07:10:28.731Z",
     "publish": "2026-12-24T06:03:59.396Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
