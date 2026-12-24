@@ -199,7 +199,8 @@
         "space-010",
         "feelings-friendship-019",
         "how-things-work-031",
-        "everyday-things-004"
+        "everyday-things-004",
+        "ocean-036"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9314,11 +9315,47 @@
       "approvedAt": "2026-12-24T06:51:07.278Z",
       "telegramMessageId": 769,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-24-hi-ocean-036",
+      "kind": "short",
+      "topicId": "ocean-036",
+      "date": "2026-12-24",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "मछलियां बिना टकराए एक साथ कैसे तैरती हैं",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-24T07:01:56.319Z",
+      "updatedAt": "2026-12-24T07:01:56.319Z",
+      "durationSeconds": 43.46666666666667,
+      "releaseTag": "draft-2026-12-24-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-24-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/932921725",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-24-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/932921830",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/932921883",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/932921937"
+      },
+      "description": "जानिए मछलियां समुंदर में बिना टकराए एक साथ सुंदर झुंड में कैसे तैरती हैं। बच्चों के लिए आसान भाषा में विज्ञान!\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "fish",
+        "ocean",
+        "kids science",
+        "bolt and pip",
+        "hindi",
+        "मछली"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-24T07:01:56.319Z",
+      "telegramMessageId": 771,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-24T06:51:07.278Z",
+    "generate": "2026-12-24T07:01:56.319Z",
     "publish": "2026-12-24T06:03:59.396Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
