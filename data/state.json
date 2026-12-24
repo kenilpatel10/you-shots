@@ -95,7 +95,8 @@
         "everyday-things-004",
         "ocean-036",
         "weather-nature-034",
-        "human-body-002"
+        "human-body-002",
+        "space-023"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9274,11 +9275,50 @@
       "reviewerIssues": [],
       "telegramMessageId": 764,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-24-en-space-023",
+      "kind": "short",
+      "topicId": "space-023",
+      "date": "2026-12-24",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "What is a black hole",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-24T06:51:07.278Z",
+      "updatedAt": "2026-12-24T06:51:07.278Z",
+      "durationSeconds": 39.86666666666667,
+      "releaseTag": "draft-2026-12-24-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-24-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/932877273",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-24-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/932877368",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/932877417",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/932877530"
+      },
+      "description": "Bolt explains what a black hole is using a simple marble comparison. Learn how gravity works in space with a simple hands-on demonstration.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "black hole",
+        "space for kids",
+        "astronomy",
+        "gravity",
+        "bolt and pip",
+        "science shorts"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The experiment description is physically inaccurate; a heavy ball or hand press is needed to create a dip on a soft surface.",
+        "[attempt 1] The guess option 'A space dragon cave' contains fantasy/scary elements for 5-year-olds."
+      ],
+      "approvedAt": "2026-12-24T06:51:07.278Z",
+      "telegramMessageId": 769,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-23T06:57:08.558Z",
+    "generate": "2026-12-24T06:51:07.278Z",
     "publish": "2026-12-24T06:03:59.396Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
