@@ -9160,6 +9160,7 @@
       "reviewerIssues": [
         "[validator 1] estimated length 63.9s (target 44–58s)"
       ],
+      "reminderSentAt": "2026-12-24T13:44:04.083Z",
       "telegramMessageId": 755,
       "includes": []
     },
@@ -9286,10 +9287,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "What is a black hole",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-24T06:51:07.278Z",
-      "updatedAt": "2026-12-24T06:51:07.278Z",
+      "updatedAt": "2026-12-24T13:44:06.431Z",
       "durationSeconds": 39.86666666666667,
       "releaseTag": "draft-2026-12-24-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-24-en",
@@ -9315,6 +9316,9 @@
       ],
       "approvedAt": "2026-12-24T06:51:07.278Z",
       "telegramMessageId": 769,
+      "youtubeVideoId": "u7R1KqDhm2M",
+      "scheduledFor": "2026-12-29T11:30:00.000Z",
+      "uploadedAt": "2026-12-24T13:44:06.431Z",
       "includes": []
     },
     {
@@ -9325,10 +9329,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "मछलियां बिना टकराए एक साथ कैसे तैरती हैं",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-24T07:01:56.319Z",
-      "updatedAt": "2026-12-24T07:01:56.319Z",
+      "updatedAt": "2026-12-24T13:44:08.628Z",
       "durationSeconds": 43.46666666666667,
       "releaseTag": "draft-2026-12-24-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-24-hi",
@@ -9351,6 +9355,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-24T07:01:56.319Z",
       "telegramMessageId": 771,
+      "youtubeVideoId": "d0rtsxANzUk",
+      "scheduledFor": "2026-12-28T11:30:00.000Z",
+      "uploadedAt": "2026-12-24T13:44:08.628Z",
       "includes": []
     },
     {
@@ -9397,7 +9404,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-24T07:10:28.731Z",
-    "publish": "2026-12-24T06:03:59.396Z",
+    "publish": "2026-12-24T13:44:08.952Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
 }
