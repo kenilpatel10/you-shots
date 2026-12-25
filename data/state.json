@@ -247,7 +247,8 @@
         "gh-gmidave-ai-motion-studio",
         "gh-sudhendra-pretrain-index",
         "gh-zhu-j-faceonlive-chotu-tts",
-        "gh-erfanzar-inferrax"
+        "gh-erfanzar-inferrax",
+        "gh-oskargroth-zerokit"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9481,11 +9482,48 @@
       "approvedAt": "2026-12-25T07:23:53.233Z",
       "telegramMessageId": 780,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-25-ai-digest-en-gh-oskargroth-zerokit",
+      "kind": "short",
+      "topicId": "gh-oskargroth-zerokit",
+      "date": "2026-12-25",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "ZeroKit: Direct-to-Metal UI for Apple platforms",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-25T07:34:59.956Z",
+      "updatedAt": "2026-12-25T07:34:59.956Z",
+      "durationSeconds": 53,
+      "releaseTag": "draft-2026-12-25-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-25-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/939256210",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-25-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/939256317",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/939256382",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/939256476"
+      },
+      "description": "ZeroKit by OskarGroth is an open-source exploration of direct-to-Metal UI for macOS and iOS platforms. Built for developers curious about low-level rendering and agentic coding workflows.\n\nSource: OskarGroth/ZeroKit\nhttps://github.com/OskarGroth/ZeroKit\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "zerokit",
+        "swift",
+        "macos",
+        "ios",
+        "metal",
+        "gpu",
+        "accessibility",
+        "ui"
+      ],
+      "reviewerIssues": [],
+      "telegramMessageId": 782,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-25T07:23:53.233Z",
+    "generate": "2026-12-25T07:34:59.956Z",
     "publish": "2026-12-25T05:52:10.368Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
