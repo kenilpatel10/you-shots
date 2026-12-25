@@ -201,7 +201,8 @@
         "feelings-friendship-019",
         "how-things-work-031",
         "everyday-things-004",
-        "ocean-036"
+        "ocean-036",
+        "weather-nature-034"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9436,11 +9437,55 @@
       "approvedAt": "2026-12-25T07:06:55.490Z",
       "telegramMessageId": 778,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-25-hi-weather-nature-034",
+      "kind": "short",
+      "topicId": "weather-nature-034",
+      "date": "2026-12-25",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "झीलें खारी क्यों होती हैं",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-25T07:23:53.233Z",
+      "updatedAt": "2026-12-25T07:23:53.233Z",
+      "durationSeconds": 39.86666666666667,
+      "releaseTag": "draft-2026-12-25-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-25-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/939208122",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-25-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/939208291",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/939208358",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/939208461"
+      },
+      "description": "बोल्ट के साथ जानिए कि कुछ झीलें खारी क्यों होती हैं और पानी सूखने पर नमक पीछे कैसे छूट जाता है। बच्चों के लिए एक सरल और ज्ञानवर्धक वीडियो।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "science for kids",
+        "hindi science",
+        "bolt aur pip",
+        "lakes",
+        "nature",
+        "water"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The answer section was too short (23 words; required 28–47 words).",
+        "[attempt 1] The experiment section was too short (9 words; required 14–28 words).",
+        "[attempt 1] The total spoken word count was too low (59 words; required 81–104 words).",
+        "[attempt 1] The wowFact contained 'डेड', which violates the banned word list ('dead').",
+        "[validator 1] estimated length 60.2s (target 44–58s)",
+        "[validator 1] guess.prompt longer than 5 words",
+        "[attempt 2] The total spoken word count (74 words) was below the required range of 81–104 words."
+      ],
+      "approvedAt": "2026-12-25T07:23:53.233Z",
+      "telegramMessageId": 780,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-25T07:06:55.490Z",
+    "generate": "2026-12-25T07:23:53.233Z",
     "publish": "2026-12-25T05:52:10.368Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
