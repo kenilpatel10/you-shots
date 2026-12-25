@@ -96,7 +96,8 @@
         "ocean-036",
         "weather-nature-034",
         "human-body-002",
-        "space-023"
+        "space-023",
+        "dinosaurs-025"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9399,11 +9400,47 @@
       ],
       "telegramMessageId": 773,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-25-en-dinosaurs-025",
+      "kind": "short",
+      "topicId": "dinosaurs-025",
+      "date": "2026-12-25",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Which dinosaur was the biggest",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-25T07:06:55.490Z",
+      "updatedAt": "2026-12-25T07:06:55.490Z",
+      "durationSeconds": 41.9,
+      "releaseTag": "draft-2026-12-25-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-25-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/939136089",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-25-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/939136196",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/939136252",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/939136329"
+      },
+      "description": "Bolt explores the world of giant dinosaurs and reveals which one was the largest of them all. Learn amazing dinosaur facts and try a fun sidewalk measuring activity at home.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "dinosaurs",
+        "titanosaur",
+        "dino facts",
+        "science for kids",
+        "bolt and pip",
+        "fun facts"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-25T07:06:55.490Z",
+      "telegramMessageId": 778,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-24T07:10:28.731Z",
+    "generate": "2026-12-25T07:06:55.490Z",
     "publish": "2026-12-25T05:52:10.368Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
