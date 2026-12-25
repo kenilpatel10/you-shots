@@ -9279,6 +9279,7 @@
         "offline"
       ],
       "reviewerIssues": [],
+      "reminderSentAt": "2026-12-25T13:37:09.628Z",
       "telegramMessageId": 764,
       "includes": []
     },
@@ -9411,10 +9412,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Which dinosaur was the biggest",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-25T07:06:55.490Z",
-      "updatedAt": "2026-12-25T07:06:55.490Z",
+      "updatedAt": "2026-12-25T13:37:11.947Z",
       "durationSeconds": 41.9,
       "releaseTag": "draft-2026-12-25-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-25-en",
@@ -9437,6 +9438,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-25T07:06:55.490Z",
       "telegramMessageId": 778,
+      "youtubeVideoId": "CamPT9OB2mg",
+      "scheduledFor": "2026-12-30T11:30:00.000Z",
+      "uploadedAt": "2026-12-25T13:37:11.947Z",
       "includes": []
     },
     {
@@ -9447,10 +9451,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "झीलें खारी क्यों होती हैं",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-25T07:23:53.233Z",
-      "updatedAt": "2026-12-25T07:23:53.233Z",
+      "updatedAt": "2026-12-25T13:37:14.939Z",
       "durationSeconds": 39.86666666666667,
       "releaseTag": "draft-2026-12-25-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-25-hi",
@@ -9481,6 +9485,9 @@
       ],
       "approvedAt": "2026-12-25T07:23:53.233Z",
       "telegramMessageId": 780,
+      "youtubeVideoId": "WLP5Mf2B0C8",
+      "scheduledFor": "2026-12-29T11:30:00.000Z",
+      "uploadedAt": "2026-12-25T13:37:14.939Z",
       "includes": []
     },
     {
@@ -9524,7 +9531,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-25T07:34:59.956Z",
-    "publish": "2026-12-25T05:52:10.368Z",
+    "publish": "2026-12-25T13:37:15.291Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
 }
