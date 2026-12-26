@@ -9404,6 +9404,7 @@
         "[attempt 2] Repository name should match the notes exactly as 'erfanzar/inferrax' in the hook or answer section.",
         "[attempt 2] Answer section should clearly include a single everyday sentence explaining what you would use it for."
       ],
+      "reminderSentAt": "2026-12-26T12:54:15.702Z",
       "telegramMessageId": 773,
       "includes": []
     },
@@ -9538,10 +9539,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "How do bees make honey?",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-26T06:49:23.835Z",
-      "updatedAt": "2026-12-26T06:49:23.835Z",
+      "updatedAt": "2026-12-26T12:54:17.914Z",
       "durationSeconds": 40.46666666666667,
       "releaseTag": "draft-2026-12-26-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-26-en",
@@ -9567,6 +9568,9 @@
       ],
       "approvedAt": "2026-12-26T06:49:23.835Z",
       "telegramMessageId": 787,
+      "youtubeVideoId": "O5CcnqxLNLk",
+      "scheduledFor": "2026-12-31T11:30:00.000Z",
+      "uploadedAt": "2026-12-26T12:54:17.914Z",
       "includes": []
     },
     {
@@ -9577,10 +9581,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "हमारी आँखों के ऊपर भौहें क्यों होती हैं",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-26T07:07:44.348Z",
-      "updatedAt": "2026-12-26T07:07:44.348Z",
+      "updatedAt": "2026-12-26T12:54:20.074Z",
       "durationSeconds": 40.266666666666666,
       "releaseTag": "draft-2026-12-26-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-26-hi",
@@ -9602,6 +9606,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-26T07:07:44.348Z",
       "telegramMessageId": 789,
+      "youtubeVideoId": "8064lWHfPNI",
+      "scheduledFor": "2026-12-30T11:30:00.000Z",
+      "uploadedAt": "2026-12-26T12:54:20.074Z",
       "includes": []
     },
     {
@@ -9645,7 +9652,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-26T07:16:47.032Z",
-    "publish": "2026-12-26T05:44:49.206Z",
+    "publish": "2026-12-26T12:54:20.419Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
 }
