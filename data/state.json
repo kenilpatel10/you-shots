@@ -97,7 +97,8 @@
         "weather-nature-034",
         "human-body-002",
         "space-023",
-        "dinosaurs-025"
+        "dinosaurs-025",
+        "animals-016"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9526,11 +9527,50 @@
       "reviewerIssues": [],
       "telegramMessageId": 782,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-26-en-animals-016",
+      "kind": "short",
+      "topicId": "animals-016",
+      "date": "2026-12-26",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "How do bees make honey?",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-26T06:49:23.835Z",
+      "updatedAt": "2026-12-26T06:49:23.835Z",
+      "durationSeconds": 40.46666666666667,
+      "releaseTag": "draft-2026-12-26-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-26-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/944959767",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-26-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/944959871",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/944959891",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/944959962"
+      },
+      "description": "Learn how bees collect nectar from flowers and turn it into honey by flapping their wings! Bolt explains the sweet science of bees in a fun, simple way for young kids.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "bees",
+        "honey",
+        "animals",
+        "science for kids",
+        "nature",
+        "bolt and pip"
+      ],
+      "reviewerIssues": [
+        "[validator 1] experiment involves eating/tasting or putting things near the mouth, eyes, ears or nose",
+        "[attempt 2] The wowFact claim that one bee makes 'less than a tiny drop' of honey is factually inaccurate; a honey bee actually makes about 1/12 of a teaspoon of honey in its lifetime (around 8 drops)."
+      ],
+      "approvedAt": "2026-12-26T06:49:23.835Z",
+      "telegramMessageId": 787,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-25T07:34:59.956Z",
+    "generate": "2026-12-26T06:49:23.835Z",
     "publish": "2026-12-26T05:44:49.206Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
