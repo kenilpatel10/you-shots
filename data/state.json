@@ -250,7 +250,8 @@
         "gh-sudhendra-pretrain-index",
         "gh-zhu-j-faceonlive-chotu-tts",
         "gh-erfanzar-inferrax",
-        "gh-oskargroth-zerokit"
+        "gh-oskargroth-zerokit",
+        "tech-018"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9602,11 +9603,48 @@
       "approvedAt": "2026-12-26T07:07:44.348Z",
       "telegramMessageId": 789,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-26-ai-digest-en-tech-018",
+      "kind": "short",
+      "topicId": "tech-018",
+      "date": "2026-12-26",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "Understanding API Keys and How to Keep Them Safe",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-26T07:16:47.032Z",
+      "updatedAt": "2026-12-26T07:16:47.032Z",
+      "durationSeconds": 44.06666666666667,
+      "releaseTag": "draft-2026-12-26-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-26-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/945056040",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-26-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/945056137",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/945056168",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/945056237"
+      },
+      "description": "API keys allow software applications to authenticate and communicate with external services. Learn what an API key does and how to keep it secure using environment variables.\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "api key",
+        "developer tools",
+        "security",
+        "environment variables",
+        "dotenv",
+        "coding"
+      ],
+      "reviewerIssues": [
+        "[validator 1] estimated length 60.6s (target 44–58s)"
+      ],
+      "telegramMessageId": 791,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-26T07:07:44.348Z",
+    "generate": "2026-12-26T07:16:47.032Z",
     "publish": "2026-12-26T05:44:49.206Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
