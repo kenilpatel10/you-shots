@@ -203,7 +203,8 @@
         "how-things-work-031",
         "everyday-things-004",
         "ocean-036",
-        "weather-nature-034"
+        "weather-nature-034",
+        "human-body-002"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9566,11 +9567,46 @@
       "approvedAt": "2026-12-26T06:49:23.835Z",
       "telegramMessageId": 787,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-26-hi-human-body-002",
+      "kind": "short",
+      "topicId": "human-body-002",
+      "date": "2026-12-26",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "हमारी आँखों के ऊपर भौहें क्यों होती हैं",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-26T07:07:44.348Z",
+      "updatedAt": "2026-12-26T07:07:44.348Z",
+      "durationSeconds": 40.266666666666666,
+      "releaseTag": "draft-2026-12-26-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-26-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/945023887",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-26-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/945023961",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/945023990",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/945024115"
+      },
+      "description": "इस मजेदार वीडियो में जानिए कि हमारे चेहरे पर भौहें क्यों होती हैं और वे आँखों की सुरक्षा कैसे करती हैं। बच्चों के लिए एक आसान और ज्ञानवर्धक विज्ञान की बात।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "eyebrows",
+        "human body",
+        "science for kids",
+        "hindi for kids",
+        "bolt and pip"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-26T07:07:44.348Z",
+      "telegramMessageId": 789,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-26T06:49:23.835Z",
+    "generate": "2026-12-26T07:07:44.348Z",
     "publish": "2026-12-26T05:44:49.206Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
