@@ -9531,6 +9531,7 @@
         "ui"
       ],
       "reviewerIssues": [],
+      "reminderSentAt": "2026-12-27T08:44:31.881Z",
       "telegramMessageId": 782,
       "includes": []
     },
@@ -9659,10 +9660,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "How does a television show pictures",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-27T06:41:13.150Z",
-      "updatedAt": "2026-12-27T06:41:13.150Z",
+      "updatedAt": "2026-12-27T08:44:34.752Z",
       "durationSeconds": 41.13333333333333,
       "releaseTag": "draft-2026-12-27-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-27-en",
@@ -9687,6 +9688,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-27T06:41:13.150Z",
       "telegramMessageId": 796,
+      "youtubeVideoId": "OGZOXHbi0tQ",
+      "scheduledFor": "2027-01-01T11:30:00.000Z",
+      "uploadedAt": "2026-12-27T08:44:34.752Z",
       "includes": []
     },
     {
@@ -9697,10 +9701,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "अंतरिक्ष में ब्लैक होल क्या है",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-27T06:50:09.184Z",
-      "updatedAt": "2026-12-27T06:50:09.184Z",
+      "updatedAt": "2026-12-27T08:44:38.393Z",
       "durationSeconds": 37.733333333333334,
       "releaseTag": "draft-2026-12-27-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-27-hi",
@@ -9723,6 +9727,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-27T06:50:09.184Z",
       "telegramMessageId": 798,
+      "youtubeVideoId": "g9oOXdAtnsQ",
+      "scheduledFor": "2026-12-31T11:30:00.000Z",
+      "uploadedAt": "2026-12-27T08:44:38.393Z",
       "includes": []
     },
     {
@@ -9768,7 +9775,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-27T06:57:23.937Z",
-    "publish": "2026-12-27T01:28:06.392Z",
+    "publish": "2026-12-27T08:44:38.732Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
 }
