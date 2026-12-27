@@ -205,7 +205,8 @@
         "everyday-things-004",
         "ocean-036",
         "weather-nature-034",
-        "human-body-002"
+        "human-body-002",
+        "space-023"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9686,11 +9687,47 @@
       "approvedAt": "2026-12-27T06:41:13.150Z",
       "telegramMessageId": 796,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-27-hi-space-023",
+      "kind": "short",
+      "topicId": "space-023",
+      "date": "2026-12-27",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "अंतरिक्ष में ब्लैक होल क्या है",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-27T06:50:09.184Z",
+      "updatedAt": "2026-12-27T06:50:09.184Z",
+      "durationSeconds": 37.733333333333334,
+      "releaseTag": "draft-2026-12-27-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-27-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/950799626",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-27-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/950799704",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/950799756",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/950799962"
+      },
+      "description": "इस वीडियो में बोल्ट बच्चों को अंतरिक्ष में ब्लैक होल के बारे में बहुत ही सरल तरीके से बता रहे हैं। बच्चे जानेंगे कि कैसे ब्लैक होल हर चीज को अपनी तरफ खींच लेता है।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "space",
+        "science",
+        "kids",
+        "blackhole",
+        "antriksh",
+        "hindi"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-27T06:50:09.184Z",
+      "telegramMessageId": 798,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-27T06:41:13.150Z",
+    "generate": "2026-12-27T06:50:09.184Z",
     "publish": "2026-12-27T01:28:06.392Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
