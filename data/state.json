@@ -108,7 +108,8 @@
         "2026-W48",
         "2026-W49",
         "2026-W50",
-        "2026-W51"
+        "2026-W51",
+        "2026-W52"
       ]
     },
     "bolt-pip/hi": {
@@ -9770,12 +9771,55 @@
       ],
       "telegramMessageId": 800,
       "includes": []
+    },
+    {
+      "id": "weekly-2026-W52-en",
+      "kind": "weekly",
+      "topicId": "2026-W52",
+      "date": "2026-12-27",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Bolt & Pip's Big Week: How do fish swim in groups without bumping · Why are some lakes salty and mor",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-27T10:20:50.705Z",
+      "updatedAt": "2026-12-27T10:20:50.705Z",
+      "durationSeconds": 311.1,
+      "releaseTag": "weekly-2026-W52-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W52-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/951603223",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/weekly-2026-W52-en/long.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/951603542",
+        "thumbnail": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/951603605",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/951603669"
+      },
+      "description": "Bolt answers 7 big questions this week.\n\n00:00 How do fish swim in groups without bumping\n00:48 Why are some lakes salty\n01:30 Why do we have eyebrows\n02:13 What is a black hole\n02:56 Which dinosaur was the biggest\n03:40 How do bees make honey?\n04:23 How does a television show pictures\n\n• How do fish swim in groups without bumping\n• Why are some lakes salty\n• Why do we have eyebrows\n• What is a black hole\n• Which dinosaur was the biggest\n• How do bees make honey?\n• How does a television show pictures\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "kids",
+        "learning",
+        "science for kids",
+        "why questions",
+        "Bolt & Pip",
+        "bolt and pip",
+        "compilation"
+      ],
+      "reviewerIssues": [],
+      "includes": [
+        "short-2026-12-21-en-ocean-036",
+        "short-2026-12-22-en-weather-nature-034",
+        "short-2026-12-23-en-human-body-002",
+        "short-2026-12-24-en-space-023",
+        "short-2026-12-25-en-dinosaurs-025",
+        "short-2026-12-26-en-animals-016",
+        "short-2026-12-27-en-how-things-work-012"
+      ]
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-27T06:57:23.937Z",
     "publish": "2026-12-27T08:44:38.732Z",
-    "weekly": "2026-12-20T10:03:40.368Z"
+    "weekly": "2026-12-27T10:20:50.705Z"
   }
 }
