@@ -253,7 +253,8 @@
         "gh-zhu-j-faceonlive-chotu-tts",
         "gh-erfanzar-inferrax",
         "gh-oskargroth-zerokit",
-        "tech-018"
+        "tech-018",
+        "gh-rna4219-nemosand"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9723,11 +9724,50 @@
       "approvedAt": "2026-12-27T06:50:09.184Z",
       "telegramMessageId": 798,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-27-ai-digest-en-gh-rna4219-nemosand",
+      "kind": "short",
+      "topicId": "gh-rna4219-nemosand",
+      "date": "2026-12-27",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "NemoSand grafts giant memory tables onto frozen LLMs",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-27T06:57:23.937Z",
+      "updatedAt": "2026-12-27T06:57:23.937Z",
+      "durationSeconds": 58.833333333333336,
+      "releaseTag": "draft-2026-12-27-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-27-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/950825346",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-27-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/950825941",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/950825997",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/950826307"
+      },
+      "description": "RNA4219/NemoSand is a Python tool that allows developers to graft conditional memory tables onto frozen language models without modifying the original model files.\n\nSource: RNA4219/NemoSand\nhttps://github.com/RNA4219/NemoSand\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "nemosand",
+        "python",
+        "llm",
+        "llamacpp",
+        "deepseek",
+        "ai tools",
+        "open source"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The experiment section mentioned running a 'Python setup script', which is an invented install step not found in the source notes.",
+        "[attempt 1] The exact repository name (RNA4219/NemoSand) and its license were not fully specified per the content rules."
+      ],
+      "telegramMessageId": 800,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-27T06:50:09.184Z",
+    "generate": "2026-12-27T06:57:23.937Z",
     "publish": "2026-12-27T01:28:06.392Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
