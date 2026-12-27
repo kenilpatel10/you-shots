@@ -98,7 +98,8 @@
         "human-body-002",
         "space-023",
         "dinosaurs-025",
-        "animals-016"
+        "animals-016",
+        "how-things-work-012"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9647,11 +9648,49 @@
       ],
       "telegramMessageId": 791,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-27-en-how-things-work-012",
+      "kind": "short",
+      "topicId": "how-things-work-012",
+      "date": "2026-12-27",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "How does a television show pictures",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-27T06:41:13.150Z",
+      "updatedAt": "2026-12-27T06:41:13.150Z",
+      "durationSeconds": 41.13333333333333,
+      "releaseTag": "draft-2026-12-27-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-27-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/950766251",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-27-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/950767002",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/950767079",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/950767184"
+      },
+      "description": "Learn how televisions create moving pictures using thousands of tiny colored lights. Bolt explains pixels in a simple way for curious young minds.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "science",
+        "technology",
+        "television",
+        "how things work",
+        "kids learning",
+        "bolt and pip",
+        "pixels",
+        "stem"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-27T06:41:13.150Z",
+      "telegramMessageId": 796,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-26T07:16:47.032Z",
+    "generate": "2026-12-27T06:41:13.150Z",
     "publish": "2026-12-27T01:28:06.392Z",
     "weekly": "2026-12-20T10:03:40.368Z"
   }
