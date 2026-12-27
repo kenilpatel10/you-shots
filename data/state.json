@@ -216,7 +216,8 @@
         "2026-W48",
         "2026-W49",
         "2026-W50",
-        "2026-W51"
+        "2026-W51",
+        "2026-W52"
       ]
     },
     "ai-digest/en": {
@@ -9814,12 +9815,55 @@
         "short-2026-12-26-en-animals-016",
         "short-2026-12-27-en-how-things-work-012"
       ]
+    },
+    {
+      "id": "weekly-2026-W52-hi",
+      "kind": "weekly",
+      "topicId": "2026-W52",
+      "date": "2026-12-27",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "बोल्ट और पिप का बड़ा हफ़्ता: हमें कभी कभी घबराहट क्यों होती है · चश्मा लोगों को देखने में कैसे मदद क",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-27T11:05:53.704Z",
+      "updatedAt": "2026-12-27T11:05:53.704Z",
+      "durationSeconds": 304.96666666666664,
+      "releaseTag": "weekly-2026-W52-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/weekly-2026-W52-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/951793798",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/weekly-2026-W52-hi/long.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/951794016",
+        "thumbnail": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/951794073",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/951794108"
+      },
+      "description": "Bolt answers 7 big questions this week.\n\n00:00 हमें कभी कभी घबराहट क्यों होती है\n00:48 चश्मा लोगों को देखने में कैसे मदद करता है\n01:29 आईने में अपना चेहरा क्यों दिखता है\n02:09 मछलियां बिना टकराए एक साथ कैसे तैरती हैं\n02:55 झीलें खारी क्यों होती हैं\n03:37 हमारी आँखों के ऊपर भौहें क्यों होती हैं\n04:20 अंतरिक्ष में ब्लैक होल क्या है\n\n• हमें कभी कभी घबराहट क्यों होती है\n• चश्मा लोगों को देखने में कैसे मदद करता है\n• आईने में अपना चेहरा क्यों दिखता है\n• मछलियां बिना टकराए एक साथ कैसे तैरती हैं\n• झीलें खारी क्यों होती हैं\n• हमारी आँखों के ऊपर भौहें क्यों होती हैं\n• अंतरिक्ष में ब्लैक होल क्या है\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "बच्चों के लिए",
+        "विज्ञान",
+        "क्यों",
+        "Bolt & Pip Hindi",
+        "bolt aur pip",
+        "hindi kids",
+        "compilation"
+      ],
+      "reviewerIssues": [],
+      "includes": [
+        "short-2026-12-21-hi-feelings-friendship-019",
+        "short-2026-12-22-hi-how-things-work-031",
+        "short-2026-12-23-hi-everyday-things-004",
+        "short-2026-12-24-hi-ocean-036",
+        "short-2026-12-25-hi-weather-nature-034",
+        "short-2026-12-26-hi-human-body-002",
+        "short-2026-12-27-hi-space-023"
+      ]
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-27T06:57:23.937Z",
     "publish": "2026-12-27T08:44:38.732Z",
-    "weekly": "2026-12-27T10:20:50.705Z"
+    "weekly": "2026-12-27T11:05:53.704Z"
   }
 }
