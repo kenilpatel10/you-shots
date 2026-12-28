@@ -9654,6 +9654,7 @@
       "reviewerIssues": [
         "[validator 1] estimated length 60.6s (target 44–58s)"
       ],
+      "reminderSentAt": "2026-12-28T08:01:17.881Z",
       "telegramMessageId": 791,
       "includes": []
     },
@@ -9878,10 +9879,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Why does bread go stale",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-28T07:32:28.252Z",
-      "updatedAt": "2026-12-28T07:32:28.252Z",
+      "updatedAt": "2026-12-28T08:01:22.143Z",
       "durationSeconds": 43.333333333333336,
       "releaseTag": "draft-2026-12-28-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-28-en",
@@ -9905,6 +9906,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-28T07:32:28.252Z",
       "telegramMessageId": 815,
+      "youtubeVideoId": "UbeQRh1JcsA",
+      "scheduledFor": "2027-01-03T11:30:00.000Z",
+      "uploadedAt": "2026-12-28T08:01:22.143Z",
       "includes": []
     },
     {
@@ -9915,10 +9919,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "सबसे बड़ा डायनासोर कौन सा था",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-28T07:45:30.086Z",
-      "updatedAt": "2026-12-28T07:45:30.086Z",
+      "updatedAt": "2026-12-28T08:01:27.486Z",
       "durationSeconds": 43.06666666666667,
       "releaseTag": "draft-2026-12-28-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-28-hi",
@@ -9941,6 +9945,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-28T07:45:30.086Z",
       "telegramMessageId": 817,
+      "youtubeVideoId": "dYgEHJRyl4M",
+      "scheduledFor": "2027-01-02T11:30:00.000Z",
+      "uploadedAt": "2026-12-28T08:01:27.486Z",
       "includes": []
     },
     {
@@ -9985,7 +9992,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-28T07:53:09.054Z",
-    "publish": "2026-12-28T00:59:42.632Z",
+    "publish": "2026-12-28T08:01:27.953Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
 }
