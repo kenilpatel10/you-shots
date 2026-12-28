@@ -208,7 +208,8 @@
         "ocean-036",
         "weather-nature-034",
         "human-body-002",
-        "space-023"
+        "space-023",
+        "dinosaurs-025"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9904,11 +9905,47 @@
       "approvedAt": "2026-12-28T07:32:28.252Z",
       "telegramMessageId": 815,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-28-hi-dinosaurs-025",
+      "kind": "short",
+      "topicId": "dinosaurs-025",
+      "date": "2026-12-28",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "सबसे बड़ा डायनासोर कौन सा था",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-28T07:45:30.086Z",
+      "updatedAt": "2026-12-28T07:45:30.086Z",
+      "durationSeconds": 43.06666666666667,
+      "releaseTag": "draft-2026-12-28-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-28-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/957002764",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-28-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/957003635",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/957003673",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/957003843"
+      },
+      "description": "जानिए दुनिया के सबसे बड़े डायनासोर अर्जेंटीनोसॉरस के बारे में। बच्चों के लिए यह एक मजेदार और ज्ञानवर्धक वीडियो है।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "dinosaurs",
+        "argentinosaurus",
+        "kids science hindi",
+        "bolt and pip",
+        "dinosaur facts",
+        "डायनासोर"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-28T07:45:30.086Z",
+      "telegramMessageId": 817,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-28T07:32:28.252Z",
+    "generate": "2026-12-28T07:45:30.086Z",
     "publish": "2026-12-28T00:59:42.632Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
