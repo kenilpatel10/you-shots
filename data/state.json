@@ -258,7 +258,8 @@
         "gh-erfanzar-inferrax",
         "gh-oskargroth-zerokit",
         "tech-018",
-        "gh-rna4219-nemosand"
+        "gh-rna4219-nemosand",
+        "tech-024"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -9941,11 +9942,49 @@
       "approvedAt": "2026-12-28T07:45:30.086Z",
       "telegramMessageId": 817,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-28-ai-digest-en-tech-024",
+      "kind": "short",
+      "topicId": "tech-024",
+      "date": "2026-12-28",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "What is a transformer, in plain words",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-28T07:53:09.054Z",
+      "updatedAt": "2026-12-28T07:53:09.054Z",
+      "durationSeconds": 47.46666666666667,
+      "releaseTag": "draft-2026-12-28-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-28-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/957034486",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-28-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/957034563",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/957034612",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/957034828"
+      },
+      "description": "Learn what a transformer is in plain words. This video explains the core architecture powering modern AI language tools for developers and students.\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "transformer",
+        "ai",
+        "machine learning",
+        "neural networks",
+        "nlp",
+        "pytorch",
+        "developer"
+      ],
+      "reviewerIssues": [
+        "[validator 1] estimated length 61.0s (target 44–58s)"
+      ],
+      "telegramMessageId": 819,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-28T07:45:30.086Z",
+    "generate": "2026-12-28T07:53:09.054Z",
     "publish": "2026-12-28T00:59:42.632Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
