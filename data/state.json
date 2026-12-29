@@ -210,7 +210,8 @@
         "weather-nature-034",
         "human-body-002",
         "space-023",
-        "dinosaurs-025"
+        "dinosaurs-025",
+        "animals-016"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -10025,11 +10026,48 @@
       "approvedAt": "2026-12-29T07:50:48.080Z",
       "telegramMessageId": 824,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-29-hi-animals-016",
+      "kind": "short",
+      "topicId": "animals-016",
+      "date": "2026-12-29",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "मधुमक्खियाँ शहद कैसे बनाती हैं",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-29T08:00:26.409Z",
+      "updatedAt": "2026-12-29T08:00:26.409Z",
+      "durationSeconds": 41.46666666666667,
+      "releaseTag": "draft-2026-12-29-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-29-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/963698351",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-29-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/963698692",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/963698791",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/963699121"
+      },
+      "description": "इस वीडियो में बोल्ट बच्चों को आसान भाषा में समझाता है कि मधुमक्खियाँ फूलों के रस से मीठा शहद कैसे बनाती हैं। बच्चों के लिए एक मजेदार और सुरक्षित गतिविधि भी शामिल है।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "bees",
+        "honey",
+        "science for kids",
+        "hindi kids video",
+        "bolt and pip",
+        "मधुमक्खी",
+        "शहद"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-29T08:00:26.409Z",
+      "telegramMessageId": 826,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-29T07:50:48.080Z",
+    "generate": "2026-12-29T08:00:26.409Z",
     "publish": "2026-12-29T02:22:22.132Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
