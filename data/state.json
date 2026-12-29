@@ -261,7 +261,8 @@
         "gh-oskargroth-zerokit",
         "tech-018",
         "gh-rna4219-nemosand",
-        "tech-024"
+        "tech-024",
+        "gh-oy-ai-konyok"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -10063,11 +10064,51 @@
       "approvedAt": "2026-12-29T08:00:26.409Z",
       "telegramMessageId": 826,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-29-ai-digest-en-gh-oy-ai-konyok",
+      "kind": "short",
+      "topicId": "gh-oy-ai-konyok",
+      "date": "2026-12-29",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "oy-ai/konyok local LLM inference engine for Mac",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-29T08:15:03.530Z",
+      "updatedAt": "2026-12-29T08:15:03.530Z",
+      "durationSeconds": 51.5,
+      "releaseTag": "draft-2026-12-29-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-29-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/963766583",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-29-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/963766706",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/963766762",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/963767208"
+      },
+      "description": "Discover oy-ai/konyok, a local LLM inference engine written in Rust under the Apache-2.0 license for Macs with Apple Silicon.\n\nSource: oy-ai/konyok\nhttps://github.com/oy-ai/konyok\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "konyok",
+        "rust",
+        "llm",
+        "apple-silicon",
+        "gguf",
+        "ai",
+        "inference"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] Repository name must be exactly 'oy-ai/konyok' as listed in the notes, and its Apache-2.0 license must be mentioned in the hook or answer.",
+        "[attempt 1] The experiment section contains a URL ('https://oy-ai.dev/install.sh'), which violates the rule against putting URLs in the script.",
+        "[attempt 1] The answer section needed a clearer everyday sentence explaining what a developer would use the tool for."
+      ],
+      "telegramMessageId": 828,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-29T08:00:26.409Z",
+    "generate": "2026-12-29T08:15:03.530Z",
     "publish": "2026-12-29T02:22:22.132Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
