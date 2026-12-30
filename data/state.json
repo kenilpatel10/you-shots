@@ -10123,10 +10123,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Why do we get butterflies in our tummy",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-30T07:27:10.671Z",
-      "updatedAt": "2026-12-30T07:27:10.671Z",
+      "updatedAt": "2026-12-30T07:52:35.424Z",
       "durationSeconds": 38.9,
       "releaseTag": "draft-2026-12-30-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-30-en",
@@ -10153,6 +10153,9 @@
       ],
       "approvedAt": "2026-12-30T07:27:10.671Z",
       "telegramMessageId": 833,
+      "youtubeVideoId": "SNXQ_knxn_I",
+      "scheduledFor": "2027-01-05T11:30:00.000Z",
+      "uploadedAt": "2026-12-30T07:52:35.424Z",
       "includes": []
     },
     {
@@ -10163,10 +10166,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "टेलीविजन पर तस्वीरें कैसे दिखती हैं",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-30T07:37:11.241Z",
-      "updatedAt": "2026-12-30T07:37:11.241Z",
+      "updatedAt": "2026-12-30T07:52:38.423Z",
       "durationSeconds": 42.1,
       "releaseTag": "draft-2026-12-30-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-30-hi",
@@ -10188,6 +10191,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-30T07:37:11.241Z",
       "telegramMessageId": 835,
+      "youtubeVideoId": "h6Ul5i5LTyc",
+      "scheduledFor": "2027-01-04T11:30:00.000Z",
+      "uploadedAt": "2026-12-30T07:52:38.423Z",
       "includes": []
     },
     {
@@ -10232,7 +10238,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-30T07:48:21.244Z",
-    "publish": "2026-12-30T00:31:48.737Z",
+    "publish": "2026-12-30T07:52:38.775Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
 }
