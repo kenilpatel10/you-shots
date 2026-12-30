@@ -9992,6 +9992,7 @@
       "reviewerIssues": [
         "[validator 1] estimated length 61.0s (target 44–58s)"
       ],
+      "reminderSentAt": "2026-12-30T16:35:58.791Z",
       "telegramMessageId": 819,
       "includes": []
     },
@@ -10238,7 +10239,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-30T07:48:21.244Z",
-    "publish": "2026-12-30T07:52:38.775Z",
+    "publish": "2026-12-30T16:35:58.791Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
 }
