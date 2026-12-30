@@ -212,7 +212,8 @@
         "human-body-002",
         "space-023",
         "dinosaurs-025",
-        "animals-016"
+        "animals-016",
+        "how-things-work-012"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -10152,11 +10153,46 @@
       "approvedAt": "2026-12-30T07:27:10.671Z",
       "telegramMessageId": 833,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-30-hi-how-things-work-012",
+      "kind": "short",
+      "topicId": "how-things-work-012",
+      "date": "2026-12-30",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "टेलीविजन पर तस्वीरें कैसे दिखती हैं",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-30T07:37:11.241Z",
+      "updatedAt": "2026-12-30T07:37:11.241Z",
+      "durationSeconds": 42.1,
+      "releaseTag": "draft-2026-12-30-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-30-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/970190985",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-30-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/970191117",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/970191154",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/970191523"
+      },
+      "description": "जानिए कैसे टेलीविजन स्क्रीन पर नन्हे बिंदुओं की मदद से रंग-बिरंगे चित्र बनते हैं। बच्चों के लिए विज्ञान की एक सरल और मजेदार जानकारी।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "टेलीविजन",
+        "विज्ञान",
+        "बच्चों के लिए",
+        "bolt and pip",
+        "kids science"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-30T07:37:11.241Z",
+      "telegramMessageId": 835,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-30T07:27:10.671Z",
+    "generate": "2026-12-30T07:37:11.241Z",
     "publish": "2026-12-30T00:31:48.737Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
