@@ -101,7 +101,8 @@
         "animals-016",
         "how-things-work-012",
         "food-022",
-        "everyday-things-020"
+        "everyday-things-020",
+        "feelings-friendship-009"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -10111,11 +10112,51 @@
       ],
       "telegramMessageId": 828,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-30-en-feelings-friendship-009",
+      "kind": "short",
+      "topicId": "feelings-friendship-009",
+      "date": "2026-12-30",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Why do we get butterflies in our tummy",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-30T07:27:10.671Z",
+      "updatedAt": "2026-12-30T07:27:10.671Z",
+      "durationSeconds": 38.9,
+      "releaseTag": "draft-2026-12-30-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-30-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/970144370",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-30-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/970144532",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/970144619",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/970145000"
+      },
+      "description": "Learn why children experience a fluttery feeling in their tummies when nervous or excited. Bolt explains how the brain redirects energy to help muscles get ready for action. It is a sweet look at how our bodies and feelings work together.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "butterflies in tummy",
+        "body science for kids",
+        "feelings for children",
+        "bolt and pip",
+        "science shorts",
+        "kids learning"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] Describing the vagus nerve as a 'tube' in the wowFact is factually inaccurate, as nerves are fiber pathways rather than hollow tubes.",
+        "[validator 1] estimated length 58.4s (target 44–58s)",
+        "[attempt 2] The word 'blood' is on the safety forbidden words list and was used in answer, onScreenText.answer, and guess.options[0]. Replaced 'blood' with 'energy'."
+      ],
+      "approvedAt": "2026-12-30T07:27:10.671Z",
+      "telegramMessageId": 833,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-29T08:15:03.530Z",
+    "generate": "2026-12-30T07:27:10.671Z",
     "publish": "2026-12-30T00:31:48.737Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
