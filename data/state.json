@@ -264,7 +264,8 @@
         "tech-018",
         "gh-rna4219-nemosand",
         "tech-024",
-        "gh-oy-ai-konyok"
+        "gh-oy-ai-konyok",
+        "tech-003"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -10188,11 +10189,49 @@
       "approvedAt": "2026-12-30T07:37:11.241Z",
       "telegramMessageId": 835,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-30-ai-digest-en-tech-003",
+      "kind": "short",
+      "topicId": "tech-003",
+      "date": "2026-12-30",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "Vector databases and why AI apps use them",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-30T07:48:21.244Z",
+      "updatedAt": "2026-12-30T07:48:21.244Z",
+      "durationSeconds": 41.6,
+      "releaseTag": "draft-2026-12-30-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-30-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/970243406",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-30-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/970243536",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/970243587",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/970243671"
+      },
+      "description": "Learn what a vector database is and why modern AI applications rely on it to find information by meaning. Ideal for developers and students exploring AI architecture.\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "vectordatabase",
+        "ai",
+        "embeddings",
+        "chromadb",
+        "qdrant",
+        "machinelearning",
+        "developer"
+      ],
+      "reviewerIssues": [
+        "[validator 1] estimated length 59.5s (target 44–58s)"
+      ],
+      "telegramMessageId": 837,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-30T07:37:11.241Z",
+    "generate": "2026-12-30T07:48:21.244Z",
     "publish": "2026-12-30T00:31:48.737Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
