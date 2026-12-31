@@ -10116,6 +10116,7 @@
         "[attempt 1] The experiment section contains a URL ('https://oy-ai.dev/install.sh'), which violates the rule against putting URLs in the script.",
         "[attempt 1] The answer section needed a clearer everyday sentence explaining what a developer would use the tool for."
       ],
+      "reminderSentAt": "2026-12-31T10:41:50.504Z",
       "telegramMessageId": 828,
       "includes": []
     },
@@ -10246,10 +10247,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Why do astronauts float in space",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-31T07:33:58.937Z",
-      "updatedAt": "2026-12-31T07:33:58.937Z",
+      "updatedAt": "2026-12-31T10:41:53.339Z",
       "durationSeconds": 38.5,
       "releaseTag": "draft-2026-12-31-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-31-en",
@@ -10276,6 +10277,9 @@
       ],
       "approvedAt": "2026-12-31T07:33:58.937Z",
       "telegramMessageId": 842,
+      "youtubeVideoId": "oadc6v22ER8",
+      "scheduledFor": "2027-01-06T11:30:00.000Z",
+      "uploadedAt": "2026-12-31T10:41:53.339Z",
       "includes": []
     },
     {
@@ -10286,10 +10290,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "ब्रेड कड़क क्यों हो जाती है",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2026-12-31T07:47:01.787Z",
-      "updatedAt": "2026-12-31T07:47:01.787Z",
+      "updatedAt": "2026-12-31T10:41:55.775Z",
       "durationSeconds": 39.36666666666667,
       "releaseTag": "draft-2026-12-31-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-31-hi",
@@ -10312,6 +10316,9 @@
       "reviewerIssues": [],
       "approvedAt": "2026-12-31T07:47:01.787Z",
       "telegramMessageId": 844,
+      "youtubeVideoId": "TBVvZXcYj-g",
+      "scheduledFor": "2027-01-05T11:30:00.000Z",
+      "uploadedAt": "2026-12-31T10:41:55.775Z",
       "includes": []
     },
     {
@@ -10353,7 +10360,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2026-12-31T07:57:22.682Z",
-    "publish": "2026-12-31T02:36:01.626Z",
+    "publish": "2026-12-31T10:41:56.110Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
 }
