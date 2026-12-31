@@ -102,7 +102,8 @@
         "how-things-work-012",
         "food-022",
         "everyday-things-020",
-        "feelings-friendship-009"
+        "feelings-friendship-009",
+        "space-011"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -10234,11 +10235,51 @@
       ],
       "telegramMessageId": 837,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-31-en-space-011",
+      "kind": "short",
+      "topicId": "space-011",
+      "date": "2026-12-31",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Why do astronauts float in space",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-31T07:33:58.937Z",
+      "updatedAt": "2026-12-31T07:33:58.937Z",
+      "durationSeconds": 38.5,
+      "releaseTag": "draft-2026-12-31-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-31-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/976656565",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-31-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/976657369",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/976657410",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/976657489"
+      },
+      "description": "Join Bolt to learn why astronauts float in space with a fun falling comparison, a wow fact about growing taller, and a gentle experiment.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "space",
+        "astronauts",
+        "gravity",
+        "science for kids",
+        "bolt and pip"
+      ],
+      "reviewerIssues": [
+        "[validator 1] answer: 32 words (allowed 35–58)",
+        "[validator 1] experiment: 16 words (allowed 18–35)",
+        "[validator 1] estimated length 40.7s (target 44–58s)",
+        "[attempt 2] The answer claims gravity pulls astronauts down 'just a little bit', which is misleading because Earth's gravity in orbit is almost as strong as on Earth; astronauts float because they are in continuous free fall."
+      ],
+      "approvedAt": "2026-12-31T07:33:58.937Z",
+      "telegramMessageId": 842,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-30T07:48:21.244Z",
+    "generate": "2026-12-31T07:33:58.937Z",
     "publish": "2026-12-31T02:36:01.626Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
