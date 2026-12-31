@@ -267,7 +267,8 @@
         "gh-rna4219-nemosand",
         "tech-024",
         "gh-oy-ai-konyok",
-        "tech-003"
+        "tech-003",
+        "gh-prox2011-prox-ai"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -10312,11 +10313,46 @@
       "approvedAt": "2026-12-31T07:47:01.787Z",
       "telegramMessageId": 844,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-31-ai-digest-en-gh-prox2011-prox-ai",
+      "kind": "short",
+      "topicId": "gh-prox2011-prox-ai",
+      "date": "2026-12-31",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "PRoX-AI: Train and run small LLMs from scratch",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2026-12-31T07:57:22.682Z",
+      "updatedAt": "2026-12-31T07:57:22.682Z",
+      "durationSeconds": 55.53333333333333,
+      "releaseTag": "draft-2026-12-31-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-31-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/976748047",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-31-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/976748102",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/976748148",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/976748221"
+      },
+      "description": "PRoX-AI is a minimal PyTorch training and inference codebase for small language models trained from scratch. It is designed for developers who want to experiment with model training and inference on a single consumer GPU.\n\nSource: PRoX2011/PRoX-AI\nhttps://github.com/PRoX2011/PRoX-AI\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "prox-ai",
+        "pytorch",
+        "llm",
+        "machine-learning",
+        "python",
+        "ai-tools"
+      ],
+      "reviewerIssues": [],
+      "telegramMessageId": 846,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-31T07:47:01.787Z",
+    "generate": "2026-12-31T07:57:22.682Z",
     "publish": "2026-12-31T02:36:01.626Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
