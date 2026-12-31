@@ -214,7 +214,8 @@
         "space-023",
         "dinosaurs-025",
         "animals-016",
-        "how-things-work-012"
+        "how-things-work-012",
+        "food-022"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -10275,11 +10276,47 @@
       "approvedAt": "2026-12-31T07:33:58.937Z",
       "telegramMessageId": 842,
       "includes": []
+    },
+    {
+      "id": "short-2026-12-31-hi-food-022",
+      "kind": "short",
+      "topicId": "food-022",
+      "date": "2026-12-31",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "ब्रेड कड़क क्यों हो जाती है",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2026-12-31T07:47:01.787Z",
+      "updatedAt": "2026-12-31T07:47:01.787Z",
+      "durationSeconds": 39.36666666666667,
+      "releaseTag": "draft-2026-12-31-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2026-12-31-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/976707246",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2026-12-31-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/976707323",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/976707359",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/976707498"
+      },
+      "description": "जानिए कि ब्रेड रखी-रखी सख्त और सूखी क्यों हो जाती है। बच्चों के लिए एक आसान और मजेदार विज्ञान वीडियो।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "science for kids",
+        "hindi shorts",
+        "bolt and pip",
+        "food science",
+        "bread",
+        "experiments for kids"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2026-12-31T07:47:01.787Z",
+      "telegramMessageId": 844,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-31T07:33:58.937Z",
+    "generate": "2026-12-31T07:47:01.787Z",
     "publish": "2026-12-31T02:36:01.626Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
