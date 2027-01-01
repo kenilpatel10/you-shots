@@ -216,7 +216,8 @@
         "dinosaurs-025",
         "animals-016",
         "how-things-work-012",
-        "food-022"
+        "food-022",
+        "everyday-things-019"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -10395,11 +10396,47 @@
       "approvedAt": "2027-01-01T07:47:12.919Z",
       "telegramMessageId": 851,
       "includes": []
+    },
+    {
+      "id": "short-2027-01-01-hi-everyday-things-019",
+      "kind": "short",
+      "topicId": "everyday-things-019",
+      "date": "2027-01-01",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "गूंज क्यों सुनाई देती है",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2027-01-01T07:56:40.715Z",
+      "updatedAt": "2027-01-01T07:56:40.715Z",
+      "durationSeconds": 47.166666666666664,
+      "releaseTag": "draft-2027-01-01-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2027-01-01-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/982552000",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2027-01-01-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/982552089",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/982552123",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/982552201"
+      },
+      "description": "जानिए कि खाली कमरे या पहाड़ों पर हमारी आवाज गूँजती क्यों है। बोल्ट बच्चों को क्रिकेट की गेंद की मदद से आवाज के टकराकर वापस लौटने का विज्ञान समझाता है।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "echo",
+        "science for kids",
+        "bolt and pip",
+        "hindi science",
+        "everyday science",
+        "गूंज"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2027-01-01T07:56:40.715Z",
+      "telegramMessageId": 853,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2027-01-01T07:47:12.919Z",
+    "generate": "2027-01-01T07:56:40.715Z",
     "publish": "2027-01-01T00:25:41.941Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
