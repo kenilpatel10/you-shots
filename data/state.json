@@ -103,7 +103,8 @@
         "food-022",
         "everyday-things-020",
         "feelings-friendship-009",
-        "space-011"
+        "space-011",
+        "dinosaurs-009"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -10355,11 +10356,50 @@
       "reviewerIssues": [],
       "telegramMessageId": 846,
       "includes": []
+    },
+    {
+      "id": "short-2027-01-01-en-dinosaurs-009",
+      "kind": "short",
+      "topicId": "dinosaurs-009",
+      "date": "2027-01-01",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "How do we know what dinosaurs looked like",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2027-01-01T07:47:12.919Z",
+      "updatedAt": "2027-01-01T07:47:12.919Z",
+      "durationSeconds": 40.4,
+      "releaseTag": "draft-2027-01-01-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2027-01-01-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/982518385",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2027-01-01-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/982518437",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/982518483",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/982518519"
+      },
+      "description": "Learn how people figure out what dinosaurs looked like by fitting fossil bones together like a giant puzzle. Bolt explains how footprints, skin textures, and feather fossils reveal prehistoric animal features. Includes a fun play dough fossil activity to try at home.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "dinosaurs",
+        "fossils",
+        "science for kids",
+        "bolt and pip",
+        "dinosaur bones",
+        "learning for kids",
+        "stem"
+      ],
+      "reviewerIssues": [
+        "[validator 1] invented statistics/studies: \\bscientists (say|found|discovered)"
+      ],
+      "approvedAt": "2027-01-01T07:47:12.919Z",
+      "telegramMessageId": 851,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2026-12-31T07:57:22.682Z",
+    "generate": "2027-01-01T07:47:12.919Z",
     "publish": "2027-01-01T00:25:41.941Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
