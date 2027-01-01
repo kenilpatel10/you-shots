@@ -10239,6 +10239,7 @@
       "reviewerIssues": [
         "[validator 1] estimated length 59.5s (target 44–58s)"
       ],
+      "reminderSentAt": "2027-01-01T08:12:57.872Z",
       "telegramMessageId": 837,
       "includes": []
     },
@@ -10367,10 +10368,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "How do we know what dinosaurs looked like",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2027-01-01T07:47:12.919Z",
-      "updatedAt": "2027-01-01T07:47:12.919Z",
+      "updatedAt": "2027-01-01T08:12:59.910Z",
       "durationSeconds": 40.4,
       "releaseTag": "draft-2027-01-01-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2027-01-01-en",
@@ -10396,6 +10397,9 @@
       ],
       "approvedAt": "2027-01-01T07:47:12.919Z",
       "telegramMessageId": 851,
+      "youtubeVideoId": "MLdbIQ2Gl0M",
+      "scheduledFor": "2027-01-07T11:30:00.000Z",
+      "uploadedAt": "2027-01-01T08:12:59.910Z",
       "includes": []
     },
     {
@@ -10406,10 +10410,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "गूंज क्यों सुनाई देती है",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2027-01-01T07:56:40.715Z",
-      "updatedAt": "2027-01-01T07:56:40.715Z",
+      "updatedAt": "2027-01-01T08:13:02.323Z",
       "durationSeconds": 47.166666666666664,
       "releaseTag": "draft-2027-01-01-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2027-01-01-hi",
@@ -10432,6 +10436,9 @@
       "reviewerIssues": [],
       "approvedAt": "2027-01-01T07:56:40.715Z",
       "telegramMessageId": 853,
+      "youtubeVideoId": "yFQ3az_DCAU",
+      "scheduledFor": "2027-01-06T11:30:00.000Z",
+      "uploadedAt": "2027-01-01T08:13:02.323Z",
       "includes": []
     },
     {
@@ -10477,7 +10484,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2027-01-01T08:05:02.368Z",
-    "publish": "2027-01-01T00:25:41.941Z",
+    "publish": "2027-01-01T08:13:02.654Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
 }
