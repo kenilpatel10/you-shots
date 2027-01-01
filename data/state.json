@@ -270,7 +270,8 @@
         "tech-024",
         "gh-oy-ai-konyok",
         "tech-003",
-        "gh-prox2011-prox-ai"
+        "gh-prox2011-prox-ai",
+        "gh-callout-studio-meet-callout-studio-video"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -10432,11 +10433,50 @@
       "approvedAt": "2027-01-01T07:56:40.715Z",
       "telegramMessageId": 853,
       "includes": []
+    },
+    {
+      "id": "short-2027-01-01-ai-digest-en-gh-callout-studio-meet-callout-studio-video",
+      "kind": "short",
+      "topicId": "gh-callout-studio-meet-callout-studio-video",
+      "date": "2027-01-01",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "meet-callout-studio-video Code Motion Graphics",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2027-01-01T08:05:02.368Z",
+      "updatedAt": "2027-01-01T08:05:02.368Z",
+      "durationSeconds": 49.86666666666667,
+      "releaseTag": "draft-2027-01-01-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2027-01-01-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/982584063",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2027-01-01-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/982584221",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/982584255",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/982584324"
+      },
+      "description": "Meet Callout Studio Video is a guide and repository showing how to create motion graphics videos using Remotion and AI. It provides code, assets, and frame-by-frame research for developers.\n\nSource: Callout-Studio/meet-callout-studio-video\nhttps://github.com/Callout-Studio/meet-callout-studio-video\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "meet-callout-studio-video",
+        "remotion",
+        "typescript",
+        "ai",
+        "motion-graphics",
+        "obsidian",
+        "developer-tools"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The script missed stating the project's license ('Other') given in the source notes and incorrectly labeled it open-source.",
+        "[attempt 1] The answer section did not clearly state what you would use the project for in an everyday sentence."
+      ],
+      "telegramMessageId": 855,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2027-01-01T07:56:40.715Z",
+    "generate": "2027-01-01T08:05:02.368Z",
     "publish": "2027-01-01T00:25:41.941Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
