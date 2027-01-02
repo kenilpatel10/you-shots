@@ -273,7 +273,8 @@
         "gh-oy-ai-konyok",
         "tech-003",
         "gh-prox2011-prox-ai",
-        "gh-callout-studio-meet-callout-studio-video"
+        "gh-callout-studio-meet-callout-studio-video",
+        "gh-inclusionai-groovamusic"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -10557,11 +10558,51 @@
       "approvedAt": "2027-01-02T07:34:50.470Z",
       "telegramMessageId": 862,
       "includes": []
+    },
+    {
+      "id": "short-2027-01-02-ai-digest-en-gh-inclusionai-groovamusic",
+      "kind": "short",
+      "topicId": "gh-inclusionai-groovamusic",
+      "date": "2027-01-02",
+      "language": "en",
+      "persona": "ai-digest",
+      "title": "inclusionAI GroovaMusic generating full songs from text",
+      "status": "drafted",
+      "source": "llm",
+      "createdAt": "2027-01-02T07:46:11.696Z",
+      "updatedAt": "2027-01-02T07:46:11.696Z",
+      "durationSeconds": 54.5,
+      "releaseTag": "draft-2027-01-02-ai-digest-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2027-01-02-ai-digest-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/988358891",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2027-01-02-ai-digest-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/988359036",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/988359121",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/988359195"
+      },
+      "description": "inclusionAI/GroovaMusic is an end-to-end music generation agent that transforms text prompts and lyrics into complete stereo songs. It uses an autoregressive model operating on continuous music representations. It is designed for developers interested in AI audio generation and model inference.\n\nSource: inclusionAI/GroovaMusic\nhttps://github.com/inclusionAI/GroovaMusic\n\n#ai #opensource #github #shorts\n60-Second AI",
+      "tags": [
+        "inclusionai/groovamusic",
+        "groovamusic",
+        "ai music",
+        "audio generation",
+        "huggingface",
+        "python",
+        "text-to-music"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The repository name must be stated exactly as 'inclusionAI/GroovaMusic' in the hook or answer, along with its license ('Other').",
+        "[attempt 1] Do not call the project 'open-source' when the source notes specify 'License: Other'.",
+        "[validator 1] estimated length 59.6s (target 44–58s)"
+      ],
+      "telegramMessageId": 864,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2027-01-02T07:34:50.470Z",
+    "generate": "2027-01-02T07:46:11.696Z",
     "publish": "2027-01-02T03:25:04.396Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
