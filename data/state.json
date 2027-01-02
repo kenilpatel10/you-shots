@@ -10360,6 +10360,7 @@
         "ai-tools"
       ],
       "reviewerIssues": [],
+      "reminderSentAt": "2027-01-02T11:24:00.347Z",
       "telegramMessageId": 846,
       "includes": []
     },
@@ -10491,10 +10492,10 @@
       "language": "en",
       "persona": "bolt-pip",
       "title": "Why do trees have bark",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2027-01-02T07:18:40.914Z",
-      "updatedAt": "2027-01-02T07:18:40.914Z",
+      "updatedAt": "2027-01-02T11:24:03.118Z",
       "durationSeconds": 39.233333333333334,
       "releaseTag": "draft-2027-01-02-en",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2027-01-02-en",
@@ -10518,6 +10519,9 @@
       "reviewerIssues": [],
       "approvedAt": "2027-01-02T07:18:40.914Z",
       "telegramMessageId": 860,
+      "youtubeVideoId": "Z3Khlt1y9pc",
+      "scheduledFor": "2027-01-08T11:30:00.000Z",
+      "uploadedAt": "2027-01-02T11:24:03.118Z",
       "includes": []
     },
     {
@@ -10528,10 +10532,10 @@
       "language": "hi",
       "persona": "bolt-pip",
       "title": "पेट में तितलियाँ क्यों उड़ती हैं",
-      "status": "approved",
+      "status": "uploaded",
       "source": "llm",
       "createdAt": "2027-01-02T07:34:50.470Z",
-      "updatedAt": "2027-01-02T07:34:50.470Z",
+      "updatedAt": "2027-01-02T11:24:06.129Z",
       "durationSeconds": 40.63333333333333,
       "releaseTag": "draft-2027-01-02-hi",
       "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2027-01-02-hi",
@@ -10557,6 +10561,9 @@
       ],
       "approvedAt": "2027-01-02T07:34:50.470Z",
       "telegramMessageId": 862,
+      "youtubeVideoId": "8ICVt23rSGY",
+      "scheduledFor": "2027-01-07T11:30:00.000Z",
+      "uploadedAt": "2027-01-02T11:24:06.129Z",
       "includes": []
     },
     {
@@ -10603,7 +10610,7 @@
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
     "generate": "2027-01-02T07:46:11.696Z",
-    "publish": "2027-01-02T03:25:04.396Z",
+    "publish": "2027-01-02T11:24:06.477Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
 }
