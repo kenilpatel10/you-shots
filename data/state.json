@@ -104,7 +104,8 @@
         "everyday-things-020",
         "feelings-friendship-009",
         "space-011",
-        "dinosaurs-009"
+        "dinosaurs-009",
+        "weather-nature-012"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -10479,11 +10480,48 @@
       ],
       "telegramMessageId": 855,
       "includes": []
+    },
+    {
+      "id": "short-2027-01-02-en-weather-nature-012",
+      "kind": "short",
+      "topicId": "weather-nature-012",
+      "date": "2027-01-02",
+      "language": "en",
+      "persona": "bolt-pip",
+      "title": "Why do trees have bark",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2027-01-02T07:18:40.914Z",
+      "updatedAt": "2027-01-02T07:18:40.914Z",
+      "durationSeconds": 39.233333333333334,
+      "releaseTag": "draft-2027-01-02-en",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2027-01-02-en",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/988252990",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2027-01-02-en/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/988253250",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/988253300",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/988253369"
+      },
+      "description": "Learn why trees have thick bark and how it protects them like armor. Bolt explains nature in a simple way for young children.\n\n#Shorts #kids #science #learning #whyquestions\nBolt & Pip",
+      "tags": [
+        "trees",
+        "tree bark",
+        "nature for kids",
+        "science for kids",
+        "bolt and pip",
+        "curious kids",
+        "plants"
+      ],
+      "reviewerIssues": [],
+      "approvedAt": "2027-01-02T07:18:40.914Z",
+      "telegramMessageId": 860,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2027-01-01T08:05:02.368Z",
+    "generate": "2027-01-02T07:18:40.914Z",
     "publish": "2027-01-02T03:25:04.396Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
