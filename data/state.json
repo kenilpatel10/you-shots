@@ -218,7 +218,8 @@
         "animals-016",
         "how-things-work-012",
         "food-022",
-        "everyday-things-019"
+        "everyday-things-019",
+        "feelings-friendship-009"
       ],
       "redoTopicIds": [],
       "usedFallbackScripts": [],
@@ -10517,11 +10518,50 @@
       "approvedAt": "2027-01-02T07:18:40.914Z",
       "telegramMessageId": 860,
       "includes": []
+    },
+    {
+      "id": "short-2027-01-02-hi-feelings-friendship-009",
+      "kind": "short",
+      "topicId": "feelings-friendship-009",
+      "date": "2027-01-02",
+      "language": "hi",
+      "persona": "bolt-pip",
+      "title": "पेट में तितलियाँ क्यों उड़ती हैं",
+      "status": "approved",
+      "source": "llm",
+      "createdAt": "2027-01-02T07:34:50.470Z",
+      "updatedAt": "2027-01-02T07:34:50.470Z",
+      "durationSeconds": 40.63333333333333,
+      "releaseTag": "draft-2027-01-02-hi",
+      "releaseUrl": "https://github.com/kenilpatel10/you-shots/releases/tag/draft-2027-01-02-hi",
+      "assets": {
+        "video": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/988314471",
+        "videoPublic": "https://github.com/kenilpatel10/you-shots/releases/download/draft-2027-01-02-hi/short.mp4",
+        "script": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/988314529",
+        "audio": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/988314564",
+        "props": "https://api.github.com/repos/kenilpatel10/you-shots/releases/assets/988314762"
+      },
+      "description": "इस वीडियो में बोल्ट बच्चों को समझाता है कि घबराहट या ख़ुशी के समय पेट में तितलियाँ उड़ने का अहसास क्यों होता है। यह एक सरल और वैज्ञानिक व्याख्या है जो बच्चों को उनकी भावनाओं को समझने में मदद करती है।\n\n#Shorts #बच्चे #विज्ञान #hindi #क्यों\nबोल्ट और पिप",
+      "tags": [
+        "hindi science",
+        "kids feelings",
+        "bolt and pip",
+        "human body hindi",
+        "children emotions",
+        "science for kids"
+      ],
+      "reviewerIssues": [
+        "[attempt 1] The experiment field contains English text ('Try this!') instead of pure Devanagari Hindi script.",
+        "[validator 1] banned words: खून"
+      ],
+      "approvedAt": "2027-01-02T07:34:50.470Z",
+      "telegramMessageId": 862,
+      "includes": []
     }
   ],
   "lastTelegramUpdateId": 171672823,
   "lastRuns": {
-    "generate": "2027-01-02T07:18:40.914Z",
+    "generate": "2027-01-02T07:34:50.470Z",
     "publish": "2027-01-02T03:25:04.396Z",
     "weekly": "2026-12-27T11:05:53.704Z"
   }
